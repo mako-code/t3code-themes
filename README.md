@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-162 themes for <a href="https://t3.codes">T3 Code</a>, each in dark and light,<br>
+200 themes for <a href="https://t3.codes">T3 Code</a>, each in dark and light,<br>
 with a backdrop that moves quietly behind the chat. Change any of them, or build your own.
 </p>
 
@@ -43,7 +43,7 @@ T3 Code reads at most 32 theme files, so choose the ones you like; the script ke
 
 ## The themes
 
-<p align="center"><img src="assets/all-themes.webp" alt="All 162 themes, by family" width="100%"></p>
+<p align="center"><img src="assets/all-themes.webp" alt="All 200 themes, by family" width="100%"></p>
 
 The twelve the install script starts with. Each picture shows the dark side on the left and the light side on the right; the links under it open each side in full.
 
@@ -62,7 +62,7 @@ The twelve the install script starts with. Each picture shows the dark side on t
 <td width="33%" align="center"><img src="screenshots/somnus-orrery/preview.webp" alt="Orrery: dark and light"><br><b>Orrery</b> · <code>orrery</code><br><sub><a href="screenshots/somnus-orrery/dark.webp">Dark</a> · <a href="screenshots/somnus-orrery/light.webp">Light</a></sub></td></tr>
 </table>
 
-All 162, by family, with the name to install each by:
+All 200, by family, with the name to install each by:
 
 ### Scenes · 12
 
@@ -99,7 +99,7 @@ For the season, whichever it is.
 <td width="33%"></td></tr>
 </table>
 
-### Pixel · 6
+### Pixel · 11
 
 Eight-bit worlds, drawn a square at a time on a 4 px grid: square corners, hard shadows, headings in mono, and pixel art that moves behind the chat.
 
@@ -110,11 +110,17 @@ Eight-bit worlds, drawn a square at a time on a 4 px grid: square corners, hard 
 <tr><td width="33%" align="center"><img src="screenshots/somnus-pixel-pocket/preview.webp" alt="Pixel Pocket: dark and light"><br><b>Pixel Pocket</b> · <code>pixel-pocket</code><br><sub><a href="screenshots/somnus-pixel-pocket/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-pocket/light.webp">Light</a></sub></td>
 <td width="33%" align="center"><img src="screenshots/somnus-pixel-campfire/preview.webp" alt="Pixel Campfire: dark and light"><br><b>Pixel Campfire</b> · <code>pixel-campfire</code><br><sub><a href="screenshots/somnus-pixel-campfire/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-campfire/light.webp">Light</a></sub></td>
 <td width="33%" align="center"><img src="screenshots/somnus-pixel-reef/preview.webp" alt="Pixel Reef: dark and light"><br><b>Pixel Reef</b> · <code>pixel-reef</code><br><sub><a href="screenshots/somnus-pixel-reef/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-reef/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-pixel-metropolis/preview.webp" alt="Pixel Metropolis: dark and light"><br><b>Pixel Metropolis</b> · <code>pixel-metropolis</code><br><sub><a href="screenshots/somnus-pixel-metropolis/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-metropolis/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-pixel-express/preview.webp" alt="Pixel Express: dark and light"><br><b>Pixel Express</b> · <code>pixel-express</code><br><sub><a href="screenshots/somnus-pixel-express/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-express/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-pixel-hamlet/preview.webp" alt="Pixel Hamlet: dark and light"><br><b>Pixel Hamlet</b> · <code>pixel-hamlet</code><br><sub><a href="screenshots/somnus-pixel-hamlet/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-hamlet/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-pixel-liftoff/preview.webp" alt="Pixel Liftoff: dark and light"><br><b>Pixel Liftoff</b> · <code>pixel-liftoff</code><br><sub><a href="screenshots/somnus-pixel-liftoff/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-liftoff/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-pixel-pentomino/preview.webp" alt="Pixel Pentomino: dark and light"><br><b>Pixel Pentomino</b> · <code>pixel-pentomino</code><br><sub><a href="screenshots/somnus-pixel-pentomino/dark.webp">Dark</a> · <a href="screenshots/somnus-pixel-pentomino/light.webp">Light</a></sub></td>
+<td width="33%"></td></tr>
 </table>
 
-### Lab · 6
+### Lab · 16
 
-For the nerds: an orrery, Conway's Life, a circuit board, falling hex, a Hilbert curve and a pendulum wave.
+For the nerds.
 
 <table>
 <tr><td width="33%" align="center"><img src="screenshots/somnus-orrery/preview.webp" alt="Orrery: dark and light"><br><b>Orrery</b> · <code>orrery</code><br><sub><a href="screenshots/somnus-orrery/dark.webp">Dark</a> · <a href="screenshots/somnus-orrery/light.webp">Light</a></sub></td>
@@ -123,6 +129,31 @@ For the nerds: an orrery, Conway's Life, a circuit board, falling hex, a Hilbert
 <tr><td width="33%" align="center"><img src="screenshots/somnus-cascade/preview.webp" alt="Cascade: dark and light"><br><b>Cascade</b> · <code>cascade</code><br><sub><a href="screenshots/somnus-cascade/dark.webp">Dark</a> · <a href="screenshots/somnus-cascade/light.webp">Light</a></sub></td>
 <td width="33%" align="center"><img src="screenshots/somnus-hilbert/preview.webp" alt="Hilbert: dark and light"><br><b>Hilbert</b> · <code>hilbert</code><br><sub><a href="screenshots/somnus-hilbert/dark.webp">Dark</a> · <a href="screenshots/somnus-hilbert/light.webp">Light</a></sub></td>
 <td width="33%" align="center"><img src="screenshots/somnus-harmonic/preview.webp" alt="Harmonic: dark and light"><br><b>Harmonic</b> · <code>harmonic</code><br><sub><a href="screenshots/somnus-harmonic/dark.webp">Dark</a> · <a href="screenshots/somnus-harmonic/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-sorter/preview.webp" alt="Sorter: dark and light"><br><b>Sorter</b> · <code>sorter</code><br><sub><a href="screenshots/somnus-sorter/dark.webp">Dark</a> · <a href="screenshots/somnus-sorter/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-maze/preview.webp" alt="Maze: dark and light"><br><b>Maze</b> · <code>maze</code><br><sub><a href="screenshots/somnus-maze/dark.webp">Dark</a> · <a href="screenshots/somnus-maze/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-branches/preview.webp" alt="Branches: dark and light"><br><b>Branches</b> · <code>branches</code><br><sub><a href="screenshots/somnus-branches/dark.webp">Dark</a> · <a href="screenshots/somnus-branches/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-attractor/preview.webp" alt="Attractor: dark and light"><br><b>Attractor</b> · <code>attractor</code><br><sub><a href="screenshots/somnus-attractor/dark.webp">Dark</a> · <a href="screenshots/somnus-attractor/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-epicycles/preview.webp" alt="Epicycles: dark and light"><br><b>Epicycles</b> · <code>epicycles</code><br><sub><a href="screenshots/somnus-epicycles/dark.webp">Dark</a> · <a href="screenshots/somnus-epicycles/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-rule-110/preview.webp" alt="Rule 110: dark and light"><br><b>Rule 110</b> · <code>rule-110</code><br><sub><a href="screenshots/somnus-rule-110/dark.webp">Dark</a> · <a href="screenshots/somnus-rule-110/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-mandelbrot/preview.webp" alt="Mandelbrot: dark and light"><br><b>Mandelbrot</b> · <code>mandelbrot</code><br><sub><a href="screenshots/somnus-mandelbrot/dark.webp">Dark</a> · <a href="screenshots/somnus-mandelbrot/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-counter/preview.webp" alt="Counter: dark and light"><br><b>Counter</b> · <code>counter</code><br><sub><a href="screenshots/somnus-counter/dark.webp">Dark</a> · <a href="screenshots/somnus-counter/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-crt/preview.webp" alt="CRT: dark and light"><br><b>CRT</b> · <code>crt</code><br><sub><a href="screenshots/somnus-crt/dark.webp">Dark</a> · <a href="screenshots/somnus-crt/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-crt-amber/preview.webp" alt="CRT Amber: dark and light"><br><b>CRT Amber</b> · <code>crt-amber</code><br><sub><a href="screenshots/somnus-crt-amber/dark.webp">Dark</a> · <a href="screenshots/somnus-crt-amber/light.webp">Light</a></sub></td>
+<td width="33%"></td>
+<td width="33%"></td></tr>
+</table>
+
+### Wonders · 5
+
+Backdrops that answer you instead of a clock: two follow your place in the chat, one grows only while the agent works, one keeps a cat on the chat bar, one sets the chat as a book.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-sundial/preview.webp" alt="Sundial: dark and light"><br><b>Sundial</b> · <code>sundial</code><br><sub><a href="screenshots/somnus-sundial/dark.webp">Dark</a> · <a href="screenshots/somnus-sundial/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-fathom/preview.webp" alt="Fathom: dark and light"><br><b>Fathom</b> · <code>fathom</code><br><sub><a href="screenshots/somnus-fathom/dark.webp">Dark</a> · <a href="screenshots/somnus-fathom/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-bonsai/preview.webp" alt="Bonsai: dark and light"><br><b>Bonsai</b> · <code>bonsai</code><br><sub><a href="screenshots/somnus-bonsai/dark.webp">Dark</a> · <a href="screenshots/somnus-bonsai/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-sidekick/preview.webp" alt="Sidekick: dark and light"><br><b>Sidekick</b> · <code>sidekick</code><br><sub><a href="screenshots/somnus-sidekick/dark.webp">Dark</a> · <a href="screenshots/somnus-sidekick/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-folio/preview.webp" alt="Folio: dark and light"><br><b>Folio</b> · <code>folio</code><br><sub><a href="screenshots/somnus-folio/dark.webp">Dark</a> · <a href="screenshots/somnus-folio/light.webp">Light</a></sub></td>
+<td width="33%"></td></tr>
 </table>
 
 ### Insomnia · 12
@@ -372,6 +403,38 @@ Mid-grey tool chrome, dense and neutral, like a design tool.
 <tr><td width="33%" align="center"><img src="screenshots/somnus-atelier-high-contrast/preview.webp" alt="Atelier High Contrast: dark and light"><br><b>Atelier High Contrast</b> · <code>atelier-high-contrast</code><br><sub><a href="screenshots/somnus-atelier-high-contrast/dark.webp">Dark</a> · <a href="screenshots/somnus-atelier-high-contrast/light.webp">Light</a></sub></td>
 <td width="33%"></td>
 <td width="33%"></td></tr>
+</table>
+
+### Plain · 9
+
+Nothing behind the chat at all.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-plain/preview.webp" alt="Plain: dark and light"><br><b>Plain</b> · <code>plain</code><br><sub><a href="screenshots/somnus-plain/dark.webp">Dark</a> · <a href="screenshots/somnus-plain/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-plain-graphite/preview.webp" alt="Plain Graphite: dark and light"><br><b>Plain Graphite</b> · <code>plain-graphite</code><br><sub><a href="screenshots/somnus-plain-graphite/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-graphite/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-plain-slate/preview.webp" alt="Plain Slate: dark and light"><br><b>Plain Slate</b> · <code>plain-slate</code><br><sub><a href="screenshots/somnus-plain-slate/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-slate/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-plain-pine/preview.webp" alt="Plain Pine: dark and light"><br><b>Plain Pine</b> · <code>plain-pine</code><br><sub><a href="screenshots/somnus-plain-pine/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-pine/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-plain-plum/preview.webp" alt="Plain Plum: dark and light"><br><b>Plain Plum</b> · <code>plain-plum</code><br><sub><a href="screenshots/somnus-plain-plum/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-plum/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-plain-ember/preview.webp" alt="Plain Ember: dark and light"><br><b>Plain Ember</b> · <code>plain-ember</code><br><sub><a href="screenshots/somnus-plain-ember/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-ember/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-plain-deep-sea/preview.webp" alt="Plain Deep Sea: dark and light"><br><b>Plain Deep Sea</b> · <code>plain-deep-sea</code><br><sub><a href="screenshots/somnus-plain-deep-sea/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-deep-sea/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-plain-dune/preview.webp" alt="Plain Dune: dark and light"><br><b>Plain Dune</b> · <code>plain-dune</code><br><sub><a href="screenshots/somnus-plain-dune/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-dune/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-plain-high-contrast/preview.webp" alt="Plain High Contrast: dark and light"><br><b>Plain High Contrast</b> · <code>plain-high-contrast</code><br><sub><a href="screenshots/somnus-plain-high-contrast/dark.webp">Dark</a> · <a href="screenshots/somnus-plain-high-contrast/light.webp">Light</a></sub></td></tr>
+</table>
+
+### Quiet · 9
+
+The plain one for daylight: soft paper, rounded controls, and nothing behind the chat.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-quiet/preview.webp" alt="Quiet: dark and light"><br><b>Quiet</b> · <code>quiet</code><br><sub><a href="screenshots/somnus-quiet/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-quiet-rose/preview.webp" alt="Quiet Rose: dark and light"><br><b>Quiet Rose</b> · <code>quiet-rose</code><br><sub><a href="screenshots/somnus-quiet-rose/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-rose/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-quiet-sage/preview.webp" alt="Quiet Sage: dark and light"><br><b>Quiet Sage</b> · <code>quiet-sage</code><br><sub><a href="screenshots/somnus-quiet-sage/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-sage/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-quiet-sky/preview.webp" alt="Quiet Sky: dark and light"><br><b>Quiet Sky</b> · <code>quiet-sky</code><br><sub><a href="screenshots/somnus-quiet-sky/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-sky/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-quiet-sand/preview.webp" alt="Quiet Sand: dark and light"><br><b>Quiet Sand</b> · <code>quiet-sand</code><br><sub><a href="screenshots/somnus-quiet-sand/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-sand/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-quiet-iris/preview.webp" alt="Quiet Iris: dark and light"><br><b>Quiet Iris</b> · <code>quiet-iris</code><br><sub><a href="screenshots/somnus-quiet-iris/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-iris/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/somnus-quiet-clay/preview.webp" alt="Quiet Clay: dark and light"><br><b>Quiet Clay</b> · <code>quiet-clay</code><br><sub><a href="screenshots/somnus-quiet-clay/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-clay/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-quiet-ink/preview.webp" alt="Quiet Ink: dark and light"><br><b>Quiet Ink</b> · <code>quiet-ink</code><br><sub><a href="screenshots/somnus-quiet-ink/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-ink/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/somnus-quiet-high-contrast/preview.webp" alt="Quiet High Contrast: dark and light"><br><b>Quiet High Contrast</b> · <code>quiet-high-contrast</code><br><sub><a href="screenshots/somnus-quiet-high-contrast/dark.webp">Dark</a> · <a href="screenshots/somnus-quiet-high-contrast/light.webp">Light</a></sub></td></tr>
 </table>
 
 

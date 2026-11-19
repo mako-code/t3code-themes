@@ -225,6 +225,51 @@
     "preview": "screenshots/somnus-pixel-reef/preview.webp"
   },
   {
+    "id": "somnus-pixel-metropolis",
+    "name": "Somnus · Pixel Metropolis",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A city going by at night: three skylines at three speeds, windows going out and coming back on, an airship overhead.",
+    "file": "themes/somnus-pixel-metropolis.json",
+    "preview": "screenshots/somnus-pixel-metropolis/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-express",
+    "name": "Somnus · Pixel Express",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A night train with its lamps lit, steaming at a halt. The country only goes by while the agent works.",
+    "file": "themes/somnus-pixel-express.json",
+    "preview": "screenshots/somnus-pixel-express/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-hamlet",
+    "name": "Somnus · Pixel Hamlet",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A village under snow: lit windows, smoke from every chimney, snow coming down.",
+    "file": "themes/somnus-pixel-hamlet.json",
+    "preview": "screenshots/somnus-pixel-hamlet/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-liftoff",
+    "name": "Somnus · Pixel Liftoff",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A rocket holding station over the curve of a world. While the agent works, the stars stream past.",
+    "file": "themes/somnus-pixel-liftoff.json",
+    "preview": "screenshots/somnus-pixel-liftoff/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-pentomino",
+    "name": "Somnus · Pixel Pentomino",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "The twelve pentominoes packing themselves into their 6 by 10 box: a real solution, found by search.",
+    "file": "themes/somnus-pixel-pentomino.json",
+    "preview": "screenshots/somnus-pixel-pentomino/preview.webp"
+  },
+  {
     "id": "somnus-orrery",
     "name": "Somnus · Orrery",
     "group": "Lab",
@@ -277,6 +322,141 @@
     "about": "A pendulum wave: eleven pendulums, each a little quicker than the last, falling in and out of step every ninety seconds.",
     "file": "themes/somnus-harmonic.json",
     "preview": "screenshots/somnus-harmonic/preview.webp"
+  },
+  {
+    "id": "somnus-sorter",
+    "name": "Somnus · Sorter",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A bubble sort of twelve bars, every comparison shown: a marker under the pair being compared, the larger one moving right. Then it shuffles and starts again.",
+    "file": "themes/somnus-sorter.json",
+    "preview": "screenshots/somnus-sorter/preview.webp"
+  },
+  {
+    "id": "somnus-maze",
+    "name": "Somnus · Maze",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A maze cut by a random walk, and the shortest way through it, found breadth first and drawn from the way in to the way out.",
+    "file": "themes/somnus-maze.json",
+    "preview": "screenshots/somnus-maze/preview.webp"
+  },
+  {
+    "id": "somnus-branches",
+    "name": "Somnus · Branches",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A commit graph drawing itself: three branches, two merges, and the heads pulsing where the work is.",
+    "file": "themes/somnus-branches.json",
+    "preview": "screenshots/somnus-branches/preview.webp"
+  },
+  {
+    "id": "somnus-attractor",
+    "name": "Somnus · Attractor",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The Lorenz attractor, integrated from its three equations, with two points going round it that never repeat a lap.",
+    "file": "themes/somnus-attractor.json",
+    "preview": "screenshots/somnus-attractor/preview.webp"
+  },
+  {
+    "id": "somnus-epicycles",
+    "name": "Somnus · Epicycles",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "Four circles turning on one another draw a square wave: the first four terms of its Fourier series.",
+    "file": "themes/somnus-epicycles.json",
+    "preview": "screenshots/somnus-epicycles/preview.webp"
+  },
+  {
+    "id": "somnus-rule-110",
+    "name": "Somnus · Rule 110",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The cellular automaton that can compute anything, grown a row at a time from a single cell.",
+    "file": "themes/somnus-rule-110.json",
+    "preview": "screenshots/somnus-rule-110/preview.webp"
+  },
+  {
+    "id": "somnus-mandelbrot",
+    "name": "Somnus · Mandelbrot",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The Mandelbrot set by escape time, in square pixels, its outer bands breathing.",
+    "file": "themes/somnus-mandelbrot.json",
+    "preview": "screenshots/somnus-mandelbrot/preview.webp"
+  },
+  {
+    "id": "somnus-counter",
+    "name": "Somnus · Counter",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "Eight lamps counting in binary, each one half as fast as the one to its right, and the same number in hex.",
+    "file": "themes/somnus-counter.json",
+    "preview": "screenshots/somnus-counter/preview.webp"
+  },
+  {
+    "id": "somnus-crt",
+    "name": "Somnus · CRT",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A green phosphor terminal: scan lines and a vignette over the whole window, text that glows, everything in mono.",
+    "file": "themes/somnus-crt.json",
+    "preview": "screenshots/somnus-crt/preview.webp"
+  },
+  {
+    "id": "somnus-crt-amber",
+    "name": "Somnus · CRT Amber",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The amber tube: the same terminal in the warmer phosphor.",
+    "file": "themes/somnus-crt-amber.json",
+    "preview": "screenshots/somnus-crt-amber/preview.webp"
+  },
+  {
+    "id": "somnus-sundial",
+    "name": "Somnus · Sundial",
+    "group": "Wonders",
+    "appearance": "light",
+    "about": "Scroll back through the day: the sun (the moon, by night) crosses the sky as you scroll the chat, low in the east at the first message and high at the last, and the near hills slide past the far ones.",
+    "file": "themes/somnus-sundial.json",
+    "preview": "screenshots/somnus-sundial/preview.webp"
+  },
+  {
+    "id": "somnus-fathom",
+    "name": "Somnus · Fathom",
+    "group": "Wonders",
+    "appearance": "dark",
+    "about": "A dive: the first message is at the surface, light coming down in shafts. Scroll, and the shafts thin out while a gauge in the corner counts the metres down.",
+    "file": "themes/somnus-fathom.json",
+    "preview": "screenshots/somnus-fathom/preview.webp"
+  },
+  {
+    "id": "somnus-bonsai",
+    "name": "Somnus · Bonsai",
+    "group": "Wonders",
+    "appearance": "light",
+    "about": "A bonsai that grows only while the agent works: a sapling when you open the app, full grown after a quarter of an hour of work, in blossom a little after that.",
+    "file": "themes/somnus-bonsai.json",
+    "preview": "screenshots/somnus-bonsai/preview.webp"
+  },
+  {
+    "id": "somnus-sidekick",
+    "name": "Somnus · Sidekick",
+    "group": "Wonders",
+    "appearance": "dark",
+    "about": "A cat on the chat bar. It sleeps while nothing happens, sits up and watches while you type, and gets to work when the agent does.",
+    "file": "themes/somnus-sidekick.json",
+    "preview": "screenshots/somnus-sidekick/preview.webp"
+  },
+  {
+    "id": "somnus-folio",
+    "name": "Somnus · Folio",
+    "group": "Wonders",
+    "appearance": "light",
+    "about": "The chat set as a book: a drop capital to open each answer, small capitals for headings, a fleuron where a rule would be, and a page number in roman numerals that follows your place.",
+    "file": "themes/somnus-folio.json",
+    "preview": "screenshots/somnus-folio/preview.webp"
   },
   {
     "id": "somnus-insomnia",
@@ -1456,5 +1636,167 @@
     "about": "Atelier with stronger lines and brighter secondary text.",
     "file": "themes/somnus-atelier-high-contrast.json",
     "preview": "screenshots/somnus-atelier-high-contrast/preview.webp"
+  },
+  {
+    "id": "somnus-plain",
+    "name": "Somnus · Plain",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Neutral greys, a slate accent.",
+    "file": "themes/somnus-plain.json",
+    "preview": "screenshots/somnus-plain/preview.webp"
+  },
+  {
+    "id": "somnus-plain-graphite",
+    "name": "Somnus · Plain Graphite",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "No colour at all.",
+    "file": "themes/somnus-plain-graphite.json",
+    "preview": "screenshots/somnus-plain-graphite/preview.webp"
+  },
+  {
+    "id": "somnus-plain-slate",
+    "name": "Somnus · Plain Slate",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Cool greys, sky blue.",
+    "file": "themes/somnus-plain-slate.json",
+    "preview": "screenshots/somnus-plain-slate/preview.webp"
+  },
+  {
+    "id": "somnus-plain-pine",
+    "name": "Somnus · Plain Pine",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Dark fir, sage green.",
+    "file": "themes/somnus-plain-pine.json",
+    "preview": "screenshots/somnus-plain-pine/preview.webp"
+  },
+  {
+    "id": "somnus-plain-plum",
+    "name": "Somnus · Plain Plum",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Plum, violet.",
+    "file": "themes/somnus-plain-plum.json",
+    "preview": "screenshots/somnus-plain-plum/preview.webp"
+  },
+  {
+    "id": "somnus-plain-ember",
+    "name": "Somnus · Plain Ember",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Red-black, ember orange.",
+    "file": "themes/somnus-plain-ember.json",
+    "preview": "screenshots/somnus-plain-ember/preview.webp"
+  },
+  {
+    "id": "somnus-plain-deep-sea",
+    "name": "Somnus · Plain Deep Sea",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Abyssal blue, ocean blue.",
+    "file": "themes/somnus-plain-deep-sea.json",
+    "preview": "screenshots/somnus-plain-deep-sea/preview.webp"
+  },
+  {
+    "id": "somnus-plain-dune",
+    "name": "Somnus · Plain Dune",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Warm greys, sand.",
+    "file": "themes/somnus-plain-dune.json",
+    "preview": "screenshots/somnus-plain-dune/preview.webp"
+  },
+  {
+    "id": "somnus-plain-high-contrast",
+    "name": "Somnus · Plain High Contrast",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Plain with stronger lines and brighter secondary text.",
+    "file": "themes/somnus-plain-high-contrast.json",
+    "preview": "screenshots/somnus-plain-high-contrast/preview.webp"
+  },
+  {
+    "id": "somnus-quiet",
+    "name": "Somnus · Quiet",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Soft white, a slate accent.",
+    "file": "themes/somnus-quiet.json",
+    "preview": "screenshots/somnus-quiet/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-rose",
+    "name": "Somnus · Quiet Rose",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "A dusty pink accent.",
+    "file": "themes/somnus-quiet-rose.json",
+    "preview": "screenshots/somnus-quiet-rose/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-sage",
+    "name": "Somnus · Quiet Sage",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Green-grey paper, sage.",
+    "file": "themes/somnus-quiet-sage.json",
+    "preview": "screenshots/somnus-quiet-sage/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-sky",
+    "name": "Somnus · Quiet Sky",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "A sky blue accent.",
+    "file": "themes/somnus-quiet-sky.json",
+    "preview": "screenshots/somnus-quiet-sky/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-sand",
+    "name": "Somnus · Quiet Sand",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Warm paper, sand.",
+    "file": "themes/somnus-quiet-sand.json",
+    "preview": "screenshots/somnus-quiet-sand/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-iris",
+    "name": "Somnus · Quiet Iris",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "An iris accent.",
+    "file": "themes/somnus-quiet-iris.json",
+    "preview": "screenshots/somnus-quiet-iris/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-clay",
+    "name": "Somnus · Quiet Clay",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "A clay accent.",
+    "file": "themes/somnus-quiet-clay.json",
+    "preview": "screenshots/somnus-quiet-clay/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-ink",
+    "name": "Somnus · Quiet Ink",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Black on soft white.",
+    "file": "themes/somnus-quiet-ink.json",
+    "preview": "screenshots/somnus-quiet-ink/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-high-contrast",
+    "name": "Somnus · Quiet High Contrast",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Quiet with stronger lines and brighter secondary text.",
+    "file": "themes/somnus-quiet-high-contrast.json",
+    "preview": "screenshots/somnus-quiet-high-contrast/preview.webp"
   }
 ]
