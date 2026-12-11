@@ -21,6 +21,9 @@ curl -fsSL https://raw.githubusercontent.com/mako-code/t3code-themes/main/instal
 
 # a whole family
 curl -fsSL https://raw.githubusercontent.com/mako-code/t3code-themes/main/install.sh | sh -s -- --group pixel
+
+# six quiet themes for reviewing code
+curl -fsSL https://raw.githubusercontent.com/mako-code/t3code-themes/main/install.sh | sh -s -- --group review
 ```
 
 From a clone the same script also lists, updates and removes:
@@ -52,7 +55,7 @@ Press <kbd>⌘</kbd><kbd>⌥</kbd><kbd>A</kbd> (<kbd>Ctrl</kbd><kbd>Alt</kbd><kb
 ## Trouble
 
 - **A theme is missing from the list.** There are more than 32 files in the themes folder; `./install.sh --list` counts them.
-- **Something looks off after a T3 Code update.** The themes restyle the app with CSS and were made against the nightly of November 2026. Please [open an issue](https://github.com/mako-code/t3code-themes/issues/new/choose) with a screenshot.
+- **Something looks off after a T3 Code update.** The themes restyle the app with CSS. Please [open an issue](https://github.com/mako-code/t3code-themes/issues/new/choose) with the theme name, your T3 Code version and a screenshot.
 - **The backdrop is too much.** Turn it down in the [Studio](https://mako-code.github.io/t3code-themes/studio/), or switch on *Reduce motion* in your system settings: everything then holds still.
 - **The mobile app** has its own themes; these do not apply there.
 
