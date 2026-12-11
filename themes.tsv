@@ -23,12 +23,180 @@ somnus-pixel-cosmos	Pixel	dark	Somnus · Pixel Cosmos	Deep space: a ringed plane
 somnus-pixel-pocket	Pixel	light	Somnus · Pixel Pocket	A pocket console: the dot matrix showing through, and a small creature that hops and blinks.
 somnus-pixel-campfire	Pixel	dark	Somnus · Pixel Campfire	A fire in the pines: flames flickering, embers going up, stars out.
 somnus-pixel-reef	Pixel	dark	Somnus · Pixel Reef	Square fish gliding past, weed swaying, bubbles going up.
+somnus-pixel-metropolis	Pixel	dark	Somnus · Pixel Metropolis	A city going by at night: three skylines at three speeds, windows going out and coming back on, an airship overhead.
+somnus-pixel-express	Pixel	dark	Somnus · Pixel Express	A night train with its lamps lit, steaming at a halt. The country only goes by while the agent works.
+somnus-pixel-hamlet	Pixel	dark	Somnus · Pixel Hamlet	A village under snow: lit windows, smoke from every chimney, snow coming down.
+somnus-pixel-liftoff	Pixel	dark	Somnus · Pixel Liftoff	A rocket holding station over the curve of a world. While the agent works, the stars stream past.
+somnus-pixel-pentomino	Pixel	dark	Somnus · Pixel Pentomino	The twelve pentominoes packing themselves into their 6 by 10 box: a real solution, found by search.
 somnus-orrery	Lab	dark	Somnus · Orrery	A model solar system: four planets on their rings round a sun, each keeping its own year, one with a moon.
 somnus-automata	Lab	dark	Somnus · Automata	Conway's Game of Life: two gliders crossing the chat a generation at a time, a blinker keeping time.
 somnus-circuit	Lab	dark	Somnus · Circuit	A circuit board: traces fanning out from a chip to their vias, signals running home along them.
 somnus-cascade	Lab	dark	Somnus · Cascade	Columns of hex falling down a green screen, their tails fading.
 somnus-hilbert	Lab	dark	Somnus · Hilbert	A space-filling curve, and two points of light working their way along all 1,023 of its turns.
 somnus-harmonic	Lab	dark	Somnus · Harmonic	A pendulum wave: eleven pendulums, each a little quicker than the last, falling in and out of step every ninety seconds.
+somnus-sorter	Lab	dark	Somnus · Sorter	A bubble sort of twelve bars, every comparison shown: a marker under the pair being compared, the larger one moving right. Then it shuffles and starts again.
+somnus-maze	Lab	dark	Somnus · Maze	A maze cut by a random walk, and the shortest way through it, found breadth first and drawn from the way in to the way out.
+somnus-branches	Lab	dark	Somnus · Branches	A commit graph drawing itself: three branches, two merges, and the heads pulsing where the work is.
+somnus-attractor	Lab	dark	Somnus · Attractor	The Lorenz attractor, integrated from its three equations, with two points going round it that never repeat a lap.
+somnus-epicycles	Lab	dark	Somnus · Epicycles	Four circles turning on one another draw a square wave: the first four terms of its Fourier series.
+somnus-rule-110	Lab	dark	Somnus · Rule 110	The cellular automaton that can compute anything, grown a row at a time from a single cell.
+somnus-mandelbrot	Lab	dark	Somnus · Mandelbrot	The Mandelbrot set by escape time, in square pixels, its outer bands breathing.
+somnus-counter	Lab	dark	Somnus · Counter	Eight lamps counting in binary, each one half as fast as the one to its right, and the same number in hex.
+somnus-crt	Lab	dark	Somnus · CRT	A green phosphor terminal: scan lines and a vignette over the whole window, text that glows, everything in mono.
+somnus-crt-amber	Lab	dark	Somnus · CRT Amber	The amber tube: the same terminal in the warmer phosphor.
+somnus-sundial	Wonders	light	Somnus · Sundial	Scroll back through the day: the sun (the moon, by night) crosses the sky as you scroll the chat, low in the east at the first message and high at the last, and the near hills slide past the far ones.
+somnus-fathom	Wonders	dark	Somnus · Fathom	A dive: the first message is at the surface, light coming down in shafts. Scroll, and the shafts thin out while a gauge in the corner counts the metres down.
+somnus-bonsai	Wonders	light	Somnus · Bonsai	A bonsai that grows only while the agent works: a sapling when you open the app, full grown after a quarter of an hour of work, in blossom a little after that.
+somnus-sidekick	Wonders	dark	Somnus · Sidekick	A cat on the chat bar. It sleeps while nothing happens, sits up and watches while you type, and gets to work when the agent does.
+somnus-folio	Wonders	light	Somnus · Folio	The chat set as a book: a drop capital to open each answer, small capitals for headings, a fleuron where a rule would be, and a page number in roman numerals that follows your place.
+somnus-backplane	Workbench	dark	Somnus · Backplane	Blue-grey steel and soft chalk text. Code sits one step below the conversation.
+somnus-linter	Workbench	light	Somnus · Linter	Muted green-grey surfaces, bottle-green controls and an ochre cursor.
+somnus-localhost	Workbench	dark	Somnus · Localhost	A touch of mauve on a neutral editor. Blue marks the terminal cursor.
+somnus-foundry	Workbench	dark	Somnus · Foundry	Iron, bronze and flax. Warm neutrals carry most of the interface.
+somnus-typeset	Workbench	light	Somnus · Typeset	Navy type on pale blue. A mint cursor stands apart from selected items.
+somnus-workbench-zinc	Workbench	dark	Somnus · Workbench Zinc	Cool zinc panels with a neutral selection and a single copper cursor.
+somnus-lights-out	Nightshift	dark	Somnus · Lights Out	An almost black editor with slate-blue links and silver type.
+somnus-emberwatch	Nightshift	dark	Somnus · Emberwatch	Tobacco, peach and warm stone keep the evening palette low in blue.
+somnus-night-ferry	Nightshift	dark	Somnus · Night Ferry	Petrol blue with mist lettering. Pale copper picks out the insertion point.
+somnus-black-pine	Nightshift	dark	Somnus · Black Pine	A green-black canvas and soft fern actions. Gold stays in the terminal.
+somnus-mulberry	Nightshift	dark	Somnus · Mulberry	Aubergine shadows, powder-violet controls and a pale coral cursor.
+somnus-moonless	Nightshift	dark	Somnus · Moonless	A true black canvas with grey steps for code, controls and selections. Color is reserved for status.
+somnus-oat-paper	Daybook	light	Somnus · Oat Paper	Oatmeal paper with coffee-brown text and a green cursor.
+somnus-daybreak	Daybook	light	Somnus · Daybreak	Apricot in the editor, coral for actions, periwinkle in the terminal.
+somnus-tracing-paper	Daybook	light	Somnus · Tracing Paper	Cloudy blue paper and a darker desk behind the sidebar.
+somnus-sage-desk	Daybook	light	Somnus · Sage Desk	An olive cast keeps the bright surfaces close together.
+somnus-daybook-blush	Daybook	light	Somnus · Daybook Blush	Dusty rose and a plum-black pen. Code sits on pink-white paper.
+somnus-overcast	Daybook	light	Somnus · Overcast	A darker daylight setting. Cool grey text, slate borders and a restrained blue cursor.
+somnus-vt-green	Console	dark	Somnus · VT Green	Bottle glass and green phosphor. A pale lime cursor marks the prompt.
+somnus-warm-boot	Console	dark	Somnus · Warm Boot	An amber console with unbroken operators and honey-colored selections.
+somnus-serial-port	Console	dark	Somnus · Serial Port	Pale cyan on blue-black. The terminal runs a shade darker than the chat.
+somnus-runlevel	Console	dark	Somnus · Runlevel	Violet shell, ice-blue prompt and softly separated command surfaces.
+somnus-line-printer	Console	light	Somnus · Line Printer	Green-bar paper without the stripes. Monospaced prompts and muted ink.
+somnus-shell-pearl	Console	light	Somnus · Shell Pearl	Pearl-grey commands with an oxblood cursor. A near-neutral console in either mode.
+somnus-patch-set	Review	dark	Somnus · Patch Set	Slate and indigo leave mint and coral for changes. Search uses amber.
+somnus-side-by-side	Review	light	Somnus · Side by Side	Blue additions and russet deletions on a cool porcelain code surface.
+somnus-staging	Review	dark	Somnus · Staging	Brass for actions. Deep teal and burnt orange separate the two sides of a change.
+somnus-cherry-pick	Review	light	Somnus · Cherry Pick	Berry controls with evergreen and cranberry change colors.
+somnus-reflog	Review	dark	Somnus · Reflog	Lavender actions, a pale orange selection and cobalt against red for revisions.
+somnus-fast-forward	Review	light	Somnus · Fast Forward	Forest panels with aqua and magenta changes. The search highlight stays warm.
+somnus-page-proof	Reading	light	Somnus · Page Proof	A serif text face on book paper. Clear blue marks the cursor.
+somnus-margin-note	Reading	light	Somnus · Margin Note	Navy headings and sans-serif paragraphs, with cherry for the terminal.
+somnus-fountain-pen	Reading	dark	Somnus · Fountain Pen	Bottle-green pages with a clear serif body and subdued teal links.
+somnus-colophon	Reading	dark	Somnus · Colophon	Plum and lavender. Serif titles separate sections in a long explanation.
+somnus-galley	Reading	light	Somnus · Galley	Grey proof paper with a serif reading face and steel-blue links.
+somnus-errata	Reading	dark	Somnus · Errata	Brick-red marks and warm parchment. The code type stays separate from the body.
+somnus-achrome	Unison	dark	Somnus · Achrome	Greys from charcoal to chalk. Only system states use color.
+somnus-blue-steel	Unison	dark	Somnus · Blue Steel	A single family of blue greys. The composer is just a little lighter.
+somnus-green-screen	Unison	light	Somnus · Green Screen	One shade of green at different depths from editor to terminal.
+somnus-umber	Unison	light	Somnus · Umber	Walnut type, sand panels and a brown cursor on a continuous surface.
+somnus-violet-grey	Unison	dark	Somnus · Violet Grey	Violet kept close to grey, from the drawer to the chat.
+somnus-graphite-blue	Unison	dark	Somnus · Graphite Blue	A petrol undertone in graphite. Quiet surfaces keep attention on the code.
+somnus-keyline	Clarity	dark	Somnus · Keyline	Gold on deep navy in the dark. Cobalt on cool white in the light.
+somnus-halide	Clarity	light	Somnus · Halide	Icy cyan controls and amber search marks with a crisp boundary around code.
+somnus-inkstone	Clarity	dark	Somnus · Inkstone	Nearly black and white. Bold boundaries and an achromatic cursor.
+somnus-carbon-copy	Clarity	light	Somnus · Carbon Copy	A warm high-contrast setting. Dark brown type and teal search matches.
+somnus-focus-mode	Clarity	dark	Somnus · Focus Mode	Light violet and sea glass. A bright ring follows keyboard focus.
+somnus-sharp-mint	Clarity	dark	Somnus · Sharp Mint	A high-contrast green workbench. Peach marks the cursor and the current match.
+somnus-alpenglow	Journeys	dark	Somnus · Alpenglow	A red cable car glides between snowfields as the last coral light catches the ridges.
+somnus-breakwater	Journeys	dark	Somnus · Breakwater	A striped lighthouse on the headland sweeps a beam over the waves. A sailboat crosses the bay.
+somnus-silk-road	Journeys	light	Somnus · Silk Road	A camel caravan follows the dune line past a cluster of palms. Copper, sand and pool blue.
+somnus-mistral	Journeys	light	Somnus · Mistral	Striped balloons float above banks of cloud. By night the baskets carry little pools of fire.
+somnus-cypress	Journeys	light	Somnus · Cypress	A hill town in ochre, long rows of vines and a swallow wheeling above the bell tower.
+somnus-canopy	Journeys	dark	Somnus · Canopy	Banana leaves and split foliage frame the chat. A hummingbird hovers at a heliconia.
+somnus-longplay	Workshop	dark	Somnus · Longplay	A turntable with a moving label, a hinged tonearm and a pair of level meters.
+somnus-escapement	Workshop	dark	Somnus · Escapement	Brass wheels mesh in a skeleton watch. Each turns at the speed set by its tooth count.
+somnus-darkroom	Workshop	dark	Somnus · Darkroom	An iris opens in the safelight above a strip of miniature landscape negatives.
+somnus-interchange	Workshop	light	Somnus · Interchange	Three trains share an interchange on a pocket transit map. Each runs on its own timetable.
+somnus-jacquard	Workshop	light	Somnus · Jacquard	A shuttle carries a thread through rows of woven diamonds. Rose, olive and unbleached linen.
+somnus-plotter	Workshop	dark	Somnus · Plotter	A pair of pen arms trace interlocking curves on a ruled bed.
+somnus-cloud-courier	Arcade	light	Somnus · Cloud Courier	A little red mail plane threads its way through floating islands.
+somnus-moon-pool	Arcade	dark	Somnus · Moon Pool	A yellow submersible explores a drowned city while bubble trails climb toward the light.
+somnus-matcha-run	Arcade	light	Somnus · Matcha Run	A fox crosses the paths of a hillside tea farm, between the rows and a vermilion gate.
+somnus-outrider	Arcade	dark	Somnus · Outrider	An electric blue roadster follows a violet highway into the striped sun.
+somnus-cold-storage	Arcade	dark	Somnus · Cold Storage	Drifting icebergs and a penguin on a tiny floe. Ice blue with a dash of tangerine.
+somnus-star-orchard	Arcade	light	Somnus · Star Orchard	A pollen courier visits an orchard of red apples, backed by an old windmill.
+somnus-dungeon-post	Arcade	dark	Somnus · Dungeon Post	An envelope with wings flits between the torches of a vaulted library.
+somnus-magma-lift	Arcade	dark	Somnus · Magma Lift	A mine cart crosses a trestle over a river of glowing lava.
+somnus-totality	Observatory	dark	Somnus · Totality	Light slips past a black disc. A bead of fire runs around its edge.
+somnus-selenite	Observatory	light	Somnus · Selenite	An almanac of the moon with eight phases and a cratered globe.
+somnus-perseid	Observatory	dark	Somnus · Perseid	Three ice-blue trails cross a rose horizon and a row of dark pines.
+somnus-transit-of-io	Observatory	dark	Somnus · Transit of Io	A striped gas giant, a red storm and the shadow of a passing moon.
+somnus-red-shift	Observatory	dark	Somnus · Red Shift	A spectroscope draws bright emission lines across a bank of red and amber. A reticle tracks the band.
+somnus-meridian	Observatory	light	Somnus · Meridian	A brass armillary sphere turns above an engraved compass rose.
+somnus-binary	Observatory	dark	Somnus · Binary	Twin stars circle a shared centre. Their tidal wakes entwine in cyan and pink.
+somnus-cape-north	Observatory	dark	Somnus · Cape North	A radio telescope listens beneath curtains of green and blue light.
+somnus-maidenhair	Botanica	light	Somnus · Maidenhair	Delicate branching ferns and a fiddlehead, in moss and celadon.
+somnus-ginkgo	Botanica	light	Somnus · Ginkgo	Fan leaves and their fine veins turn to gold. A single leaf drifts down.
+somnus-lavandula	Botanica	light	Somnus · Lavandula	Lavender spires carry violet buds. A tiny bee hovers over the stems.
+somnus-bitter-orange	Botanica	light	Somnus · Bitter Orange	Sliced citrus, white flowers and glossy leaves on unbleached cream.
+somnus-water-garden	Botanica	dark	Somnus · Water Garden	Carp slip under the lily pads. Concentric ripples spread from the open flowers.
+somnus-saffron-cap	Botanica	dark	Somnus · Saffron Cap	A mycologist’s collection of pleated caps, spores and a radial spore print.
+somnus-blue-thistle	Botanica	dark	Somnus · Blue Thistle	Steel-blue flowers, thorny leaves and a small silver moth.
+somnus-corn-poppy	Botanica	light	Somnus · Corn Poppy	Painted vermilion poppies stand among arching stems and dry seed heads.
+somnus-alcazar	Tessera	dark	Somnus · Alcazar	Interlaced eight-pointed stars, cream joints and a brass compass.
+somnus-fanlight	Tessera	dark	Somnus · Fanlight	Scalloped fans repeat in rows of fine brass wire over charcoal.
+somnus-confetti	Tessera	light	Somnus · Confetti	Chips of coral, lapis and jade set in a warm terrazzo floor.
+somnus-clerestory	Tessera	dark	Somnus · Clerestory	Two rose windows in cobalt glass. A small shaft of light crosses the tracery.
+somnus-bend	Tessera	light	Somnus · Bend	Quarter circles turn corners, cross and reconnect like painted wooden tracks.
+somnus-azulejo	Tessera	light	Somnus · Azulejo	Tin glaze and cobalt brushwork in the four corners of a square tile.
+somnus-isometric	Tessera	dark	Somnus · Isometric	Three rhombi fold into a cube. Look again and it becomes a stair.
+somnus-seigaiha	Tessera	light	Somnus · Seigaiha	Overlapping arcs run up a linen shore. A copper fish breaks the surface.
+somnus-sounding	Contour	dark	Somnus · Sounding	Depth lines surround a reef. A survey vessel traces the outer sounding.
+somnus-wire-range	Contour	dark	Somnus · Wire Range	A landscape built from two families of projected lines. Dawn moves over the ridge.
+somnus-lodestone	Contour	light	Somnus · Lodestone	Iron filings map the field between a pair of opposing poles.
+somnus-brocade	Contour	dark	Somnus · Brocade	Two ribbons of curved thread weave past one another in damson and gold.
+somnus-jetstream	Contour	light	Somnus · Jetstream	Wind vectors bend round a quiet eye. Red streamlines trace its edge.
+somnus-caustic	Contour	dark	Somnus · Caustic	Two slotted discs turn at different speeds, casting pools of green interference.
+somnus-delta-study	Contour	light	Somnus · Delta Study	Channels split and rejoin on a field map. Copper dots follow the currents.
+somnus-knot-theory	Contour	dark	Somnus · Knot Theory	A three-lobed knot and its smaller companions turn through one another.
+somnus-phase-scope	Signal	dark	Somnus · Phase Scope	Two traces and a green Lissajous figure on a calibrated grid.
+somnus-b-side	Signal	light	Somnus · B Side	A cassette with a striped label and a pair of white spools.
+somnus-patch-bay	Signal	dark	Somnus · Patch Bay	Loose cables link two banks of colorful jacks. Level lights follow the signal.
+somnus-sixteen-steps	Signal	dark	Somnus · Sixteen Steps	Sixteen pads, a sliding playhead and a four-color kick pattern.
+somnus-shortwave	Signal	light	Somnus · Shortwave	A red tuning needle crosses a cream dial between two walnut speaker grilles.
+somnus-piano-roll	Signal	light	Somnus · Piano Roll	Falling piano notes line up with a full-width keyboard.
+somnus-tape-echo	Signal	dark	Somnus · Tape Echo	Two open reels feed a tape over four guides. Brown oxide against brushed steel.
+somnus-soundcheck	Signal	dark	Somnus · Soundcheck	A mirrored frequency display with floating peak markers and violet shadows.
+somnus-red-crown	Paperfold	light	Somnus · Red Crown	A folded crane crosses a vermilion sun above distant peaks.
+somnus-foxglove	Paperfold	dark	Somnus · Foxglove	A russet fox among spruce trees, with birch leaves riding the wind.
+somnus-paper-whale	Paperfold	dark	Somnus · Paper Whale	A folded blue whale surfaces in a sea cut from layers of blue paper.
+somnus-moon-rabbit	Paperfold	light	Somnus · Moon Rabbit	A paper hare watches the moon rise above pale violet grass.
+somnus-regatta	Paperfold	light	Somnus · Regatta	A flotilla of folded paper boats follows the chop of a blue inlet.
+somnus-window-seat	Paperfold	dark	Somnus · Window Seat	A black cat in a sunlit window and a drifting paper plane.
+somnus-glasswing	Paperfold	light	Somnus · Glasswing	Geometric moths scatter over the edge of a lilac sheet.
+somnus-frost-hart	Paperfold	dark	Somnus · Frost Hart	A stag stands in a cut-paper forest as snow comes through the branches.
+somnus-celadon	Kiln	light	Somnus · Celadon	Pale crackle glaze on a pair of fluted teacups. Steam rises in two strokes.
+somnus-kintsugi	Kiln	dark	Somnus · Kintsugi	Gold follows the joins in blue-black stoneware.
+somnus-sgraffito	Kiln	light	Somnus · Sgraffito	A white slip pattern scratched through to red clay. Two sprigs of rosemary complete the still life.
+somnus-indigo-ware	Kiln	light	Somnus · Indigo Ware	Brush-painted irises on a porcelain vase and a saucer edged in cobalt.
+somnus-raku	Kiln	dark	Somnus · Raku	Smoked copper glaze gives way to bare clay. A little incense burns in the foreground.
+somnus-sandstone	Kiln	light	Somnus · Sandstone	Stacked bowls pick up the colors of the dunes, from pale sand to burnt sienna.
+somnus-tenmoku	Kiln	dark	Somnus · Tenmoku	A deep tea bowl with an oil-spot glaze and a fine iron rim.
+somnus-slipstream	Kiln	dark	Somnus · Slipstream	Bands of colored slip twist around a jug and pitcher. A droplet falls into a puddle of blue.
+somnus-night-owl	Neon	dark	Somnus · Night Owl	A neon cup above a chrome diner. Headlights wash over the wet street.
+somnus-waypoint	Neon	dark	Somnus · Waypoint	A jet banks over a runway lined with pairs of blue lamps.
+somnus-spin-cycle	Neon	light	Somnus · Spin Cycle	Round washer doors, candy-colored socks and rising soap bubbles. A midnight laundromat.
+somnus-high-score	Neon	dark	Somnus · High Score	A chrome pinball glides around a bank of candy-colored bumpers.
+somnus-noodle-bar	Neon	dark	Somnus · Noodle Bar	Scarlet lanterns and a bowl of noodles in a window. Steam curls through the light.
+somnus-last-train	Neon	dark	Somnus · Last Train	An elevated train crosses a band of apricot sky between two towers.
+somnus-blue-note	Neon	dark	Somnus · Blue Note	A glowing clef and two spotlights over a tiny stage.
+somnus-drive-in	Neon	dark	Somnus · Drive In	A roadside cinema with a star marquee and a looping countdown on the screen.
+somnus-apothecary	Bookplate	light	Somnus · Apothecary	A mortar and pestle framed by olive branches, with the fine lines of a botanical engraving.
+somnus-nautilus	Bookplate	light	Somnus · Nautilus	A chambered shell and fan corals, printed in two marine inks.
+somnus-cartographer	Bookplate	dark	Somnus · Cartographer	A brass compass and rhumb lines on the flyleaf of a sea atlas.
+somnus-scriptorium	Bookplate	light	Somnus · Scriptorium	A long feather, an ink pot and the thin returning curves of a pen exercise.
+somnus-lyra	Bookplate	dark	Somnus · Lyra	A small gold lyre under a canopy of stars and ornamental strings.
+somnus-lapidary	Bookplate	dark	Somnus · Lapidary	A gem cutter’s plate of brilliant, cushion and step cuts.
+somnus-noctua	Bookplate	dark	Somnus · Noctua	A watchful little owl in a thicket of oak leaves, violet ink and antique gold.
+somnus-red-letter	Bookplate	light	Somnus · Red Letter	An envelope, a wax seal and the postmark of a faraway city.
+somnus-newton-cradle	Kinetic	dark	Somnus · Newton Cradle	Five steel spheres trade momentum across a desk, with a circular pendulum study overhead.
+somnus-sandglass	Kinetic	light	Somnus · Sandglass	Amber sand flows through a glass neck into the lower bulb.
+somnus-cantilever	Kinetic	light	Somnus · Cantilever	A wire mobile balances painted discs and crescents against a quiet wall.
+somnus-marble-run	Kinetic	dark	Somnus · Marble Run	Glass marbles roll down two wooden tracks and circle back in a lift.
+somnus-pinwheel	Kinetic	light	Somnus · Pinwheel	Three folded pinwheels catch a breeze over a patchwork field.
+somnus-punch-card	Kinetic	light	Somnus · Punch Card	A punched paper tape runs over sprockets and through a brass reader.
+somnus-crankshaft	Kinetic	dark	Somnus · Crankshaft	A flywheel turns a slider crank in a blue engineering drawing.
+somnus-millpond	Kinetic	dark	Somnus · Millpond	Water spills past the paddles of a wooden wheel beside a little mill.
 somnus-insomnia	Insomnia	dark	Somnus · Insomnia	The original: violet dusk over blue-black.
 somnus-insomnia-dune	Insomnia	dark	Somnus · Insomnia Dune	Warm stars over a desert horizon, dusty rose; a sun over the dunes by day.
 somnus-insomnia-ember	Insomnia	dark	Somnus · Insomnia Ember	A campfire night: warm stars and an ember-orange glow.
@@ -160,3 +328,21 @@ somnus-atelier-ink	Atelier	dark	Somnus · Atelier Ink	Neutral, nothing but grey.
 somnus-atelier-apricot	Atelier	dark	Somnus · Atelier Apricot	Orange guides.
 somnus-atelier-mint	Atelier	dark	Somnus · Atelier Mint	Green guides.
 somnus-atelier-high-contrast	Atelier	dark	Somnus · Atelier High Contrast	Atelier with stronger lines and brighter secondary text.
+somnus-plain	Plain	dark	Somnus · Plain	Neutral greys, a slate accent.
+somnus-plain-graphite	Plain	dark	Somnus · Plain Graphite	No colour at all.
+somnus-plain-slate	Plain	dark	Somnus · Plain Slate	Cool greys, sky blue.
+somnus-plain-pine	Plain	dark	Somnus · Plain Pine	Dark fir, sage green.
+somnus-plain-plum	Plain	dark	Somnus · Plain Plum	Plum, violet.
+somnus-plain-ember	Plain	dark	Somnus · Plain Ember	Red-black, ember orange.
+somnus-plain-deep-sea	Plain	dark	Somnus · Plain Deep Sea	Abyssal blue, ocean blue.
+somnus-plain-dune	Plain	dark	Somnus · Plain Dune	Warm greys, sand.
+somnus-plain-high-contrast	Plain	dark	Somnus · Plain High Contrast	Plain with stronger lines and brighter secondary text.
+somnus-quiet	Quiet	light	Somnus · Quiet	Soft white, a slate accent.
+somnus-quiet-rose	Quiet	light	Somnus · Quiet Rose	A dusty pink accent.
+somnus-quiet-sage	Quiet	light	Somnus · Quiet Sage	Green-grey paper, sage.
+somnus-quiet-sky	Quiet	light	Somnus · Quiet Sky	A sky blue accent.
+somnus-quiet-sand	Quiet	light	Somnus · Quiet Sand	Warm paper, sand.
+somnus-quiet-iris	Quiet	light	Somnus · Quiet Iris	An iris accent.
+somnus-quiet-clay	Quiet	light	Somnus · Quiet Clay	A clay accent.
+somnus-quiet-ink	Quiet	light	Somnus · Quiet Ink	Black on soft white.
+somnus-quiet-high-contrast	Quiet	light	Somnus · Quiet High Contrast	Quiet with stronger lines and brighter secondary text.

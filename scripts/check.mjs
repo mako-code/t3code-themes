@@ -57,6 +57,20 @@ for (const t of index) {
 const tsv = read('themes.tsv').trimEnd().split('\n').map((l) => l.split('\t'));
 if (tsv.length !== index.length || tsv.some((r, i) => r.length !== 5 || r[0] !== index[i].id || r[1] !== index[i].group)) fail('themes.tsv', 'does not match themes.json');
 
+// Each theme supplies one palette and belongs to one set of each of the other parts.
+const kit = JSON.parse(read('studio/parts.json'));
+for (const part of ['palettes', 'backdrops', 'feels', 'shapes']) {
+  const members = kit[part].flatMap((p) => part === 'palettes' ? [p.id] : p.all);
+  if (members.sort().join() !== ids.join()) fail('studio/parts.json', `${part} must cover every theme exactly once`);
+  for (const p of kit[part]) {
+    if (part !== 'palettes' && !p.all.includes(p.id)) fail('studio/parts.json', `${p.id} is missing from its own group in ${part}`);
+  }
+}
+for (const { id } of kit.backdrops) for (const mode of ['dark', 'light']) {
+  const image = `studio/scenes/${id}-${mode}.webp`;
+  if (!existsSync(join(ROOT, image))) fail('studio/parts.json', `${image} is missing`);
+}
+
 // ---- the install script and the page ------------------------------------------------------------------------------------
 const install = read('install.sh'), starter = (install.match(/^STARTER="([^"]*)"/m) || [])[1]?.split(' ') || [];
 if (!starter.length || starter.length > THEME_FILES) fail('install.sh', 'the starter set is empty, or larger than T3 Code reads');

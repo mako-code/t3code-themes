@@ -14,9 +14,8 @@ Problems with the app belong with [its own repository](https://github.com/pingdo
 
 ## Pull requests
 
-**Please do not edit the theme files.** Everything in `themes/` and `screenshots/` is generated from Somnus, the
-private design framework these themes come from, so a hand edit would be overwritten by the next build. Open an issue
-that says what you would change and why, and it will be made at the source.
+**Please do not edit the theme files.** The next build would overwrite hand edits to `themes/` and `screenshots/`.
+The generator is private. Open an issue describing what you would change and why so it can be fixed at the source.
 
 Pull requests are welcome for everything written by hand:
 
@@ -28,7 +27,7 @@ Pull requests are welcome for everything written by hand:
 Before you open one, run what the checks run:
 
 ```sh
-node scripts/check.mjs            # the themes, the lists, the pictures
+node scripts/check.mjs            # themes, lists, pictures and Studio parts
 node studio/customize.mjs --check # every theme through the customizer
 shellcheck -s sh install.sh
 ```

@@ -225,6 +225,51 @@
     "preview": "screenshots/somnus-pixel-reef/preview.webp"
   },
   {
+    "id": "somnus-pixel-metropolis",
+    "name": "Somnus · Pixel Metropolis",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A city going by at night: three skylines at three speeds, windows going out and coming back on, an airship overhead.",
+    "file": "themes/somnus-pixel-metropolis.json",
+    "preview": "screenshots/somnus-pixel-metropolis/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-express",
+    "name": "Somnus · Pixel Express",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A night train with its lamps lit, steaming at a halt. The country only goes by while the agent works.",
+    "file": "themes/somnus-pixel-express.json",
+    "preview": "screenshots/somnus-pixel-express/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-hamlet",
+    "name": "Somnus · Pixel Hamlet",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A village under snow: lit windows, smoke from every chimney, snow coming down.",
+    "file": "themes/somnus-pixel-hamlet.json",
+    "preview": "screenshots/somnus-pixel-hamlet/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-liftoff",
+    "name": "Somnus · Pixel Liftoff",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "A rocket holding station over the curve of a world. While the agent works, the stars stream past.",
+    "file": "themes/somnus-pixel-liftoff.json",
+    "preview": "screenshots/somnus-pixel-liftoff/preview.webp"
+  },
+  {
+    "id": "somnus-pixel-pentomino",
+    "name": "Somnus · Pixel Pentomino",
+    "group": "Pixel",
+    "appearance": "dark",
+    "about": "The twelve pentominoes packing themselves into their 6 by 10 box: a real solution, found by search.",
+    "file": "themes/somnus-pixel-pentomino.json",
+    "preview": "screenshots/somnus-pixel-pentomino/preview.webp"
+  },
+  {
     "id": "somnus-orrery",
     "name": "Somnus · Orrery",
     "group": "Lab",
@@ -277,6 +322,1473 @@
     "about": "A pendulum wave: eleven pendulums, each a little quicker than the last, falling in and out of step every ninety seconds.",
     "file": "themes/somnus-harmonic.json",
     "preview": "screenshots/somnus-harmonic/preview.webp"
+  },
+  {
+    "id": "somnus-sorter",
+    "name": "Somnus · Sorter",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A bubble sort of twelve bars, every comparison shown: a marker under the pair being compared, the larger one moving right. Then it shuffles and starts again.",
+    "file": "themes/somnus-sorter.json",
+    "preview": "screenshots/somnus-sorter/preview.webp"
+  },
+  {
+    "id": "somnus-maze",
+    "name": "Somnus · Maze",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A maze cut by a random walk, and the shortest way through it, found breadth first and drawn from the way in to the way out.",
+    "file": "themes/somnus-maze.json",
+    "preview": "screenshots/somnus-maze/preview.webp"
+  },
+  {
+    "id": "somnus-branches",
+    "name": "Somnus · Branches",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A commit graph drawing itself: three branches, two merges, and the heads pulsing where the work is.",
+    "file": "themes/somnus-branches.json",
+    "preview": "screenshots/somnus-branches/preview.webp"
+  },
+  {
+    "id": "somnus-attractor",
+    "name": "Somnus · Attractor",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The Lorenz attractor, integrated from its three equations, with two points going round it that never repeat a lap.",
+    "file": "themes/somnus-attractor.json",
+    "preview": "screenshots/somnus-attractor/preview.webp"
+  },
+  {
+    "id": "somnus-epicycles",
+    "name": "Somnus · Epicycles",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "Four circles turning on one another draw a square wave: the first four terms of its Fourier series.",
+    "file": "themes/somnus-epicycles.json",
+    "preview": "screenshots/somnus-epicycles/preview.webp"
+  },
+  {
+    "id": "somnus-rule-110",
+    "name": "Somnus · Rule 110",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The cellular automaton that can compute anything, grown a row at a time from a single cell.",
+    "file": "themes/somnus-rule-110.json",
+    "preview": "screenshots/somnus-rule-110/preview.webp"
+  },
+  {
+    "id": "somnus-mandelbrot",
+    "name": "Somnus · Mandelbrot",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The Mandelbrot set by escape time, in square pixels, its outer bands breathing.",
+    "file": "themes/somnus-mandelbrot.json",
+    "preview": "screenshots/somnus-mandelbrot/preview.webp"
+  },
+  {
+    "id": "somnus-counter",
+    "name": "Somnus · Counter",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "Eight lamps counting in binary, each one half as fast as the one to its right, and the same number in hex.",
+    "file": "themes/somnus-counter.json",
+    "preview": "screenshots/somnus-counter/preview.webp"
+  },
+  {
+    "id": "somnus-crt",
+    "name": "Somnus · CRT",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "A green phosphor terminal: scan lines and a vignette over the whole window, text that glows, everything in mono.",
+    "file": "themes/somnus-crt.json",
+    "preview": "screenshots/somnus-crt/preview.webp"
+  },
+  {
+    "id": "somnus-crt-amber",
+    "name": "Somnus · CRT Amber",
+    "group": "Lab",
+    "appearance": "dark",
+    "about": "The amber tube: the same terminal in the warmer phosphor.",
+    "file": "themes/somnus-crt-amber.json",
+    "preview": "screenshots/somnus-crt-amber/preview.webp"
+  },
+  {
+    "id": "somnus-sundial",
+    "name": "Somnus · Sundial",
+    "group": "Wonders",
+    "appearance": "light",
+    "about": "Scroll back through the day: the sun (the moon, by night) crosses the sky as you scroll the chat, low in the east at the first message and high at the last, and the near hills slide past the far ones.",
+    "file": "themes/somnus-sundial.json",
+    "preview": "screenshots/somnus-sundial/preview.webp"
+  },
+  {
+    "id": "somnus-fathom",
+    "name": "Somnus · Fathom",
+    "group": "Wonders",
+    "appearance": "dark",
+    "about": "A dive: the first message is at the surface, light coming down in shafts. Scroll, and the shafts thin out while a gauge in the corner counts the metres down.",
+    "file": "themes/somnus-fathom.json",
+    "preview": "screenshots/somnus-fathom/preview.webp"
+  },
+  {
+    "id": "somnus-bonsai",
+    "name": "Somnus · Bonsai",
+    "group": "Wonders",
+    "appearance": "light",
+    "about": "A bonsai that grows only while the agent works: a sapling when you open the app, full grown after a quarter of an hour of work, in blossom a little after that.",
+    "file": "themes/somnus-bonsai.json",
+    "preview": "screenshots/somnus-bonsai/preview.webp"
+  },
+  {
+    "id": "somnus-sidekick",
+    "name": "Somnus · Sidekick",
+    "group": "Wonders",
+    "appearance": "dark",
+    "about": "A cat on the chat bar. It sleeps while nothing happens, sits up and watches while you type, and gets to work when the agent does.",
+    "file": "themes/somnus-sidekick.json",
+    "preview": "screenshots/somnus-sidekick/preview.webp"
+  },
+  {
+    "id": "somnus-folio",
+    "name": "Somnus · Folio",
+    "group": "Wonders",
+    "appearance": "light",
+    "about": "The chat set as a book: a drop capital to open each answer, small capitals for headings, a fleuron where a rule would be, and a page number in roman numerals that follows your place.",
+    "file": "themes/somnus-folio.json",
+    "preview": "screenshots/somnus-folio/preview.webp"
+  },
+  {
+    "id": "somnus-backplane",
+    "name": "Somnus · Backplane",
+    "group": "Workbench",
+    "appearance": "dark",
+    "about": "Blue-grey steel and soft chalk text. Code sits one step below the conversation.",
+    "file": "themes/somnus-backplane.json",
+    "preview": "screenshots/somnus-backplane/preview.webp"
+  },
+  {
+    "id": "somnus-linter",
+    "name": "Somnus · Linter",
+    "group": "Workbench",
+    "appearance": "light",
+    "about": "Muted green-grey surfaces, bottle-green controls and an ochre cursor.",
+    "file": "themes/somnus-linter.json",
+    "preview": "screenshots/somnus-linter/preview.webp"
+  },
+  {
+    "id": "somnus-localhost",
+    "name": "Somnus · Localhost",
+    "group": "Workbench",
+    "appearance": "dark",
+    "about": "A touch of mauve on a neutral editor. Blue marks the terminal cursor.",
+    "file": "themes/somnus-localhost.json",
+    "preview": "screenshots/somnus-localhost/preview.webp"
+  },
+  {
+    "id": "somnus-foundry",
+    "name": "Somnus · Foundry",
+    "group": "Workbench",
+    "appearance": "dark",
+    "about": "Iron, bronze and flax. Warm neutrals carry most of the interface.",
+    "file": "themes/somnus-foundry.json",
+    "preview": "screenshots/somnus-foundry/preview.webp"
+  },
+  {
+    "id": "somnus-typeset",
+    "name": "Somnus · Typeset",
+    "group": "Workbench",
+    "appearance": "light",
+    "about": "Navy type on pale blue. A mint cursor stands apart from selected items.",
+    "file": "themes/somnus-typeset.json",
+    "preview": "screenshots/somnus-typeset/preview.webp"
+  },
+  {
+    "id": "somnus-workbench-zinc",
+    "name": "Somnus · Workbench Zinc",
+    "group": "Workbench",
+    "appearance": "dark",
+    "about": "Cool zinc panels with a neutral selection and a single copper cursor.",
+    "file": "themes/somnus-workbench-zinc.json",
+    "preview": "screenshots/somnus-workbench-zinc/preview.webp"
+  },
+  {
+    "id": "somnus-lights-out",
+    "name": "Somnus · Lights Out",
+    "group": "Nightshift",
+    "appearance": "dark",
+    "about": "An almost black editor with slate-blue links and silver type.",
+    "file": "themes/somnus-lights-out.json",
+    "preview": "screenshots/somnus-lights-out/preview.webp"
+  },
+  {
+    "id": "somnus-emberwatch",
+    "name": "Somnus · Emberwatch",
+    "group": "Nightshift",
+    "appearance": "dark",
+    "about": "Tobacco, peach and warm stone keep the evening palette low in blue.",
+    "file": "themes/somnus-emberwatch.json",
+    "preview": "screenshots/somnus-emberwatch/preview.webp"
+  },
+  {
+    "id": "somnus-night-ferry",
+    "name": "Somnus · Night Ferry",
+    "group": "Nightshift",
+    "appearance": "dark",
+    "about": "Petrol blue with mist lettering. Pale copper picks out the insertion point.",
+    "file": "themes/somnus-night-ferry.json",
+    "preview": "screenshots/somnus-night-ferry/preview.webp"
+  },
+  {
+    "id": "somnus-black-pine",
+    "name": "Somnus · Black Pine",
+    "group": "Nightshift",
+    "appearance": "dark",
+    "about": "A green-black canvas and soft fern actions. Gold stays in the terminal.",
+    "file": "themes/somnus-black-pine.json",
+    "preview": "screenshots/somnus-black-pine/preview.webp"
+  },
+  {
+    "id": "somnus-mulberry",
+    "name": "Somnus · Mulberry",
+    "group": "Nightshift",
+    "appearance": "dark",
+    "about": "Aubergine shadows, powder-violet controls and a pale coral cursor.",
+    "file": "themes/somnus-mulberry.json",
+    "preview": "screenshots/somnus-mulberry/preview.webp"
+  },
+  {
+    "id": "somnus-moonless",
+    "name": "Somnus · Moonless",
+    "group": "Nightshift",
+    "appearance": "dark",
+    "about": "A true black canvas with grey steps for code, controls and selections. Color is reserved for status.",
+    "file": "themes/somnus-moonless.json",
+    "preview": "screenshots/somnus-moonless/preview.webp"
+  },
+  {
+    "id": "somnus-oat-paper",
+    "name": "Somnus · Oat Paper",
+    "group": "Daybook",
+    "appearance": "light",
+    "about": "Oatmeal paper with coffee-brown text and a green cursor.",
+    "file": "themes/somnus-oat-paper.json",
+    "preview": "screenshots/somnus-oat-paper/preview.webp"
+  },
+  {
+    "id": "somnus-daybreak",
+    "name": "Somnus · Daybreak",
+    "group": "Daybook",
+    "appearance": "light",
+    "about": "Apricot in the editor, coral for actions, periwinkle in the terminal.",
+    "file": "themes/somnus-daybreak.json",
+    "preview": "screenshots/somnus-daybreak/preview.webp"
+  },
+  {
+    "id": "somnus-tracing-paper",
+    "name": "Somnus · Tracing Paper",
+    "group": "Daybook",
+    "appearance": "light",
+    "about": "Cloudy blue paper and a darker desk behind the sidebar.",
+    "file": "themes/somnus-tracing-paper.json",
+    "preview": "screenshots/somnus-tracing-paper/preview.webp"
+  },
+  {
+    "id": "somnus-sage-desk",
+    "name": "Somnus · Sage Desk",
+    "group": "Daybook",
+    "appearance": "light",
+    "about": "An olive cast keeps the bright surfaces close together.",
+    "file": "themes/somnus-sage-desk.json",
+    "preview": "screenshots/somnus-sage-desk/preview.webp"
+  },
+  {
+    "id": "somnus-daybook-blush",
+    "name": "Somnus · Daybook Blush",
+    "group": "Daybook",
+    "appearance": "light",
+    "about": "Dusty rose and a plum-black pen. Code sits on pink-white paper.",
+    "file": "themes/somnus-daybook-blush.json",
+    "preview": "screenshots/somnus-daybook-blush/preview.webp"
+  },
+  {
+    "id": "somnus-overcast",
+    "name": "Somnus · Overcast",
+    "group": "Daybook",
+    "appearance": "light",
+    "about": "A darker daylight setting. Cool grey text, slate borders and a restrained blue cursor.",
+    "file": "themes/somnus-overcast.json",
+    "preview": "screenshots/somnus-overcast/preview.webp"
+  },
+  {
+    "id": "somnus-vt-green",
+    "name": "Somnus · VT Green",
+    "group": "Console",
+    "appearance": "dark",
+    "about": "Bottle glass and green phosphor. A pale lime cursor marks the prompt.",
+    "file": "themes/somnus-vt-green.json",
+    "preview": "screenshots/somnus-vt-green/preview.webp"
+  },
+  {
+    "id": "somnus-warm-boot",
+    "name": "Somnus · Warm Boot",
+    "group": "Console",
+    "appearance": "dark",
+    "about": "An amber console with unbroken operators and honey-colored selections.",
+    "file": "themes/somnus-warm-boot.json",
+    "preview": "screenshots/somnus-warm-boot/preview.webp"
+  },
+  {
+    "id": "somnus-serial-port",
+    "name": "Somnus · Serial Port",
+    "group": "Console",
+    "appearance": "dark",
+    "about": "Pale cyan on blue-black. The terminal runs a shade darker than the chat.",
+    "file": "themes/somnus-serial-port.json",
+    "preview": "screenshots/somnus-serial-port/preview.webp"
+  },
+  {
+    "id": "somnus-runlevel",
+    "name": "Somnus · Runlevel",
+    "group": "Console",
+    "appearance": "dark",
+    "about": "Violet shell, ice-blue prompt and softly separated command surfaces.",
+    "file": "themes/somnus-runlevel.json",
+    "preview": "screenshots/somnus-runlevel/preview.webp"
+  },
+  {
+    "id": "somnus-line-printer",
+    "name": "Somnus · Line Printer",
+    "group": "Console",
+    "appearance": "light",
+    "about": "Green-bar paper without the stripes. Monospaced prompts and muted ink.",
+    "file": "themes/somnus-line-printer.json",
+    "preview": "screenshots/somnus-line-printer/preview.webp"
+  },
+  {
+    "id": "somnus-shell-pearl",
+    "name": "Somnus · Shell Pearl",
+    "group": "Console",
+    "appearance": "light",
+    "about": "Pearl-grey commands with an oxblood cursor. A near-neutral console in either mode.",
+    "file": "themes/somnus-shell-pearl.json",
+    "preview": "screenshots/somnus-shell-pearl/preview.webp"
+  },
+  {
+    "id": "somnus-patch-set",
+    "name": "Somnus · Patch Set",
+    "group": "Review",
+    "appearance": "dark",
+    "about": "Slate and indigo leave mint and coral for changes. Search uses amber.",
+    "file": "themes/somnus-patch-set.json",
+    "preview": "screenshots/somnus-patch-set/preview.webp"
+  },
+  {
+    "id": "somnus-side-by-side",
+    "name": "Somnus · Side by Side",
+    "group": "Review",
+    "appearance": "light",
+    "about": "Blue additions and russet deletions on a cool porcelain code surface.",
+    "file": "themes/somnus-side-by-side.json",
+    "preview": "screenshots/somnus-side-by-side/preview.webp"
+  },
+  {
+    "id": "somnus-staging",
+    "name": "Somnus · Staging",
+    "group": "Review",
+    "appearance": "dark",
+    "about": "Brass for actions. Deep teal and burnt orange separate the two sides of a change.",
+    "file": "themes/somnus-staging.json",
+    "preview": "screenshots/somnus-staging/preview.webp"
+  },
+  {
+    "id": "somnus-cherry-pick",
+    "name": "Somnus · Cherry Pick",
+    "group": "Review",
+    "appearance": "light",
+    "about": "Berry controls with evergreen and cranberry change colors.",
+    "file": "themes/somnus-cherry-pick.json",
+    "preview": "screenshots/somnus-cherry-pick/preview.webp"
+  },
+  {
+    "id": "somnus-reflog",
+    "name": "Somnus · Reflog",
+    "group": "Review",
+    "appearance": "dark",
+    "about": "Lavender actions, a pale orange selection and cobalt against red for revisions.",
+    "file": "themes/somnus-reflog.json",
+    "preview": "screenshots/somnus-reflog/preview.webp"
+  },
+  {
+    "id": "somnus-fast-forward",
+    "name": "Somnus · Fast Forward",
+    "group": "Review",
+    "appearance": "light",
+    "about": "Forest panels with aqua and magenta changes. The search highlight stays warm.",
+    "file": "themes/somnus-fast-forward.json",
+    "preview": "screenshots/somnus-fast-forward/preview.webp"
+  },
+  {
+    "id": "somnus-page-proof",
+    "name": "Somnus · Page Proof",
+    "group": "Reading",
+    "appearance": "light",
+    "about": "A serif text face on book paper. Clear blue marks the cursor.",
+    "file": "themes/somnus-page-proof.json",
+    "preview": "screenshots/somnus-page-proof/preview.webp"
+  },
+  {
+    "id": "somnus-margin-note",
+    "name": "Somnus · Margin Note",
+    "group": "Reading",
+    "appearance": "light",
+    "about": "Navy headings and sans-serif paragraphs, with cherry for the terminal.",
+    "file": "themes/somnus-margin-note.json",
+    "preview": "screenshots/somnus-margin-note/preview.webp"
+  },
+  {
+    "id": "somnus-fountain-pen",
+    "name": "Somnus · Fountain Pen",
+    "group": "Reading",
+    "appearance": "dark",
+    "about": "Bottle-green pages with a clear serif body and subdued teal links.",
+    "file": "themes/somnus-fountain-pen.json",
+    "preview": "screenshots/somnus-fountain-pen/preview.webp"
+  },
+  {
+    "id": "somnus-colophon",
+    "name": "Somnus · Colophon",
+    "group": "Reading",
+    "appearance": "dark",
+    "about": "Plum and lavender. Serif titles separate sections in a long explanation.",
+    "file": "themes/somnus-colophon.json",
+    "preview": "screenshots/somnus-colophon/preview.webp"
+  },
+  {
+    "id": "somnus-galley",
+    "name": "Somnus · Galley",
+    "group": "Reading",
+    "appearance": "light",
+    "about": "Grey proof paper with a serif reading face and steel-blue links.",
+    "file": "themes/somnus-galley.json",
+    "preview": "screenshots/somnus-galley/preview.webp"
+  },
+  {
+    "id": "somnus-errata",
+    "name": "Somnus · Errata",
+    "group": "Reading",
+    "appearance": "dark",
+    "about": "Brick-red marks and warm parchment. The code type stays separate from the body.",
+    "file": "themes/somnus-errata.json",
+    "preview": "screenshots/somnus-errata/preview.webp"
+  },
+  {
+    "id": "somnus-achrome",
+    "name": "Somnus · Achrome",
+    "group": "Unison",
+    "appearance": "dark",
+    "about": "Greys from charcoal to chalk. Only system states use color.",
+    "file": "themes/somnus-achrome.json",
+    "preview": "screenshots/somnus-achrome/preview.webp"
+  },
+  {
+    "id": "somnus-blue-steel",
+    "name": "Somnus · Blue Steel",
+    "group": "Unison",
+    "appearance": "dark",
+    "about": "A single family of blue greys. The composer is just a little lighter.",
+    "file": "themes/somnus-blue-steel.json",
+    "preview": "screenshots/somnus-blue-steel/preview.webp"
+  },
+  {
+    "id": "somnus-green-screen",
+    "name": "Somnus · Green Screen",
+    "group": "Unison",
+    "appearance": "light",
+    "about": "One shade of green at different depths from editor to terminal.",
+    "file": "themes/somnus-green-screen.json",
+    "preview": "screenshots/somnus-green-screen/preview.webp"
+  },
+  {
+    "id": "somnus-umber",
+    "name": "Somnus · Umber",
+    "group": "Unison",
+    "appearance": "light",
+    "about": "Walnut type, sand panels and a brown cursor on a continuous surface.",
+    "file": "themes/somnus-umber.json",
+    "preview": "screenshots/somnus-umber/preview.webp"
+  },
+  {
+    "id": "somnus-violet-grey",
+    "name": "Somnus · Violet Grey",
+    "group": "Unison",
+    "appearance": "dark",
+    "about": "Violet kept close to grey, from the drawer to the chat.",
+    "file": "themes/somnus-violet-grey.json",
+    "preview": "screenshots/somnus-violet-grey/preview.webp"
+  },
+  {
+    "id": "somnus-graphite-blue",
+    "name": "Somnus · Graphite Blue",
+    "group": "Unison",
+    "appearance": "dark",
+    "about": "A petrol undertone in graphite. Quiet surfaces keep attention on the code.",
+    "file": "themes/somnus-graphite-blue.json",
+    "preview": "screenshots/somnus-graphite-blue/preview.webp"
+  },
+  {
+    "id": "somnus-keyline",
+    "name": "Somnus · Keyline",
+    "group": "Clarity",
+    "appearance": "dark",
+    "about": "Gold on deep navy in the dark. Cobalt on cool white in the light.",
+    "file": "themes/somnus-keyline.json",
+    "preview": "screenshots/somnus-keyline/preview.webp"
+  },
+  {
+    "id": "somnus-halide",
+    "name": "Somnus · Halide",
+    "group": "Clarity",
+    "appearance": "light",
+    "about": "Icy cyan controls and amber search marks with a crisp boundary around code.",
+    "file": "themes/somnus-halide.json",
+    "preview": "screenshots/somnus-halide/preview.webp"
+  },
+  {
+    "id": "somnus-inkstone",
+    "name": "Somnus · Inkstone",
+    "group": "Clarity",
+    "appearance": "dark",
+    "about": "Nearly black and white. Bold boundaries and an achromatic cursor.",
+    "file": "themes/somnus-inkstone.json",
+    "preview": "screenshots/somnus-inkstone/preview.webp"
+  },
+  {
+    "id": "somnus-carbon-copy",
+    "name": "Somnus · Carbon Copy",
+    "group": "Clarity",
+    "appearance": "light",
+    "about": "A warm high-contrast setting. Dark brown type and teal search matches.",
+    "file": "themes/somnus-carbon-copy.json",
+    "preview": "screenshots/somnus-carbon-copy/preview.webp"
+  },
+  {
+    "id": "somnus-focus-mode",
+    "name": "Somnus · Focus Mode",
+    "group": "Clarity",
+    "appearance": "dark",
+    "about": "Light violet and sea glass. A bright ring follows keyboard focus.",
+    "file": "themes/somnus-focus-mode.json",
+    "preview": "screenshots/somnus-focus-mode/preview.webp"
+  },
+  {
+    "id": "somnus-sharp-mint",
+    "name": "Somnus · Sharp Mint",
+    "group": "Clarity",
+    "appearance": "dark",
+    "about": "A high-contrast green workbench. Peach marks the cursor and the current match.",
+    "file": "themes/somnus-sharp-mint.json",
+    "preview": "screenshots/somnus-sharp-mint/preview.webp"
+  },
+  {
+    "id": "somnus-alpenglow",
+    "name": "Somnus · Alpenglow",
+    "group": "Journeys",
+    "appearance": "dark",
+    "about": "A red cable car glides between snowfields as the last coral light catches the ridges.",
+    "file": "themes/somnus-alpenglow.json",
+    "preview": "screenshots/somnus-alpenglow/preview.webp"
+  },
+  {
+    "id": "somnus-breakwater",
+    "name": "Somnus · Breakwater",
+    "group": "Journeys",
+    "appearance": "dark",
+    "about": "A striped lighthouse on the headland sweeps a beam over the waves. A sailboat crosses the bay.",
+    "file": "themes/somnus-breakwater.json",
+    "preview": "screenshots/somnus-breakwater/preview.webp"
+  },
+  {
+    "id": "somnus-silk-road",
+    "name": "Somnus · Silk Road",
+    "group": "Journeys",
+    "appearance": "light",
+    "about": "A camel caravan follows the dune line past a cluster of palms. Copper, sand and pool blue.",
+    "file": "themes/somnus-silk-road.json",
+    "preview": "screenshots/somnus-silk-road/preview.webp"
+  },
+  {
+    "id": "somnus-mistral",
+    "name": "Somnus · Mistral",
+    "group": "Journeys",
+    "appearance": "light",
+    "about": "Striped balloons float above banks of cloud. By night the baskets carry little pools of fire.",
+    "file": "themes/somnus-mistral.json",
+    "preview": "screenshots/somnus-mistral/preview.webp"
+  },
+  {
+    "id": "somnus-cypress",
+    "name": "Somnus · Cypress",
+    "group": "Journeys",
+    "appearance": "light",
+    "about": "A hill town in ochre, long rows of vines and a swallow wheeling above the bell tower.",
+    "file": "themes/somnus-cypress.json",
+    "preview": "screenshots/somnus-cypress/preview.webp"
+  },
+  {
+    "id": "somnus-canopy",
+    "name": "Somnus · Canopy",
+    "group": "Journeys",
+    "appearance": "dark",
+    "about": "Banana leaves and split foliage frame the chat. A hummingbird hovers at a heliconia.",
+    "file": "themes/somnus-canopy.json",
+    "preview": "screenshots/somnus-canopy/preview.webp"
+  },
+  {
+    "id": "somnus-longplay",
+    "name": "Somnus · Longplay",
+    "group": "Workshop",
+    "appearance": "dark",
+    "about": "A turntable with a moving label, a hinged tonearm and a pair of level meters.",
+    "file": "themes/somnus-longplay.json",
+    "preview": "screenshots/somnus-longplay/preview.webp"
+  },
+  {
+    "id": "somnus-escapement",
+    "name": "Somnus · Escapement",
+    "group": "Workshop",
+    "appearance": "dark",
+    "about": "Brass wheels mesh in a skeleton watch. Each turns at the speed set by its tooth count.",
+    "file": "themes/somnus-escapement.json",
+    "preview": "screenshots/somnus-escapement/preview.webp"
+  },
+  {
+    "id": "somnus-darkroom",
+    "name": "Somnus · Darkroom",
+    "group": "Workshop",
+    "appearance": "dark",
+    "about": "An iris opens in the safelight above a strip of miniature landscape negatives.",
+    "file": "themes/somnus-darkroom.json",
+    "preview": "screenshots/somnus-darkroom/preview.webp"
+  },
+  {
+    "id": "somnus-interchange",
+    "name": "Somnus · Interchange",
+    "group": "Workshop",
+    "appearance": "light",
+    "about": "Three trains share an interchange on a pocket transit map. Each runs on its own timetable.",
+    "file": "themes/somnus-interchange.json",
+    "preview": "screenshots/somnus-interchange/preview.webp"
+  },
+  {
+    "id": "somnus-jacquard",
+    "name": "Somnus · Jacquard",
+    "group": "Workshop",
+    "appearance": "light",
+    "about": "A shuttle carries a thread through rows of woven diamonds. Rose, olive and unbleached linen.",
+    "file": "themes/somnus-jacquard.json",
+    "preview": "screenshots/somnus-jacquard/preview.webp"
+  },
+  {
+    "id": "somnus-plotter",
+    "name": "Somnus · Plotter",
+    "group": "Workshop",
+    "appearance": "dark",
+    "about": "A pair of pen arms trace interlocking curves on a ruled bed.",
+    "file": "themes/somnus-plotter.json",
+    "preview": "screenshots/somnus-plotter/preview.webp"
+  },
+  {
+    "id": "somnus-cloud-courier",
+    "name": "Somnus · Cloud Courier",
+    "group": "Arcade",
+    "appearance": "light",
+    "about": "A little red mail plane threads its way through floating islands.",
+    "file": "themes/somnus-cloud-courier.json",
+    "preview": "screenshots/somnus-cloud-courier/preview.webp"
+  },
+  {
+    "id": "somnus-moon-pool",
+    "name": "Somnus · Moon Pool",
+    "group": "Arcade",
+    "appearance": "dark",
+    "about": "A yellow submersible explores a drowned city while bubble trails climb toward the light.",
+    "file": "themes/somnus-moon-pool.json",
+    "preview": "screenshots/somnus-moon-pool/preview.webp"
+  },
+  {
+    "id": "somnus-matcha-run",
+    "name": "Somnus · Matcha Run",
+    "group": "Arcade",
+    "appearance": "light",
+    "about": "A fox crosses the paths of a hillside tea farm, between the rows and a vermilion gate.",
+    "file": "themes/somnus-matcha-run.json",
+    "preview": "screenshots/somnus-matcha-run/preview.webp"
+  },
+  {
+    "id": "somnus-outrider",
+    "name": "Somnus · Outrider",
+    "group": "Arcade",
+    "appearance": "dark",
+    "about": "An electric blue roadster follows a violet highway into the striped sun.",
+    "file": "themes/somnus-outrider.json",
+    "preview": "screenshots/somnus-outrider/preview.webp"
+  },
+  {
+    "id": "somnus-cold-storage",
+    "name": "Somnus · Cold Storage",
+    "group": "Arcade",
+    "appearance": "dark",
+    "about": "Drifting icebergs and a penguin on a tiny floe. Ice blue with a dash of tangerine.",
+    "file": "themes/somnus-cold-storage.json",
+    "preview": "screenshots/somnus-cold-storage/preview.webp"
+  },
+  {
+    "id": "somnus-star-orchard",
+    "name": "Somnus · Star Orchard",
+    "group": "Arcade",
+    "appearance": "light",
+    "about": "A pollen courier visits an orchard of red apples, backed by an old windmill.",
+    "file": "themes/somnus-star-orchard.json",
+    "preview": "screenshots/somnus-star-orchard/preview.webp"
+  },
+  {
+    "id": "somnus-dungeon-post",
+    "name": "Somnus · Dungeon Post",
+    "group": "Arcade",
+    "appearance": "dark",
+    "about": "An envelope with wings flits between the torches of a vaulted library.",
+    "file": "themes/somnus-dungeon-post.json",
+    "preview": "screenshots/somnus-dungeon-post/preview.webp"
+  },
+  {
+    "id": "somnus-magma-lift",
+    "name": "Somnus · Magma Lift",
+    "group": "Arcade",
+    "appearance": "dark",
+    "about": "A mine cart crosses a trestle over a river of glowing lava.",
+    "file": "themes/somnus-magma-lift.json",
+    "preview": "screenshots/somnus-magma-lift/preview.webp"
+  },
+  {
+    "id": "somnus-totality",
+    "name": "Somnus · Totality",
+    "group": "Observatory",
+    "appearance": "dark",
+    "about": "Light slips past a black disc. A bead of fire runs around its edge.",
+    "file": "themes/somnus-totality.json",
+    "preview": "screenshots/somnus-totality/preview.webp"
+  },
+  {
+    "id": "somnus-selenite",
+    "name": "Somnus · Selenite",
+    "group": "Observatory",
+    "appearance": "light",
+    "about": "An almanac of the moon with eight phases and a cratered globe.",
+    "file": "themes/somnus-selenite.json",
+    "preview": "screenshots/somnus-selenite/preview.webp"
+  },
+  {
+    "id": "somnus-perseid",
+    "name": "Somnus · Perseid",
+    "group": "Observatory",
+    "appearance": "dark",
+    "about": "Three ice-blue trails cross a rose horizon and a row of dark pines.",
+    "file": "themes/somnus-perseid.json",
+    "preview": "screenshots/somnus-perseid/preview.webp"
+  },
+  {
+    "id": "somnus-transit-of-io",
+    "name": "Somnus · Transit of Io",
+    "group": "Observatory",
+    "appearance": "dark",
+    "about": "A striped gas giant, a red storm and the shadow of a passing moon.",
+    "file": "themes/somnus-transit-of-io.json",
+    "preview": "screenshots/somnus-transit-of-io/preview.webp"
+  },
+  {
+    "id": "somnus-red-shift",
+    "name": "Somnus · Red Shift",
+    "group": "Observatory",
+    "appearance": "dark",
+    "about": "A spectroscope draws bright emission lines across a bank of red and amber. A reticle tracks the band.",
+    "file": "themes/somnus-red-shift.json",
+    "preview": "screenshots/somnus-red-shift/preview.webp"
+  },
+  {
+    "id": "somnus-meridian",
+    "name": "Somnus · Meridian",
+    "group": "Observatory",
+    "appearance": "light",
+    "about": "A brass armillary sphere turns above an engraved compass rose.",
+    "file": "themes/somnus-meridian.json",
+    "preview": "screenshots/somnus-meridian/preview.webp"
+  },
+  {
+    "id": "somnus-binary",
+    "name": "Somnus · Binary",
+    "group": "Observatory",
+    "appearance": "dark",
+    "about": "Twin stars circle a shared centre. Their tidal wakes entwine in cyan and pink.",
+    "file": "themes/somnus-binary.json",
+    "preview": "screenshots/somnus-binary/preview.webp"
+  },
+  {
+    "id": "somnus-cape-north",
+    "name": "Somnus · Cape North",
+    "group": "Observatory",
+    "appearance": "dark",
+    "about": "A radio telescope listens beneath curtains of green and blue light.",
+    "file": "themes/somnus-cape-north.json",
+    "preview": "screenshots/somnus-cape-north/preview.webp"
+  },
+  {
+    "id": "somnus-maidenhair",
+    "name": "Somnus · Maidenhair",
+    "group": "Botanica",
+    "appearance": "light",
+    "about": "Delicate branching ferns and a fiddlehead, in moss and celadon.",
+    "file": "themes/somnus-maidenhair.json",
+    "preview": "screenshots/somnus-maidenhair/preview.webp"
+  },
+  {
+    "id": "somnus-ginkgo",
+    "name": "Somnus · Ginkgo",
+    "group": "Botanica",
+    "appearance": "light",
+    "about": "Fan leaves and their fine veins turn to gold. A single leaf drifts down.",
+    "file": "themes/somnus-ginkgo.json",
+    "preview": "screenshots/somnus-ginkgo/preview.webp"
+  },
+  {
+    "id": "somnus-lavandula",
+    "name": "Somnus · Lavandula",
+    "group": "Botanica",
+    "appearance": "light",
+    "about": "Lavender spires carry violet buds. A tiny bee hovers over the stems.",
+    "file": "themes/somnus-lavandula.json",
+    "preview": "screenshots/somnus-lavandula/preview.webp"
+  },
+  {
+    "id": "somnus-bitter-orange",
+    "name": "Somnus · Bitter Orange",
+    "group": "Botanica",
+    "appearance": "light",
+    "about": "Sliced citrus, white flowers and glossy leaves on unbleached cream.",
+    "file": "themes/somnus-bitter-orange.json",
+    "preview": "screenshots/somnus-bitter-orange/preview.webp"
+  },
+  {
+    "id": "somnus-water-garden",
+    "name": "Somnus · Water Garden",
+    "group": "Botanica",
+    "appearance": "dark",
+    "about": "Carp slip under the lily pads. Concentric ripples spread from the open flowers.",
+    "file": "themes/somnus-water-garden.json",
+    "preview": "screenshots/somnus-water-garden/preview.webp"
+  },
+  {
+    "id": "somnus-saffron-cap",
+    "name": "Somnus · Saffron Cap",
+    "group": "Botanica",
+    "appearance": "dark",
+    "about": "A mycologist’s collection of pleated caps, spores and a radial spore print.",
+    "file": "themes/somnus-saffron-cap.json",
+    "preview": "screenshots/somnus-saffron-cap/preview.webp"
+  },
+  {
+    "id": "somnus-blue-thistle",
+    "name": "Somnus · Blue Thistle",
+    "group": "Botanica",
+    "appearance": "dark",
+    "about": "Steel-blue flowers, thorny leaves and a small silver moth.",
+    "file": "themes/somnus-blue-thistle.json",
+    "preview": "screenshots/somnus-blue-thistle/preview.webp"
+  },
+  {
+    "id": "somnus-corn-poppy",
+    "name": "Somnus · Corn Poppy",
+    "group": "Botanica",
+    "appearance": "light",
+    "about": "Painted vermilion poppies stand among arching stems and dry seed heads.",
+    "file": "themes/somnus-corn-poppy.json",
+    "preview": "screenshots/somnus-corn-poppy/preview.webp"
+  },
+  {
+    "id": "somnus-alcazar",
+    "name": "Somnus · Alcazar",
+    "group": "Tessera",
+    "appearance": "dark",
+    "about": "Interlaced eight-pointed stars, cream joints and a brass compass.",
+    "file": "themes/somnus-alcazar.json",
+    "preview": "screenshots/somnus-alcazar/preview.webp"
+  },
+  {
+    "id": "somnus-fanlight",
+    "name": "Somnus · Fanlight",
+    "group": "Tessera",
+    "appearance": "dark",
+    "about": "Scalloped fans repeat in rows of fine brass wire over charcoal.",
+    "file": "themes/somnus-fanlight.json",
+    "preview": "screenshots/somnus-fanlight/preview.webp"
+  },
+  {
+    "id": "somnus-confetti",
+    "name": "Somnus · Confetti",
+    "group": "Tessera",
+    "appearance": "light",
+    "about": "Chips of coral, lapis and jade set in a warm terrazzo floor.",
+    "file": "themes/somnus-confetti.json",
+    "preview": "screenshots/somnus-confetti/preview.webp"
+  },
+  {
+    "id": "somnus-clerestory",
+    "name": "Somnus · Clerestory",
+    "group": "Tessera",
+    "appearance": "dark",
+    "about": "Two rose windows in cobalt glass. A small shaft of light crosses the tracery.",
+    "file": "themes/somnus-clerestory.json",
+    "preview": "screenshots/somnus-clerestory/preview.webp"
+  },
+  {
+    "id": "somnus-bend",
+    "name": "Somnus · Bend",
+    "group": "Tessera",
+    "appearance": "light",
+    "about": "Quarter circles turn corners, cross and reconnect like painted wooden tracks.",
+    "file": "themes/somnus-bend.json",
+    "preview": "screenshots/somnus-bend/preview.webp"
+  },
+  {
+    "id": "somnus-azulejo",
+    "name": "Somnus · Azulejo",
+    "group": "Tessera",
+    "appearance": "light",
+    "about": "Tin glaze and cobalt brushwork in the four corners of a square tile.",
+    "file": "themes/somnus-azulejo.json",
+    "preview": "screenshots/somnus-azulejo/preview.webp"
+  },
+  {
+    "id": "somnus-isometric",
+    "name": "Somnus · Isometric",
+    "group": "Tessera",
+    "appearance": "dark",
+    "about": "Three rhombi fold into a cube. Look again and it becomes a stair.",
+    "file": "themes/somnus-isometric.json",
+    "preview": "screenshots/somnus-isometric/preview.webp"
+  },
+  {
+    "id": "somnus-seigaiha",
+    "name": "Somnus · Seigaiha",
+    "group": "Tessera",
+    "appearance": "light",
+    "about": "Overlapping arcs run up a linen shore. A copper fish breaks the surface.",
+    "file": "themes/somnus-seigaiha.json",
+    "preview": "screenshots/somnus-seigaiha/preview.webp"
+  },
+  {
+    "id": "somnus-sounding",
+    "name": "Somnus · Sounding",
+    "group": "Contour",
+    "appearance": "dark",
+    "about": "Depth lines surround a reef. A survey vessel traces the outer sounding.",
+    "file": "themes/somnus-sounding.json",
+    "preview": "screenshots/somnus-sounding/preview.webp"
+  },
+  {
+    "id": "somnus-wire-range",
+    "name": "Somnus · Wire Range",
+    "group": "Contour",
+    "appearance": "dark",
+    "about": "A landscape built from two families of projected lines. Dawn moves over the ridge.",
+    "file": "themes/somnus-wire-range.json",
+    "preview": "screenshots/somnus-wire-range/preview.webp"
+  },
+  {
+    "id": "somnus-lodestone",
+    "name": "Somnus · Lodestone",
+    "group": "Contour",
+    "appearance": "light",
+    "about": "Iron filings map the field between a pair of opposing poles.",
+    "file": "themes/somnus-lodestone.json",
+    "preview": "screenshots/somnus-lodestone/preview.webp"
+  },
+  {
+    "id": "somnus-brocade",
+    "name": "Somnus · Brocade",
+    "group": "Contour",
+    "appearance": "dark",
+    "about": "Two ribbons of curved thread weave past one another in damson and gold.",
+    "file": "themes/somnus-brocade.json",
+    "preview": "screenshots/somnus-brocade/preview.webp"
+  },
+  {
+    "id": "somnus-jetstream",
+    "name": "Somnus · Jetstream",
+    "group": "Contour",
+    "appearance": "light",
+    "about": "Wind vectors bend round a quiet eye. Red streamlines trace its edge.",
+    "file": "themes/somnus-jetstream.json",
+    "preview": "screenshots/somnus-jetstream/preview.webp"
+  },
+  {
+    "id": "somnus-caustic",
+    "name": "Somnus · Caustic",
+    "group": "Contour",
+    "appearance": "dark",
+    "about": "Two slotted discs turn at different speeds, casting pools of green interference.",
+    "file": "themes/somnus-caustic.json",
+    "preview": "screenshots/somnus-caustic/preview.webp"
+  },
+  {
+    "id": "somnus-delta-study",
+    "name": "Somnus · Delta Study",
+    "group": "Contour",
+    "appearance": "light",
+    "about": "Channels split and rejoin on a field map. Copper dots follow the currents.",
+    "file": "themes/somnus-delta-study.json",
+    "preview": "screenshots/somnus-delta-study/preview.webp"
+  },
+  {
+    "id": "somnus-knot-theory",
+    "name": "Somnus · Knot Theory",
+    "group": "Contour",
+    "appearance": "dark",
+    "about": "A three-lobed knot and its smaller companions turn through one another.",
+    "file": "themes/somnus-knot-theory.json",
+    "preview": "screenshots/somnus-knot-theory/preview.webp"
+  },
+  {
+    "id": "somnus-phase-scope",
+    "name": "Somnus · Phase Scope",
+    "group": "Signal",
+    "appearance": "dark",
+    "about": "Two traces and a green Lissajous figure on a calibrated grid.",
+    "file": "themes/somnus-phase-scope.json",
+    "preview": "screenshots/somnus-phase-scope/preview.webp"
+  },
+  {
+    "id": "somnus-b-side",
+    "name": "Somnus · B Side",
+    "group": "Signal",
+    "appearance": "light",
+    "about": "A cassette with a striped label and a pair of white spools.",
+    "file": "themes/somnus-b-side.json",
+    "preview": "screenshots/somnus-b-side/preview.webp"
+  },
+  {
+    "id": "somnus-patch-bay",
+    "name": "Somnus · Patch Bay",
+    "group": "Signal",
+    "appearance": "dark",
+    "about": "Loose cables link two banks of colorful jacks. Level lights follow the signal.",
+    "file": "themes/somnus-patch-bay.json",
+    "preview": "screenshots/somnus-patch-bay/preview.webp"
+  },
+  {
+    "id": "somnus-sixteen-steps",
+    "name": "Somnus · Sixteen Steps",
+    "group": "Signal",
+    "appearance": "dark",
+    "about": "Sixteen pads, a sliding playhead and a four-color kick pattern.",
+    "file": "themes/somnus-sixteen-steps.json",
+    "preview": "screenshots/somnus-sixteen-steps/preview.webp"
+  },
+  {
+    "id": "somnus-shortwave",
+    "name": "Somnus · Shortwave",
+    "group": "Signal",
+    "appearance": "light",
+    "about": "A red tuning needle crosses a cream dial between two walnut speaker grilles.",
+    "file": "themes/somnus-shortwave.json",
+    "preview": "screenshots/somnus-shortwave/preview.webp"
+  },
+  {
+    "id": "somnus-piano-roll",
+    "name": "Somnus · Piano Roll",
+    "group": "Signal",
+    "appearance": "light",
+    "about": "Falling piano notes line up with a full-width keyboard.",
+    "file": "themes/somnus-piano-roll.json",
+    "preview": "screenshots/somnus-piano-roll/preview.webp"
+  },
+  {
+    "id": "somnus-tape-echo",
+    "name": "Somnus · Tape Echo",
+    "group": "Signal",
+    "appearance": "dark",
+    "about": "Two open reels feed a tape over four guides. Brown oxide against brushed steel.",
+    "file": "themes/somnus-tape-echo.json",
+    "preview": "screenshots/somnus-tape-echo/preview.webp"
+  },
+  {
+    "id": "somnus-soundcheck",
+    "name": "Somnus · Soundcheck",
+    "group": "Signal",
+    "appearance": "dark",
+    "about": "A mirrored frequency display with floating peak markers and violet shadows.",
+    "file": "themes/somnus-soundcheck.json",
+    "preview": "screenshots/somnus-soundcheck/preview.webp"
+  },
+  {
+    "id": "somnus-red-crown",
+    "name": "Somnus · Red Crown",
+    "group": "Paperfold",
+    "appearance": "light",
+    "about": "A folded crane crosses a vermilion sun above distant peaks.",
+    "file": "themes/somnus-red-crown.json",
+    "preview": "screenshots/somnus-red-crown/preview.webp"
+  },
+  {
+    "id": "somnus-foxglove",
+    "name": "Somnus · Foxglove",
+    "group": "Paperfold",
+    "appearance": "dark",
+    "about": "A russet fox among spruce trees, with birch leaves riding the wind.",
+    "file": "themes/somnus-foxglove.json",
+    "preview": "screenshots/somnus-foxglove/preview.webp"
+  },
+  {
+    "id": "somnus-paper-whale",
+    "name": "Somnus · Paper Whale",
+    "group": "Paperfold",
+    "appearance": "dark",
+    "about": "A folded blue whale surfaces in a sea cut from layers of blue paper.",
+    "file": "themes/somnus-paper-whale.json",
+    "preview": "screenshots/somnus-paper-whale/preview.webp"
+  },
+  {
+    "id": "somnus-moon-rabbit",
+    "name": "Somnus · Moon Rabbit",
+    "group": "Paperfold",
+    "appearance": "light",
+    "about": "A paper hare watches the moon rise above pale violet grass.",
+    "file": "themes/somnus-moon-rabbit.json",
+    "preview": "screenshots/somnus-moon-rabbit/preview.webp"
+  },
+  {
+    "id": "somnus-regatta",
+    "name": "Somnus · Regatta",
+    "group": "Paperfold",
+    "appearance": "light",
+    "about": "A flotilla of folded paper boats follows the chop of a blue inlet.",
+    "file": "themes/somnus-regatta.json",
+    "preview": "screenshots/somnus-regatta/preview.webp"
+  },
+  {
+    "id": "somnus-window-seat",
+    "name": "Somnus · Window Seat",
+    "group": "Paperfold",
+    "appearance": "dark",
+    "about": "A black cat in a sunlit window and a drifting paper plane.",
+    "file": "themes/somnus-window-seat.json",
+    "preview": "screenshots/somnus-window-seat/preview.webp"
+  },
+  {
+    "id": "somnus-glasswing",
+    "name": "Somnus · Glasswing",
+    "group": "Paperfold",
+    "appearance": "light",
+    "about": "Geometric moths scatter over the edge of a lilac sheet.",
+    "file": "themes/somnus-glasswing.json",
+    "preview": "screenshots/somnus-glasswing/preview.webp"
+  },
+  {
+    "id": "somnus-frost-hart",
+    "name": "Somnus · Frost Hart",
+    "group": "Paperfold",
+    "appearance": "dark",
+    "about": "A stag stands in a cut-paper forest as snow comes through the branches.",
+    "file": "themes/somnus-frost-hart.json",
+    "preview": "screenshots/somnus-frost-hart/preview.webp"
+  },
+  {
+    "id": "somnus-celadon",
+    "name": "Somnus · Celadon",
+    "group": "Kiln",
+    "appearance": "light",
+    "about": "Pale crackle glaze on a pair of fluted teacups. Steam rises in two strokes.",
+    "file": "themes/somnus-celadon.json",
+    "preview": "screenshots/somnus-celadon/preview.webp"
+  },
+  {
+    "id": "somnus-kintsugi",
+    "name": "Somnus · Kintsugi",
+    "group": "Kiln",
+    "appearance": "dark",
+    "about": "Gold follows the joins in blue-black stoneware.",
+    "file": "themes/somnus-kintsugi.json",
+    "preview": "screenshots/somnus-kintsugi/preview.webp"
+  },
+  {
+    "id": "somnus-sgraffito",
+    "name": "Somnus · Sgraffito",
+    "group": "Kiln",
+    "appearance": "light",
+    "about": "A white slip pattern scratched through to red clay. Two sprigs of rosemary complete the still life.",
+    "file": "themes/somnus-sgraffito.json",
+    "preview": "screenshots/somnus-sgraffito/preview.webp"
+  },
+  {
+    "id": "somnus-indigo-ware",
+    "name": "Somnus · Indigo Ware",
+    "group": "Kiln",
+    "appearance": "light",
+    "about": "Brush-painted irises on a porcelain vase and a saucer edged in cobalt.",
+    "file": "themes/somnus-indigo-ware.json",
+    "preview": "screenshots/somnus-indigo-ware/preview.webp"
+  },
+  {
+    "id": "somnus-raku",
+    "name": "Somnus · Raku",
+    "group": "Kiln",
+    "appearance": "dark",
+    "about": "Smoked copper glaze gives way to bare clay. A little incense burns in the foreground.",
+    "file": "themes/somnus-raku.json",
+    "preview": "screenshots/somnus-raku/preview.webp"
+  },
+  {
+    "id": "somnus-sandstone",
+    "name": "Somnus · Sandstone",
+    "group": "Kiln",
+    "appearance": "light",
+    "about": "Stacked bowls pick up the colors of the dunes, from pale sand to burnt sienna.",
+    "file": "themes/somnus-sandstone.json",
+    "preview": "screenshots/somnus-sandstone/preview.webp"
+  },
+  {
+    "id": "somnus-tenmoku",
+    "name": "Somnus · Tenmoku",
+    "group": "Kiln",
+    "appearance": "dark",
+    "about": "A deep tea bowl with an oil-spot glaze and a fine iron rim.",
+    "file": "themes/somnus-tenmoku.json",
+    "preview": "screenshots/somnus-tenmoku/preview.webp"
+  },
+  {
+    "id": "somnus-slipstream",
+    "name": "Somnus · Slipstream",
+    "group": "Kiln",
+    "appearance": "dark",
+    "about": "Bands of colored slip twist around a jug and pitcher. A droplet falls into a puddle of blue.",
+    "file": "themes/somnus-slipstream.json",
+    "preview": "screenshots/somnus-slipstream/preview.webp"
+  },
+  {
+    "id": "somnus-night-owl",
+    "name": "Somnus · Night Owl",
+    "group": "Neon",
+    "appearance": "dark",
+    "about": "A neon cup above a chrome diner. Headlights wash over the wet street.",
+    "file": "themes/somnus-night-owl.json",
+    "preview": "screenshots/somnus-night-owl/preview.webp"
+  },
+  {
+    "id": "somnus-waypoint",
+    "name": "Somnus · Waypoint",
+    "group": "Neon",
+    "appearance": "dark",
+    "about": "A jet banks over a runway lined with pairs of blue lamps.",
+    "file": "themes/somnus-waypoint.json",
+    "preview": "screenshots/somnus-waypoint/preview.webp"
+  },
+  {
+    "id": "somnus-spin-cycle",
+    "name": "Somnus · Spin Cycle",
+    "group": "Neon",
+    "appearance": "light",
+    "about": "Round washer doors, candy-colored socks and rising soap bubbles. A midnight laundromat.",
+    "file": "themes/somnus-spin-cycle.json",
+    "preview": "screenshots/somnus-spin-cycle/preview.webp"
+  },
+  {
+    "id": "somnus-high-score",
+    "name": "Somnus · High Score",
+    "group": "Neon",
+    "appearance": "dark",
+    "about": "A chrome pinball glides around a bank of candy-colored bumpers.",
+    "file": "themes/somnus-high-score.json",
+    "preview": "screenshots/somnus-high-score/preview.webp"
+  },
+  {
+    "id": "somnus-noodle-bar",
+    "name": "Somnus · Noodle Bar",
+    "group": "Neon",
+    "appearance": "dark",
+    "about": "Scarlet lanterns and a bowl of noodles in a window. Steam curls through the light.",
+    "file": "themes/somnus-noodle-bar.json",
+    "preview": "screenshots/somnus-noodle-bar/preview.webp"
+  },
+  {
+    "id": "somnus-last-train",
+    "name": "Somnus · Last Train",
+    "group": "Neon",
+    "appearance": "dark",
+    "about": "An elevated train crosses a band of apricot sky between two towers.",
+    "file": "themes/somnus-last-train.json",
+    "preview": "screenshots/somnus-last-train/preview.webp"
+  },
+  {
+    "id": "somnus-blue-note",
+    "name": "Somnus · Blue Note",
+    "group": "Neon",
+    "appearance": "dark",
+    "about": "A glowing clef and two spotlights over a tiny stage.",
+    "file": "themes/somnus-blue-note.json",
+    "preview": "screenshots/somnus-blue-note/preview.webp"
+  },
+  {
+    "id": "somnus-drive-in",
+    "name": "Somnus · Drive In",
+    "group": "Neon",
+    "appearance": "dark",
+    "about": "A roadside cinema with a star marquee and a looping countdown on the screen.",
+    "file": "themes/somnus-drive-in.json",
+    "preview": "screenshots/somnus-drive-in/preview.webp"
+  },
+  {
+    "id": "somnus-apothecary",
+    "name": "Somnus · Apothecary",
+    "group": "Bookplate",
+    "appearance": "light",
+    "about": "A mortar and pestle framed by olive branches, with the fine lines of a botanical engraving.",
+    "file": "themes/somnus-apothecary.json",
+    "preview": "screenshots/somnus-apothecary/preview.webp"
+  },
+  {
+    "id": "somnus-nautilus",
+    "name": "Somnus · Nautilus",
+    "group": "Bookplate",
+    "appearance": "light",
+    "about": "A chambered shell and fan corals, printed in two marine inks.",
+    "file": "themes/somnus-nautilus.json",
+    "preview": "screenshots/somnus-nautilus/preview.webp"
+  },
+  {
+    "id": "somnus-cartographer",
+    "name": "Somnus · Cartographer",
+    "group": "Bookplate",
+    "appearance": "dark",
+    "about": "A brass compass and rhumb lines on the flyleaf of a sea atlas.",
+    "file": "themes/somnus-cartographer.json",
+    "preview": "screenshots/somnus-cartographer/preview.webp"
+  },
+  {
+    "id": "somnus-scriptorium",
+    "name": "Somnus · Scriptorium",
+    "group": "Bookplate",
+    "appearance": "light",
+    "about": "A long feather, an ink pot and the thin returning curves of a pen exercise.",
+    "file": "themes/somnus-scriptorium.json",
+    "preview": "screenshots/somnus-scriptorium/preview.webp"
+  },
+  {
+    "id": "somnus-lyra",
+    "name": "Somnus · Lyra",
+    "group": "Bookplate",
+    "appearance": "dark",
+    "about": "A small gold lyre under a canopy of stars and ornamental strings.",
+    "file": "themes/somnus-lyra.json",
+    "preview": "screenshots/somnus-lyra/preview.webp"
+  },
+  {
+    "id": "somnus-lapidary",
+    "name": "Somnus · Lapidary",
+    "group": "Bookplate",
+    "appearance": "dark",
+    "about": "A gem cutter’s plate of brilliant, cushion and step cuts.",
+    "file": "themes/somnus-lapidary.json",
+    "preview": "screenshots/somnus-lapidary/preview.webp"
+  },
+  {
+    "id": "somnus-noctua",
+    "name": "Somnus · Noctua",
+    "group": "Bookplate",
+    "appearance": "dark",
+    "about": "A watchful little owl in a thicket of oak leaves, violet ink and antique gold.",
+    "file": "themes/somnus-noctua.json",
+    "preview": "screenshots/somnus-noctua/preview.webp"
+  },
+  {
+    "id": "somnus-red-letter",
+    "name": "Somnus · Red Letter",
+    "group": "Bookplate",
+    "appearance": "light",
+    "about": "An envelope, a wax seal and the postmark of a faraway city.",
+    "file": "themes/somnus-red-letter.json",
+    "preview": "screenshots/somnus-red-letter/preview.webp"
+  },
+  {
+    "id": "somnus-newton-cradle",
+    "name": "Somnus · Newton Cradle",
+    "group": "Kinetic",
+    "appearance": "dark",
+    "about": "Five steel spheres trade momentum across a desk, with a circular pendulum study overhead.",
+    "file": "themes/somnus-newton-cradle.json",
+    "preview": "screenshots/somnus-newton-cradle/preview.webp"
+  },
+  {
+    "id": "somnus-sandglass",
+    "name": "Somnus · Sandglass",
+    "group": "Kinetic",
+    "appearance": "light",
+    "about": "Amber sand flows through a glass neck into the lower bulb.",
+    "file": "themes/somnus-sandglass.json",
+    "preview": "screenshots/somnus-sandglass/preview.webp"
+  },
+  {
+    "id": "somnus-cantilever",
+    "name": "Somnus · Cantilever",
+    "group": "Kinetic",
+    "appearance": "light",
+    "about": "A wire mobile balances painted discs and crescents against a quiet wall.",
+    "file": "themes/somnus-cantilever.json",
+    "preview": "screenshots/somnus-cantilever/preview.webp"
+  },
+  {
+    "id": "somnus-marble-run",
+    "name": "Somnus · Marble Run",
+    "group": "Kinetic",
+    "appearance": "dark",
+    "about": "Glass marbles roll down two wooden tracks and circle back in a lift.",
+    "file": "themes/somnus-marble-run.json",
+    "preview": "screenshots/somnus-marble-run/preview.webp"
+  },
+  {
+    "id": "somnus-pinwheel",
+    "name": "Somnus · Pinwheel",
+    "group": "Kinetic",
+    "appearance": "light",
+    "about": "Three folded pinwheels catch a breeze over a patchwork field.",
+    "file": "themes/somnus-pinwheel.json",
+    "preview": "screenshots/somnus-pinwheel/preview.webp"
+  },
+  {
+    "id": "somnus-punch-card",
+    "name": "Somnus · Punch Card",
+    "group": "Kinetic",
+    "appearance": "light",
+    "about": "A punched paper tape runs over sprockets and through a brass reader.",
+    "file": "themes/somnus-punch-card.json",
+    "preview": "screenshots/somnus-punch-card/preview.webp"
+  },
+  {
+    "id": "somnus-crankshaft",
+    "name": "Somnus · Crankshaft",
+    "group": "Kinetic",
+    "appearance": "dark",
+    "about": "A flywheel turns a slider crank in a blue engineering drawing.",
+    "file": "themes/somnus-crankshaft.json",
+    "preview": "screenshots/somnus-crankshaft/preview.webp"
+  },
+  {
+    "id": "somnus-millpond",
+    "name": "Somnus · Millpond",
+    "group": "Kinetic",
+    "appearance": "dark",
+    "about": "Water spills past the paddles of a wooden wheel beside a little mill.",
+    "file": "themes/somnus-millpond.json",
+    "preview": "screenshots/somnus-millpond/preview.webp"
   },
   {
     "id": "somnus-insomnia",
@@ -1456,5 +2968,167 @@
     "about": "Atelier with stronger lines and brighter secondary text.",
     "file": "themes/somnus-atelier-high-contrast.json",
     "preview": "screenshots/somnus-atelier-high-contrast/preview.webp"
+  },
+  {
+    "id": "somnus-plain",
+    "name": "Somnus · Plain",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Neutral greys, a slate accent.",
+    "file": "themes/somnus-plain.json",
+    "preview": "screenshots/somnus-plain/preview.webp"
+  },
+  {
+    "id": "somnus-plain-graphite",
+    "name": "Somnus · Plain Graphite",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "No colour at all.",
+    "file": "themes/somnus-plain-graphite.json",
+    "preview": "screenshots/somnus-plain-graphite/preview.webp"
+  },
+  {
+    "id": "somnus-plain-slate",
+    "name": "Somnus · Plain Slate",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Cool greys, sky blue.",
+    "file": "themes/somnus-plain-slate.json",
+    "preview": "screenshots/somnus-plain-slate/preview.webp"
+  },
+  {
+    "id": "somnus-plain-pine",
+    "name": "Somnus · Plain Pine",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Dark fir, sage green.",
+    "file": "themes/somnus-plain-pine.json",
+    "preview": "screenshots/somnus-plain-pine/preview.webp"
+  },
+  {
+    "id": "somnus-plain-plum",
+    "name": "Somnus · Plain Plum",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Plum, violet.",
+    "file": "themes/somnus-plain-plum.json",
+    "preview": "screenshots/somnus-plain-plum/preview.webp"
+  },
+  {
+    "id": "somnus-plain-ember",
+    "name": "Somnus · Plain Ember",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Red-black, ember orange.",
+    "file": "themes/somnus-plain-ember.json",
+    "preview": "screenshots/somnus-plain-ember/preview.webp"
+  },
+  {
+    "id": "somnus-plain-deep-sea",
+    "name": "Somnus · Plain Deep Sea",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Abyssal blue, ocean blue.",
+    "file": "themes/somnus-plain-deep-sea.json",
+    "preview": "screenshots/somnus-plain-deep-sea/preview.webp"
+  },
+  {
+    "id": "somnus-plain-dune",
+    "name": "Somnus · Plain Dune",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Warm greys, sand.",
+    "file": "themes/somnus-plain-dune.json",
+    "preview": "screenshots/somnus-plain-dune/preview.webp"
+  },
+  {
+    "id": "somnus-plain-high-contrast",
+    "name": "Somnus · Plain High Contrast",
+    "group": "Plain",
+    "appearance": "dark",
+    "about": "Plain with stronger lines and brighter secondary text.",
+    "file": "themes/somnus-plain-high-contrast.json",
+    "preview": "screenshots/somnus-plain-high-contrast/preview.webp"
+  },
+  {
+    "id": "somnus-quiet",
+    "name": "Somnus · Quiet",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Soft white, a slate accent.",
+    "file": "themes/somnus-quiet.json",
+    "preview": "screenshots/somnus-quiet/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-rose",
+    "name": "Somnus · Quiet Rose",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "A dusty pink accent.",
+    "file": "themes/somnus-quiet-rose.json",
+    "preview": "screenshots/somnus-quiet-rose/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-sage",
+    "name": "Somnus · Quiet Sage",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Green-grey paper, sage.",
+    "file": "themes/somnus-quiet-sage.json",
+    "preview": "screenshots/somnus-quiet-sage/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-sky",
+    "name": "Somnus · Quiet Sky",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "A sky blue accent.",
+    "file": "themes/somnus-quiet-sky.json",
+    "preview": "screenshots/somnus-quiet-sky/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-sand",
+    "name": "Somnus · Quiet Sand",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Warm paper, sand.",
+    "file": "themes/somnus-quiet-sand.json",
+    "preview": "screenshots/somnus-quiet-sand/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-iris",
+    "name": "Somnus · Quiet Iris",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "An iris accent.",
+    "file": "themes/somnus-quiet-iris.json",
+    "preview": "screenshots/somnus-quiet-iris/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-clay",
+    "name": "Somnus · Quiet Clay",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "A clay accent.",
+    "file": "themes/somnus-quiet-clay.json",
+    "preview": "screenshots/somnus-quiet-clay/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-ink",
+    "name": "Somnus · Quiet Ink",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Black on soft white.",
+    "file": "themes/somnus-quiet-ink.json",
+    "preview": "screenshots/somnus-quiet-ink/preview.webp"
+  },
+  {
+    "id": "somnus-quiet-high-contrast",
+    "name": "Somnus · Quiet High Contrast",
+    "group": "Quiet",
+    "appearance": "light",
+    "about": "Quiet with stronger lines and brighter secondary text.",
+    "file": "themes/somnus-quiet-high-contrast.json",
+    "preview": "screenshots/somnus-quiet-high-contrast/preview.webp"
   }
 ]
