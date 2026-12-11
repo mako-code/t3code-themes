@@ -31,7 +31,7 @@
     "secondaryLabel": "#505751",
     "iconMuted": "#5b615c",
     "error": "#b12b31",
-    "errorForeground": "#b12f31",
+    "errorForeground": "#ae2f31",
     "errorSurface": "#b42b3114",
     "warning": "#7c580e",
     "warningForeground": "#7f5900",
