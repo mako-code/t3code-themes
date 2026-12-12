@@ -10,6 +10,10 @@ A theme is one `.json` file. T3 Code looks for them in its themes folder:
 > [!IMPORTANT]
 > T3 Code reads at most 32 theme files, the first 32 by name, and ignores the rest. The install script counts what is in the folder, your own themes included, and never goes past the limit.
 
+## Updating an existing installation
+
+Run `./install.sh --update` from a current clone to refresh installed themes. The installer keeps earlier filenames so T3 Code can still find the selected theme. New files use the `t3-` prefix. If you have a script that downloads JSON directly, use the current file paths in [themes.json](../themes.json).
+
 ## The install script (macOS, Linux)
 
 ```sh
@@ -45,12 +49,12 @@ It needs `curl` and touches only its own theme files.
 
 ```powershell
 $dir = "$env:USERPROFILE\.t3\userdata\themes"; New-Item -ItemType Directory -Force $dir | Out-Null
-foreach ($t in 'hanami', 'tidewater') { Invoke-WebRequest "https://raw.githubusercontent.com/mako-code/t3code-themes/main/themes/somnus-$t.json" -OutFile "$dir\somnus-$t.json" }
+foreach ($t in 'hanami', 'tidewater') { Invoke-WebRequest "https://raw.githubusercontent.com/mako-code/t3code-themes/main/themes/t3-$t.json" -OutFile "$dir\t3-$t.json" }
 ```
 
 ## Switching and going back
 
-Press <kbd>⌘</kbd><kbd>⌥</kbd><kbd>A</kbd> (<kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>A</kbd> on Windows and Linux), or run `t3 theme set somnus-classic`. `t3 theme set t3-chat` brings back the standard look.
+Press <kbd>⌘</kbd><kbd>⌥</kbd><kbd>A</kbd> (<kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>A</kbd> on Windows and Linux), or run `t3 theme set t3-classic`. `t3 theme set t3-chat` brings back the standard look.
 
 ## Trouble
 

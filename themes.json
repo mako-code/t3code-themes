@@ -1,3134 +1,3782 @@
 [
   {
-    "id": "somnus-hanami",
-    "name": "Somnus · Hanami",
+    "id": "t3-hanami",
+    "name": "T3 Themes · Hanami",
     "group": "Scenes",
     "appearance": "dark",
     "about": "Blossom viewing: petals fall past a cherry branch across the moon.",
-    "file": "themes/somnus-hanami.json",
-    "preview": "screenshots/somnus-hanami/preview.webp"
+    "file": "themes/t3-hanami.json",
+    "preview": "screenshots/t3-hanami/preview.webp"
   },
   {
-    "id": "somnus-rainlight",
-    "name": "Somnus · Rainlight",
+    "id": "t3-rainlight",
+    "name": "T3 Themes · Rainlight",
     "group": "Scenes",
     "appearance": "dark",
     "about": "A city after rain: drizzle over a skyline of lit windows, magenta beside cyan.",
-    "file": "themes/somnus-rainlight.json",
-    "preview": "screenshots/somnus-rainlight/preview.webp"
+    "file": "themes/t3-rainlight.json",
+    "preview": "screenshots/t3-rainlight/preview.webp"
   },
   {
-    "id": "somnus-evergreen",
-    "name": "Somnus · Evergreen",
+    "id": "t3-evergreen",
+    "name": "T3 Themes · Evergreen",
     "group": "Scenes",
     "appearance": "dark",
     "about": "A winter wood: snow falling over cut-glass pines.",
-    "file": "themes/somnus-evergreen.json",
-    "preview": "screenshots/somnus-evergreen/preview.webp"
+    "file": "themes/t3-evergreen.json",
+    "preview": "screenshots/t3-evergreen/preview.webp"
   },
   {
-    "id": "somnus-tidewater",
-    "name": "Somnus · Tidewater",
+    "id": "t3-tidewater",
+    "name": "T3 Themes · Tidewater",
     "group": "Scenes",
     "appearance": "dark",
     "about": "Under the surface: shafts of light swaying through the water, bubbles rising.",
-    "file": "themes/somnus-tidewater.json",
-    "preview": "screenshots/somnus-tidewater/preview.webp"
+    "file": "themes/t3-tidewater.json",
+    "preview": "screenshots/t3-tidewater/preview.webp"
   },
   {
-    "id": "somnus-atoll",
-    "name": "Somnus · Atoll",
+    "id": "t3-atoll",
+    "name": "T3 Themes · Atoll",
     "group": "Scenes",
     "appearance": "light",
     "about": "A reef in clear water: a shoal that turns together over swaying kelp.",
-    "file": "themes/somnus-atoll.json",
-    "preview": "screenshots/somnus-atoll/preview.webp"
+    "file": "themes/t3-atoll.json",
+    "preview": "screenshots/t3-atoll/preview.webp"
   },
   {
-    "id": "somnus-laserdisc",
-    "name": "Somnus · Laserdisc",
+    "id": "t3-laserdisc",
+    "name": "T3 Themes · Laserdisc",
     "group": "Scenes",
     "appearance": "dark",
     "about": "A synth horizon: a grid running towards you from a striped sun.",
-    "file": "themes/somnus-laserdisc.json",
-    "preview": "screenshots/somnus-laserdisc/preview.webp"
+    "file": "themes/t3-laserdisc.json",
+    "preview": "screenshots/t3-laserdisc/preview.webp"
   },
   {
-    "id": "somnus-basalt",
-    "name": "Somnus · Basalt",
+    "id": "t3-basalt",
+    "name": "T3 Themes · Basalt",
     "group": "Scenes",
     "appearance": "dark",
     "about": "A volcano at night: lava down its flank, embers rising.",
-    "file": "themes/somnus-basalt.json",
-    "preview": "screenshots/somnus-basalt/preview.webp"
+    "file": "themes/t3-basalt.json",
+    "preview": "screenshots/t3-basalt/preview.webp"
   },
   {
-    "id": "somnus-ukiyo",
-    "name": "Somnus · Ukiyo",
+    "id": "t3-ukiyo",
+    "name": "T3 Themes · Ukiyo",
     "group": "Scenes",
     "appearance": "light",
     "about": "A woodblock print: a great wave swelling in Prussian blue, a red sun over cream paper.",
-    "file": "themes/somnus-ukiyo.json",
-    "preview": "screenshots/somnus-ukiyo/preview.webp"
+    "file": "themes/t3-ukiyo.json",
+    "preview": "screenshots/t3-ukiyo/preview.webp"
   },
   {
-    "id": "somnus-lanternlight",
-    "name": "Somnus · Lanternlight",
+    "id": "t3-lanternlight",
+    "name": "T3 Themes · Lanternlight",
     "group": "Scenes",
     "appearance": "dark",
     "about": "A festival evening: paper lanterns swaying on a branch, their light breathing.",
-    "file": "themes/somnus-lanternlight.json",
-    "preview": "screenshots/somnus-lanternlight/preview.webp"
+    "file": "themes/t3-lanternlight.json",
+    "preview": "screenshots/t3-lanternlight/preview.webp"
   },
   {
-    "id": "somnus-deepfield",
-    "name": "Somnus · Deepfield",
+    "id": "t3-deepfield",
+    "name": "T3 Themes · Deepfield",
     "group": "Scenes",
     "appearance": "dark",
     "about": "A long exposure: gas clouds drifting across a dense starfield.",
-    "file": "themes/somnus-deepfield.json",
-    "preview": "screenshots/somnus-deepfield/preview.webp"
+    "file": "themes/t3-deepfield.json",
+    "preview": "screenshots/t3-deepfield/preview.webp"
   },
   {
-    "id": "somnus-midsummer",
-    "name": "Somnus · Midsummer",
+    "id": "t3-midsummer",
+    "name": "T3 Themes · Midsummer",
     "group": "Scenes",
     "appearance": "light",
     "about": "The longest evening: a low sun over swaying meadow grass, and fireflies once it is dark.",
-    "file": "themes/somnus-midsummer.json",
-    "preview": "screenshots/somnus-midsummer/preview.webp"
+    "file": "themes/t3-midsummer.json",
+    "preview": "screenshots/t3-midsummer/preview.webp"
   },
   {
-    "id": "somnus-gilded",
-    "name": "Somnus · Gilded",
+    "id": "t3-gilded",
+    "name": "T3 Themes · Gilded",
     "group": "Scenes",
     "appearance": "dark",
     "about": "An Art Deco foyer: a sunburst in fine gold line, light running across its rays.",
-    "file": "themes/somnus-gilded.json",
-    "preview": "screenshots/somnus-gilded/preview.webp"
+    "file": "themes/t3-gilded.json",
+    "preview": "screenshots/t3-gilded/preview.webp"
   },
   {
-    "id": "somnus-yuletide",
-    "name": "Somnus · Yuletide",
+    "id": "t3-yuletide",
+    "name": "T3 Themes · Yuletide",
     "group": "Festive",
     "appearance": "dark",
     "about": "Midwinter: snow falling, and a string of fairy lights that glow in turn. Berry red on dark fir.",
-    "file": "themes/somnus-yuletide.json",
-    "preview": "screenshots/somnus-yuletide/preview.webp"
+    "file": "themes/t3-yuletide.json",
+    "preview": "screenshots/t3-yuletide/preview.webp"
   },
   {
-    "id": "somnus-hallows",
-    "name": "Somnus · Hallows",
+    "id": "t3-hallows",
+    "name": "T3 Themes · Hallows",
     "group": "Festive",
     "appearance": "dark",
     "about": "All Hallows: bats wheeling past an orange moon, a web in the corner.",
-    "file": "themes/somnus-hallows.json",
-    "preview": "screenshots/somnus-hallows/preview.webp"
+    "file": "themes/t3-hallows.json",
+    "preview": "screenshots/t3-hallows/preview.webp"
   },
   {
-    "id": "somnus-countdown",
-    "name": "Somnus · Countdown",
+    "id": "t3-countdown",
+    "name": "T3 Themes · Countdown",
     "group": "Festive",
     "appearance": "dark",
     "about": "New Year's Eve: fireworks opening one after another over a field of stars. Gold on midnight.",
-    "file": "themes/somnus-countdown.json",
-    "preview": "screenshots/somnus-countdown/preview.webp"
+    "file": "themes/t3-countdown.json",
+    "preview": "screenshots/t3-countdown/preview.webp"
   },
   {
-    "id": "somnus-lunar",
-    "name": "Somnus · Lunar",
+    "id": "t3-lunar",
+    "name": "T3 Themes · Lunar",
     "group": "Festive",
     "appearance": "dark",
     "about": "Lunar New Year: red lanterns swaying, gold sparks rising.",
-    "file": "themes/somnus-lunar.json",
-    "preview": "screenshots/somnus-lunar/preview.webp"
+    "file": "themes/t3-lunar.json",
+    "preview": "screenshots/t3-lunar/preview.webp"
   },
   {
-    "id": "somnus-valentine",
-    "name": "Somnus · Valentine",
+    "id": "t3-valentine",
+    "name": "T3 Themes · Valentine",
     "group": "Festive",
     "appearance": "light",
     "about": "Hearts rising slowly, like bubbles. Peony pink on white.",
-    "file": "themes/somnus-valentine.json",
-    "preview": "screenshots/somnus-valentine/preview.webp"
+    "file": "themes/t3-valentine.json",
+    "preview": "screenshots/t3-valentine/preview.webp"
   },
   {
-    "id": "somnus-diwali",
-    "name": "Somnus · Diwali",
+    "id": "t3-diwali",
+    "name": "T3 Themes · Diwali",
     "group": "Festive",
     "appearance": "dark",
     "about": "The festival of lights: a row of oil lamps along the foot, flames alive, sparks rising.",
-    "file": "themes/somnus-diwali.json",
-    "preview": "screenshots/somnus-diwali/preview.webp"
+    "file": "themes/t3-diwali.json",
+    "preview": "screenshots/t3-diwali/preview.webp"
   },
   {
-    "id": "somnus-harvest",
-    "name": "Somnus · Harvest",
+    "id": "t3-harvest",
+    "name": "T3 Themes · Harvest",
     "group": "Festive",
     "appearance": "light",
     "about": "Autumn: leaves coming down, turning as they fall, on warm paper.",
-    "file": "themes/somnus-harvest.json",
-    "preview": "screenshots/somnus-harvest/preview.webp"
+    "file": "themes/t3-harvest.json",
+    "preview": "screenshots/t3-harvest/preview.webp"
   },
   {
-    "id": "somnus-pixel-overworld",
-    "name": "Somnus · Pixel Overworld",
+    "id": "t3-pixel-overworld",
+    "name": "T3 Themes · Pixel Overworld",
     "group": "Pixel",
     "appearance": "light",
     "about": "Daylight in eight bits: clouds drifting over stepped hills, three hearts over a new thread. After dark, a crescent and square stars.",
-    "file": "themes/somnus-pixel-overworld.json",
-    "preview": "screenshots/somnus-pixel-overworld/preview.webp"
+    "file": "themes/t3-pixel-overworld.json",
+    "preview": "screenshots/t3-pixel-overworld/preview.webp"
   },
   {
-    "id": "somnus-pixel-dungeon",
-    "name": "Somnus · Pixel Dungeon",
+    "id": "t3-pixel-dungeon",
+    "name": "T3 Themes · Pixel Dungeon",
     "group": "Pixel",
     "appearance": "dark",
     "about": "Torchlight on stone: brickwork fading down the wall, a torch burning in each corner, a key over a new thread.",
-    "file": "themes/somnus-pixel-dungeon.json",
-    "preview": "screenshots/somnus-pixel-dungeon/preview.webp"
+    "file": "themes/t3-pixel-dungeon.json",
+    "preview": "screenshots/t3-pixel-dungeon/preview.webp"
   },
   {
-    "id": "somnus-pixel-cosmos",
-    "name": "Somnus · Pixel Cosmos",
+    "id": "t3-pixel-cosmos",
+    "name": "T3 Themes · Pixel Cosmos",
     "group": "Pixel",
     "appearance": "dark",
     "about": "Deep space: a ringed planet among square stars, and a saucer that hangs about.",
-    "file": "themes/somnus-pixel-cosmos.json",
-    "preview": "screenshots/somnus-pixel-cosmos/preview.webp"
+    "file": "themes/t3-pixel-cosmos.json",
+    "preview": "screenshots/t3-pixel-cosmos/preview.webp"
   },
   {
-    "id": "somnus-pixel-pocket",
-    "name": "Somnus · Pixel Pocket",
+    "id": "t3-pixel-pocket",
+    "name": "T3 Themes · Pixel Pocket",
     "group": "Pixel",
     "appearance": "light",
     "about": "A pocket console: the dot matrix showing through, and a small creature that hops and blinks.",
-    "file": "themes/somnus-pixel-pocket.json",
-    "preview": "screenshots/somnus-pixel-pocket/preview.webp"
+    "file": "themes/t3-pixel-pocket.json",
+    "preview": "screenshots/t3-pixel-pocket/preview.webp"
   },
   {
-    "id": "somnus-pixel-campfire",
-    "name": "Somnus · Pixel Campfire",
+    "id": "t3-pixel-campfire",
+    "name": "T3 Themes · Pixel Campfire",
     "group": "Pixel",
     "appearance": "dark",
     "about": "A fire in the pines: flames flickering, embers going up, stars out.",
-    "file": "themes/somnus-pixel-campfire.json",
-    "preview": "screenshots/somnus-pixel-campfire/preview.webp"
+    "file": "themes/t3-pixel-campfire.json",
+    "preview": "screenshots/t3-pixel-campfire/preview.webp"
   },
   {
-    "id": "somnus-pixel-reef",
-    "name": "Somnus · Pixel Reef",
+    "id": "t3-pixel-reef",
+    "name": "T3 Themes · Pixel Reef",
     "group": "Pixel",
     "appearance": "dark",
     "about": "Square fish gliding past, weed swaying, bubbles going up.",
-    "file": "themes/somnus-pixel-reef.json",
-    "preview": "screenshots/somnus-pixel-reef/preview.webp"
+    "file": "themes/t3-pixel-reef.json",
+    "preview": "screenshots/t3-pixel-reef/preview.webp"
   },
   {
-    "id": "somnus-pixel-metropolis",
-    "name": "Somnus · Pixel Metropolis",
+    "id": "t3-pixel-metropolis",
+    "name": "T3 Themes · Pixel Metropolis",
     "group": "Pixel",
     "appearance": "dark",
     "about": "A city going by at night: three skylines at three speeds, windows going out and coming back on, an airship overhead.",
-    "file": "themes/somnus-pixel-metropolis.json",
-    "preview": "screenshots/somnus-pixel-metropolis/preview.webp"
+    "file": "themes/t3-pixel-metropolis.json",
+    "preview": "screenshots/t3-pixel-metropolis/preview.webp"
   },
   {
-    "id": "somnus-pixel-express",
-    "name": "Somnus · Pixel Express",
+    "id": "t3-pixel-express",
+    "name": "T3 Themes · Pixel Express",
     "group": "Pixel",
     "appearance": "dark",
     "about": "A night train with its lamps lit, steaming at a halt. The country only goes by while the agent works.",
-    "file": "themes/somnus-pixel-express.json",
-    "preview": "screenshots/somnus-pixel-express/preview.webp"
+    "file": "themes/t3-pixel-express.json",
+    "preview": "screenshots/t3-pixel-express/preview.webp"
   },
   {
-    "id": "somnus-pixel-hamlet",
-    "name": "Somnus · Pixel Hamlet",
+    "id": "t3-pixel-hamlet",
+    "name": "T3 Themes · Pixel Hamlet",
     "group": "Pixel",
     "appearance": "dark",
     "about": "A village under snow: lit windows, smoke from every chimney, snow coming down.",
-    "file": "themes/somnus-pixel-hamlet.json",
-    "preview": "screenshots/somnus-pixel-hamlet/preview.webp"
+    "file": "themes/t3-pixel-hamlet.json",
+    "preview": "screenshots/t3-pixel-hamlet/preview.webp"
   },
   {
-    "id": "somnus-pixel-liftoff",
-    "name": "Somnus · Pixel Liftoff",
+    "id": "t3-pixel-liftoff",
+    "name": "T3 Themes · Pixel Liftoff",
     "group": "Pixel",
     "appearance": "dark",
     "about": "A rocket holding station over the curve of a world. While the agent works, the stars stream past.",
-    "file": "themes/somnus-pixel-liftoff.json",
-    "preview": "screenshots/somnus-pixel-liftoff/preview.webp"
+    "file": "themes/t3-pixel-liftoff.json",
+    "preview": "screenshots/t3-pixel-liftoff/preview.webp"
   },
   {
-    "id": "somnus-pixel-pentomino",
-    "name": "Somnus · Pixel Pentomino",
+    "id": "t3-pixel-pentomino",
+    "name": "T3 Themes · Pixel Pentomino",
     "group": "Pixel",
     "appearance": "dark",
     "about": "The twelve pentominoes packing themselves into their 6 by 10 box: a real solution, found by search.",
-    "file": "themes/somnus-pixel-pentomino.json",
-    "preview": "screenshots/somnus-pixel-pentomino/preview.webp"
+    "file": "themes/t3-pixel-pentomino.json",
+    "preview": "screenshots/t3-pixel-pentomino/preview.webp"
   },
   {
-    "id": "somnus-orrery",
-    "name": "Somnus · Orrery",
+    "id": "t3-orrery",
+    "name": "T3 Themes · Orrery",
     "group": "Lab",
     "appearance": "dark",
     "about": "A model solar system: four planets on their rings round a sun, each keeping its own year, one with a moon.",
-    "file": "themes/somnus-orrery.json",
-    "preview": "screenshots/somnus-orrery/preview.webp"
+    "file": "themes/t3-orrery.json",
+    "preview": "screenshots/t3-orrery/preview.webp"
   },
   {
-    "id": "somnus-automata",
-    "name": "Somnus · Automata",
+    "id": "t3-automata",
+    "name": "T3 Themes · Automata",
     "group": "Lab",
     "appearance": "dark",
     "about": "Conway's Game of Life: two gliders crossing the chat a generation at a time, a blinker keeping time.",
-    "file": "themes/somnus-automata.json",
-    "preview": "screenshots/somnus-automata/preview.webp"
+    "file": "themes/t3-automata.json",
+    "preview": "screenshots/t3-automata/preview.webp"
   },
   {
-    "id": "somnus-circuit",
-    "name": "Somnus · Circuit",
+    "id": "t3-circuit",
+    "name": "T3 Themes · Circuit",
     "group": "Lab",
     "appearance": "dark",
     "about": "A circuit board: traces fanning out from a chip to their vias, signals running home along them.",
-    "file": "themes/somnus-circuit.json",
-    "preview": "screenshots/somnus-circuit/preview.webp"
+    "file": "themes/t3-circuit.json",
+    "preview": "screenshots/t3-circuit/preview.webp"
   },
   {
-    "id": "somnus-cascade",
-    "name": "Somnus · Cascade",
+    "id": "t3-cascade",
+    "name": "T3 Themes · Cascade",
     "group": "Lab",
     "appearance": "dark",
     "about": "Columns of hex falling down a green screen, their tails fading.",
-    "file": "themes/somnus-cascade.json",
-    "preview": "screenshots/somnus-cascade/preview.webp"
+    "file": "themes/t3-cascade.json",
+    "preview": "screenshots/t3-cascade/preview.webp"
   },
   {
-    "id": "somnus-hilbert",
-    "name": "Somnus · Hilbert",
+    "id": "t3-hilbert",
+    "name": "T3 Themes · Hilbert",
     "group": "Lab",
     "appearance": "dark",
     "about": "A space-filling curve, and two points of light working their way along all 1,023 of its turns.",
-    "file": "themes/somnus-hilbert.json",
-    "preview": "screenshots/somnus-hilbert/preview.webp"
+    "file": "themes/t3-hilbert.json",
+    "preview": "screenshots/t3-hilbert/preview.webp"
   },
   {
-    "id": "somnus-harmonic",
-    "name": "Somnus · Harmonic",
+    "id": "t3-harmonic",
+    "name": "T3 Themes · Harmonic",
     "group": "Lab",
     "appearance": "dark",
     "about": "A pendulum wave: eleven pendulums, each a little quicker than the last, falling in and out of step every ninety seconds.",
-    "file": "themes/somnus-harmonic.json",
-    "preview": "screenshots/somnus-harmonic/preview.webp"
+    "file": "themes/t3-harmonic.json",
+    "preview": "screenshots/t3-harmonic/preview.webp"
   },
   {
-    "id": "somnus-sorter",
-    "name": "Somnus · Sorter",
+    "id": "t3-sorter",
+    "name": "T3 Themes · Sorter",
     "group": "Lab",
     "appearance": "dark",
     "about": "A bubble sort of twelve bars, every comparison shown: a marker under the pair being compared, the larger one moving right. Then it shuffles and starts again.",
-    "file": "themes/somnus-sorter.json",
-    "preview": "screenshots/somnus-sorter/preview.webp"
+    "file": "themes/t3-sorter.json",
+    "preview": "screenshots/t3-sorter/preview.webp"
   },
   {
-    "id": "somnus-maze",
-    "name": "Somnus · Maze",
+    "id": "t3-maze",
+    "name": "T3 Themes · Maze",
     "group": "Lab",
     "appearance": "dark",
     "about": "A maze cut by a random walk, and the shortest way through it, found breadth first and drawn from the way in to the way out.",
-    "file": "themes/somnus-maze.json",
-    "preview": "screenshots/somnus-maze/preview.webp"
+    "file": "themes/t3-maze.json",
+    "preview": "screenshots/t3-maze/preview.webp"
   },
   {
-    "id": "somnus-branches",
-    "name": "Somnus · Branches",
+    "id": "t3-branches",
+    "name": "T3 Themes · Branches",
     "group": "Lab",
     "appearance": "dark",
     "about": "A commit graph drawing itself: three branches, two merges, and the heads pulsing where the work is.",
-    "file": "themes/somnus-branches.json",
-    "preview": "screenshots/somnus-branches/preview.webp"
+    "file": "themes/t3-branches.json",
+    "preview": "screenshots/t3-branches/preview.webp"
   },
   {
-    "id": "somnus-attractor",
-    "name": "Somnus · Attractor",
+    "id": "t3-attractor",
+    "name": "T3 Themes · Attractor",
     "group": "Lab",
     "appearance": "dark",
     "about": "The Lorenz attractor, integrated from its three equations, with two points going round it that never repeat a lap.",
-    "file": "themes/somnus-attractor.json",
-    "preview": "screenshots/somnus-attractor/preview.webp"
+    "file": "themes/t3-attractor.json",
+    "preview": "screenshots/t3-attractor/preview.webp"
   },
   {
-    "id": "somnus-epicycles",
-    "name": "Somnus · Epicycles",
+    "id": "t3-epicycles",
+    "name": "T3 Themes · Epicycles",
     "group": "Lab",
     "appearance": "dark",
     "about": "Four circles turning on one another draw a square wave: the first four terms of its Fourier series.",
-    "file": "themes/somnus-epicycles.json",
-    "preview": "screenshots/somnus-epicycles/preview.webp"
+    "file": "themes/t3-epicycles.json",
+    "preview": "screenshots/t3-epicycles/preview.webp"
   },
   {
-    "id": "somnus-rule-110",
-    "name": "Somnus · Rule 110",
+    "id": "t3-rule-110",
+    "name": "T3 Themes · Rule 110",
     "group": "Lab",
     "appearance": "dark",
     "about": "The cellular automaton that can compute anything, grown a row at a time from a single cell.",
-    "file": "themes/somnus-rule-110.json",
-    "preview": "screenshots/somnus-rule-110/preview.webp"
+    "file": "themes/t3-rule-110.json",
+    "preview": "screenshots/t3-rule-110/preview.webp"
   },
   {
-    "id": "somnus-mandelbrot",
-    "name": "Somnus · Mandelbrot",
+    "id": "t3-mandelbrot",
+    "name": "T3 Themes · Mandelbrot",
     "group": "Lab",
     "appearance": "dark",
     "about": "The Mandelbrot set by escape time, in square pixels, its outer bands breathing.",
-    "file": "themes/somnus-mandelbrot.json",
-    "preview": "screenshots/somnus-mandelbrot/preview.webp"
+    "file": "themes/t3-mandelbrot.json",
+    "preview": "screenshots/t3-mandelbrot/preview.webp"
   },
   {
-    "id": "somnus-counter",
-    "name": "Somnus · Counter",
+    "id": "t3-counter",
+    "name": "T3 Themes · Counter",
     "group": "Lab",
     "appearance": "dark",
     "about": "Eight lamps counting in binary, each one half as fast as the one to its right, and the same number in hex.",
-    "file": "themes/somnus-counter.json",
-    "preview": "screenshots/somnus-counter/preview.webp"
+    "file": "themes/t3-counter.json",
+    "preview": "screenshots/t3-counter/preview.webp"
   },
   {
-    "id": "somnus-crt",
-    "name": "Somnus · CRT",
+    "id": "t3-crt",
+    "name": "T3 Themes · CRT",
     "group": "Lab",
     "appearance": "dark",
     "about": "A green phosphor terminal: scan lines and a vignette over the whole window, text that glows, everything in mono.",
-    "file": "themes/somnus-crt.json",
-    "preview": "screenshots/somnus-crt/preview.webp"
+    "file": "themes/t3-crt.json",
+    "preview": "screenshots/t3-crt/preview.webp"
   },
   {
-    "id": "somnus-crt-amber",
-    "name": "Somnus · CRT Amber",
+    "id": "t3-crt-amber",
+    "name": "T3 Themes · CRT Amber",
     "group": "Lab",
     "appearance": "dark",
     "about": "The amber tube: the same terminal in the warmer phosphor.",
-    "file": "themes/somnus-crt-amber.json",
-    "preview": "screenshots/somnus-crt-amber/preview.webp"
+    "file": "themes/t3-crt-amber.json",
+    "preview": "screenshots/t3-crt-amber/preview.webp"
   },
   {
-    "id": "somnus-sundial",
-    "name": "Somnus · Sundial",
+    "id": "t3-sundial",
+    "name": "T3 Themes · Sundial",
     "group": "Wonders",
     "appearance": "light",
     "about": "Scroll back through the day: the sun (the moon, by night) crosses the sky as you scroll the chat, low in the east at the first message and high at the last, and the near hills slide past the far ones.",
-    "file": "themes/somnus-sundial.json",
-    "preview": "screenshots/somnus-sundial/preview.webp"
+    "file": "themes/t3-sundial.json",
+    "preview": "screenshots/t3-sundial/preview.webp"
   },
   {
-    "id": "somnus-fathom",
-    "name": "Somnus · Fathom",
+    "id": "t3-fathom",
+    "name": "T3 Themes · Fathom",
     "group": "Wonders",
     "appearance": "dark",
     "about": "A dive: the first message is at the surface, light coming down in shafts. Scroll, and the shafts thin out while a gauge in the corner counts the metres down.",
-    "file": "themes/somnus-fathom.json",
-    "preview": "screenshots/somnus-fathom/preview.webp"
+    "file": "themes/t3-fathom.json",
+    "preview": "screenshots/t3-fathom/preview.webp"
   },
   {
-    "id": "somnus-bonsai",
-    "name": "Somnus · Bonsai",
+    "id": "t3-bonsai",
+    "name": "T3 Themes · Bonsai",
     "group": "Wonders",
     "appearance": "light",
     "about": "A bonsai that grows only while the agent works: a sapling when you open the app, full grown after a quarter of an hour of work, in blossom a little after that.",
-    "file": "themes/somnus-bonsai.json",
-    "preview": "screenshots/somnus-bonsai/preview.webp"
+    "file": "themes/t3-bonsai.json",
+    "preview": "screenshots/t3-bonsai/preview.webp"
   },
   {
-    "id": "somnus-sidekick",
-    "name": "Somnus · Sidekick",
+    "id": "t3-sidekick",
+    "name": "T3 Themes · Sidekick",
     "group": "Wonders",
     "appearance": "dark",
     "about": "A cat on the chat bar. It sleeps while nothing happens, sits up and watches while you type, and gets to work when the agent does.",
-    "file": "themes/somnus-sidekick.json",
-    "preview": "screenshots/somnus-sidekick/preview.webp"
+    "file": "themes/t3-sidekick.json",
+    "preview": "screenshots/t3-sidekick/preview.webp"
   },
   {
-    "id": "somnus-folio",
-    "name": "Somnus · Folio",
+    "id": "t3-folio",
+    "name": "T3 Themes · Folio",
     "group": "Wonders",
     "appearance": "light",
     "about": "The chat set as a book: a drop capital to open each answer, small capitals for headings, a fleuron where a rule would be, and a page number in roman numerals that follows your place.",
-    "file": "themes/somnus-folio.json",
-    "preview": "screenshots/somnus-folio/preview.webp"
+    "file": "themes/t3-folio.json",
+    "preview": "screenshots/t3-folio/preview.webp"
   },
   {
-    "id": "somnus-backplane",
-    "name": "Somnus · Backplane",
+    "id": "t3-backplane",
+    "name": "T3 Themes · Backplane",
     "group": "Workbench",
     "appearance": "dark",
     "about": "Blue-grey steel and soft chalk text. Code sits one step below the conversation.",
-    "file": "themes/somnus-backplane.json",
-    "preview": "screenshots/somnus-backplane/preview.webp"
+    "file": "themes/t3-backplane.json",
+    "preview": "screenshots/t3-backplane/preview.webp"
   },
   {
-    "id": "somnus-linter",
-    "name": "Somnus · Linter",
+    "id": "t3-linter",
+    "name": "T3 Themes · Linter",
     "group": "Workbench",
     "appearance": "light",
     "about": "Muted green-grey surfaces, bottle-green controls and an ochre cursor.",
-    "file": "themes/somnus-linter.json",
-    "preview": "screenshots/somnus-linter/preview.webp"
+    "file": "themes/t3-linter.json",
+    "preview": "screenshots/t3-linter/preview.webp"
   },
   {
-    "id": "somnus-localhost",
-    "name": "Somnus · Localhost",
+    "id": "t3-localhost",
+    "name": "T3 Themes · Localhost",
     "group": "Workbench",
     "appearance": "dark",
     "about": "A touch of mauve on a neutral editor. Blue marks the terminal cursor.",
-    "file": "themes/somnus-localhost.json",
-    "preview": "screenshots/somnus-localhost/preview.webp"
+    "file": "themes/t3-localhost.json",
+    "preview": "screenshots/t3-localhost/preview.webp"
   },
   {
-    "id": "somnus-foundry",
-    "name": "Somnus · Foundry",
+    "id": "t3-foundry",
+    "name": "T3 Themes · Foundry",
     "group": "Workbench",
     "appearance": "dark",
     "about": "Iron, bronze and flax. Warm neutrals carry most of the interface.",
-    "file": "themes/somnus-foundry.json",
-    "preview": "screenshots/somnus-foundry/preview.webp"
+    "file": "themes/t3-foundry.json",
+    "preview": "screenshots/t3-foundry/preview.webp"
   },
   {
-    "id": "somnus-typeset",
-    "name": "Somnus · Typeset",
+    "id": "t3-typeset",
+    "name": "T3 Themes · Typeset",
     "group": "Workbench",
     "appearance": "light",
     "about": "Navy type on pale blue. A mint cursor stands apart from selected items.",
-    "file": "themes/somnus-typeset.json",
-    "preview": "screenshots/somnus-typeset/preview.webp"
+    "file": "themes/t3-typeset.json",
+    "preview": "screenshots/t3-typeset/preview.webp"
   },
   {
-    "id": "somnus-workbench-zinc",
-    "name": "Somnus · Workbench Zinc",
+    "id": "t3-workbench-zinc",
+    "name": "T3 Themes · Workbench Zinc",
     "group": "Workbench",
     "appearance": "dark",
     "about": "Cool zinc panels with a neutral selection and a single copper cursor.",
-    "file": "themes/somnus-workbench-zinc.json",
-    "preview": "screenshots/somnus-workbench-zinc/preview.webp"
+    "file": "themes/t3-workbench-zinc.json",
+    "preview": "screenshots/t3-workbench-zinc/preview.webp"
   },
   {
-    "id": "somnus-lights-out",
-    "name": "Somnus · Lights Out",
+    "id": "t3-lights-out",
+    "name": "T3 Themes · Lights Out",
     "group": "Nightshift",
     "appearance": "dark",
     "about": "An almost black editor with slate-blue links and silver type.",
-    "file": "themes/somnus-lights-out.json",
-    "preview": "screenshots/somnus-lights-out/preview.webp"
+    "file": "themes/t3-lights-out.json",
+    "preview": "screenshots/t3-lights-out/preview.webp"
   },
   {
-    "id": "somnus-emberwatch",
-    "name": "Somnus · Emberwatch",
+    "id": "t3-emberwatch",
+    "name": "T3 Themes · Emberwatch",
     "group": "Nightshift",
     "appearance": "dark",
     "about": "Tobacco, peach and warm stone keep the evening palette low in blue.",
-    "file": "themes/somnus-emberwatch.json",
-    "preview": "screenshots/somnus-emberwatch/preview.webp"
+    "file": "themes/t3-emberwatch.json",
+    "preview": "screenshots/t3-emberwatch/preview.webp"
   },
   {
-    "id": "somnus-night-ferry",
-    "name": "Somnus · Night Ferry",
+    "id": "t3-night-ferry",
+    "name": "T3 Themes · Night Ferry",
     "group": "Nightshift",
     "appearance": "dark",
     "about": "Petrol blue with mist lettering. Pale copper picks out the insertion point.",
-    "file": "themes/somnus-night-ferry.json",
-    "preview": "screenshots/somnus-night-ferry/preview.webp"
+    "file": "themes/t3-night-ferry.json",
+    "preview": "screenshots/t3-night-ferry/preview.webp"
   },
   {
-    "id": "somnus-black-pine",
-    "name": "Somnus · Black Pine",
+    "id": "t3-black-pine",
+    "name": "T3 Themes · Black Pine",
     "group": "Nightshift",
     "appearance": "dark",
     "about": "A green-black canvas and soft fern actions. Gold stays in the terminal.",
-    "file": "themes/somnus-black-pine.json",
-    "preview": "screenshots/somnus-black-pine/preview.webp"
+    "file": "themes/t3-black-pine.json",
+    "preview": "screenshots/t3-black-pine/preview.webp"
   },
   {
-    "id": "somnus-mulberry",
-    "name": "Somnus · Mulberry",
+    "id": "t3-mulberry",
+    "name": "T3 Themes · Mulberry",
     "group": "Nightshift",
     "appearance": "dark",
     "about": "Aubergine shadows, powder-violet controls and a pale coral cursor.",
-    "file": "themes/somnus-mulberry.json",
-    "preview": "screenshots/somnus-mulberry/preview.webp"
+    "file": "themes/t3-mulberry.json",
+    "preview": "screenshots/t3-mulberry/preview.webp"
   },
   {
-    "id": "somnus-moonless",
-    "name": "Somnus · Moonless",
+    "id": "t3-moonless",
+    "name": "T3 Themes · Moonless",
     "group": "Nightshift",
     "appearance": "dark",
     "about": "A true black canvas with grey steps for code, controls and selections. Color is reserved for status.",
-    "file": "themes/somnus-moonless.json",
-    "preview": "screenshots/somnus-moonless/preview.webp"
+    "file": "themes/t3-moonless.json",
+    "preview": "screenshots/t3-moonless/preview.webp"
   },
   {
-    "id": "somnus-oat-paper",
-    "name": "Somnus · Oat Paper",
+    "id": "t3-oat-paper",
+    "name": "T3 Themes · Oat Paper",
     "group": "Daybook",
     "appearance": "light",
     "about": "Oatmeal paper with coffee-brown text and a green cursor.",
-    "file": "themes/somnus-oat-paper.json",
-    "preview": "screenshots/somnus-oat-paper/preview.webp"
+    "file": "themes/t3-oat-paper.json",
+    "preview": "screenshots/t3-oat-paper/preview.webp"
   },
   {
-    "id": "somnus-daybreak",
-    "name": "Somnus · Daybreak",
+    "id": "t3-daybreak",
+    "name": "T3 Themes · Daybreak",
     "group": "Daybook",
     "appearance": "light",
     "about": "Apricot in the editor, coral for actions, periwinkle in the terminal.",
-    "file": "themes/somnus-daybreak.json",
-    "preview": "screenshots/somnus-daybreak/preview.webp"
+    "file": "themes/t3-daybreak.json",
+    "preview": "screenshots/t3-daybreak/preview.webp"
   },
   {
-    "id": "somnus-tracing-paper",
-    "name": "Somnus · Tracing Paper",
+    "id": "t3-tracing-paper",
+    "name": "T3 Themes · Tracing Paper",
     "group": "Daybook",
     "appearance": "light",
     "about": "Cloudy blue paper and a darker desk behind the sidebar.",
-    "file": "themes/somnus-tracing-paper.json",
-    "preview": "screenshots/somnus-tracing-paper/preview.webp"
+    "file": "themes/t3-tracing-paper.json",
+    "preview": "screenshots/t3-tracing-paper/preview.webp"
   },
   {
-    "id": "somnus-sage-desk",
-    "name": "Somnus · Sage Desk",
+    "id": "t3-sage-desk",
+    "name": "T3 Themes · Sage Desk",
     "group": "Daybook",
     "appearance": "light",
     "about": "An olive cast keeps the bright surfaces close together.",
-    "file": "themes/somnus-sage-desk.json",
-    "preview": "screenshots/somnus-sage-desk/preview.webp"
+    "file": "themes/t3-sage-desk.json",
+    "preview": "screenshots/t3-sage-desk/preview.webp"
   },
   {
-    "id": "somnus-daybook-blush",
-    "name": "Somnus · Daybook Blush",
+    "id": "t3-daybook-blush",
+    "name": "T3 Themes · Daybook Blush",
     "group": "Daybook",
     "appearance": "light",
     "about": "Dusty rose and a plum-black pen. Code sits on pink-white paper.",
-    "file": "themes/somnus-daybook-blush.json",
-    "preview": "screenshots/somnus-daybook-blush/preview.webp"
+    "file": "themes/t3-daybook-blush.json",
+    "preview": "screenshots/t3-daybook-blush/preview.webp"
   },
   {
-    "id": "somnus-overcast",
-    "name": "Somnus · Overcast",
+    "id": "t3-overcast",
+    "name": "T3 Themes · Overcast",
     "group": "Daybook",
     "appearance": "light",
     "about": "A darker daylight setting. Cool grey text, slate borders and a restrained blue cursor.",
-    "file": "themes/somnus-overcast.json",
-    "preview": "screenshots/somnus-overcast/preview.webp"
+    "file": "themes/t3-overcast.json",
+    "preview": "screenshots/t3-overcast/preview.webp"
   },
   {
-    "id": "somnus-vt-green",
-    "name": "Somnus · VT Green",
+    "id": "t3-vt-green",
+    "name": "T3 Themes · VT Green",
     "group": "Console",
     "appearance": "dark",
     "about": "Bottle glass and green phosphor. A pale lime cursor marks the prompt.",
-    "file": "themes/somnus-vt-green.json",
-    "preview": "screenshots/somnus-vt-green/preview.webp"
+    "file": "themes/t3-vt-green.json",
+    "preview": "screenshots/t3-vt-green/preview.webp"
   },
   {
-    "id": "somnus-warm-boot",
-    "name": "Somnus · Warm Boot",
+    "id": "t3-warm-boot",
+    "name": "T3 Themes · Warm Boot",
     "group": "Console",
     "appearance": "dark",
     "about": "An amber console with unbroken operators and honey-colored selections.",
-    "file": "themes/somnus-warm-boot.json",
-    "preview": "screenshots/somnus-warm-boot/preview.webp"
+    "file": "themes/t3-warm-boot.json",
+    "preview": "screenshots/t3-warm-boot/preview.webp"
   },
   {
-    "id": "somnus-serial-port",
-    "name": "Somnus · Serial Port",
+    "id": "t3-serial-port",
+    "name": "T3 Themes · Serial Port",
     "group": "Console",
     "appearance": "dark",
     "about": "Pale cyan on blue-black. The terminal runs a shade darker than the chat.",
-    "file": "themes/somnus-serial-port.json",
-    "preview": "screenshots/somnus-serial-port/preview.webp"
+    "file": "themes/t3-serial-port.json",
+    "preview": "screenshots/t3-serial-port/preview.webp"
   },
   {
-    "id": "somnus-runlevel",
-    "name": "Somnus · Runlevel",
+    "id": "t3-runlevel",
+    "name": "T3 Themes · Runlevel",
     "group": "Console",
     "appearance": "dark",
     "about": "Violet shell, ice-blue prompt and softly separated command surfaces.",
-    "file": "themes/somnus-runlevel.json",
-    "preview": "screenshots/somnus-runlevel/preview.webp"
+    "file": "themes/t3-runlevel.json",
+    "preview": "screenshots/t3-runlevel/preview.webp"
   },
   {
-    "id": "somnus-line-printer",
-    "name": "Somnus · Line Printer",
+    "id": "t3-line-printer",
+    "name": "T3 Themes · Line Printer",
     "group": "Console",
     "appearance": "light",
     "about": "Green-bar paper without the stripes. Monospaced prompts and muted ink.",
-    "file": "themes/somnus-line-printer.json",
-    "preview": "screenshots/somnus-line-printer/preview.webp"
+    "file": "themes/t3-line-printer.json",
+    "preview": "screenshots/t3-line-printer/preview.webp"
   },
   {
-    "id": "somnus-shell-pearl",
-    "name": "Somnus · Shell Pearl",
+    "id": "t3-shell-pearl",
+    "name": "T3 Themes · Shell Pearl",
     "group": "Console",
     "appearance": "light",
     "about": "Pearl-grey commands with an oxblood cursor. A near-neutral console in either mode.",
-    "file": "themes/somnus-shell-pearl.json",
-    "preview": "screenshots/somnus-shell-pearl/preview.webp"
+    "file": "themes/t3-shell-pearl.json",
+    "preview": "screenshots/t3-shell-pearl/preview.webp"
   },
   {
-    "id": "somnus-patch-set",
-    "name": "Somnus · Patch Set",
+    "id": "t3-patch-set",
+    "name": "T3 Themes · Patch Set",
     "group": "Review",
     "appearance": "dark",
     "about": "Slate and indigo leave mint and coral for changes. Search uses amber.",
-    "file": "themes/somnus-patch-set.json",
-    "preview": "screenshots/somnus-patch-set/preview.webp"
+    "file": "themes/t3-patch-set.json",
+    "preview": "screenshots/t3-patch-set/preview.webp"
   },
   {
-    "id": "somnus-side-by-side",
-    "name": "Somnus · Side by Side",
+    "id": "t3-side-by-side",
+    "name": "T3 Themes · Side by Side",
     "group": "Review",
     "appearance": "light",
     "about": "Blue additions and russet deletions on a cool porcelain code surface.",
-    "file": "themes/somnus-side-by-side.json",
-    "preview": "screenshots/somnus-side-by-side/preview.webp"
+    "file": "themes/t3-side-by-side.json",
+    "preview": "screenshots/t3-side-by-side/preview.webp"
   },
   {
-    "id": "somnus-staging",
-    "name": "Somnus · Staging",
+    "id": "t3-staging",
+    "name": "T3 Themes · Staging",
     "group": "Review",
     "appearance": "dark",
     "about": "Brass for actions. Deep teal and burnt orange separate the two sides of a change.",
-    "file": "themes/somnus-staging.json",
-    "preview": "screenshots/somnus-staging/preview.webp"
+    "file": "themes/t3-staging.json",
+    "preview": "screenshots/t3-staging/preview.webp"
   },
   {
-    "id": "somnus-cherry-pick",
-    "name": "Somnus · Cherry Pick",
+    "id": "t3-cherry-pick",
+    "name": "T3 Themes · Cherry Pick",
     "group": "Review",
     "appearance": "light",
     "about": "Berry controls with evergreen and cranberry change colors.",
-    "file": "themes/somnus-cherry-pick.json",
-    "preview": "screenshots/somnus-cherry-pick/preview.webp"
+    "file": "themes/t3-cherry-pick.json",
+    "preview": "screenshots/t3-cherry-pick/preview.webp"
   },
   {
-    "id": "somnus-reflog",
-    "name": "Somnus · Reflog",
+    "id": "t3-reflog",
+    "name": "T3 Themes · Reflog",
     "group": "Review",
     "appearance": "dark",
     "about": "Lavender actions, a pale orange selection and cobalt against red for revisions.",
-    "file": "themes/somnus-reflog.json",
-    "preview": "screenshots/somnus-reflog/preview.webp"
+    "file": "themes/t3-reflog.json",
+    "preview": "screenshots/t3-reflog/preview.webp"
   },
   {
-    "id": "somnus-fast-forward",
-    "name": "Somnus · Fast Forward",
+    "id": "t3-fast-forward",
+    "name": "T3 Themes · Fast Forward",
     "group": "Review",
     "appearance": "light",
     "about": "Forest panels with aqua and magenta changes. The search highlight stays warm.",
-    "file": "themes/somnus-fast-forward.json",
-    "preview": "screenshots/somnus-fast-forward/preview.webp"
+    "file": "themes/t3-fast-forward.json",
+    "preview": "screenshots/t3-fast-forward/preview.webp"
   },
   {
-    "id": "somnus-page-proof",
-    "name": "Somnus · Page Proof",
+    "id": "t3-page-proof",
+    "name": "T3 Themes · Page Proof",
     "group": "Reading",
     "appearance": "light",
     "about": "A serif text face on book paper. Clear blue marks the cursor.",
-    "file": "themes/somnus-page-proof.json",
-    "preview": "screenshots/somnus-page-proof/preview.webp"
+    "file": "themes/t3-page-proof.json",
+    "preview": "screenshots/t3-page-proof/preview.webp"
   },
   {
-    "id": "somnus-margin-note",
-    "name": "Somnus · Margin Note",
+    "id": "t3-margin-note",
+    "name": "T3 Themes · Margin Note",
     "group": "Reading",
     "appearance": "light",
     "about": "Navy headings and sans-serif paragraphs, with cherry for the terminal.",
-    "file": "themes/somnus-margin-note.json",
-    "preview": "screenshots/somnus-margin-note/preview.webp"
+    "file": "themes/t3-margin-note.json",
+    "preview": "screenshots/t3-margin-note/preview.webp"
   },
   {
-    "id": "somnus-fountain-pen",
-    "name": "Somnus · Fountain Pen",
+    "id": "t3-fountain-pen",
+    "name": "T3 Themes · Fountain Pen",
     "group": "Reading",
     "appearance": "dark",
     "about": "Bottle-green pages with a clear serif body and subdued teal links.",
-    "file": "themes/somnus-fountain-pen.json",
-    "preview": "screenshots/somnus-fountain-pen/preview.webp"
+    "file": "themes/t3-fountain-pen.json",
+    "preview": "screenshots/t3-fountain-pen/preview.webp"
   },
   {
-    "id": "somnus-colophon",
-    "name": "Somnus · Colophon",
+    "id": "t3-colophon",
+    "name": "T3 Themes · Colophon",
     "group": "Reading",
     "appearance": "dark",
     "about": "Plum and lavender. Serif titles separate sections in a long explanation.",
-    "file": "themes/somnus-colophon.json",
-    "preview": "screenshots/somnus-colophon/preview.webp"
+    "file": "themes/t3-colophon.json",
+    "preview": "screenshots/t3-colophon/preview.webp"
   },
   {
-    "id": "somnus-galley",
-    "name": "Somnus · Galley",
+    "id": "t3-galley",
+    "name": "T3 Themes · Galley",
     "group": "Reading",
     "appearance": "light",
     "about": "Grey proof paper with a serif reading face and steel-blue links.",
-    "file": "themes/somnus-galley.json",
-    "preview": "screenshots/somnus-galley/preview.webp"
+    "file": "themes/t3-galley.json",
+    "preview": "screenshots/t3-galley/preview.webp"
   },
   {
-    "id": "somnus-errata",
-    "name": "Somnus · Errata",
+    "id": "t3-errata",
+    "name": "T3 Themes · Errata",
     "group": "Reading",
     "appearance": "dark",
     "about": "Brick-red marks and warm parchment. The code type stays separate from the body.",
-    "file": "themes/somnus-errata.json",
-    "preview": "screenshots/somnus-errata/preview.webp"
+    "file": "themes/t3-errata.json",
+    "preview": "screenshots/t3-errata/preview.webp"
   },
   {
-    "id": "somnus-achrome",
-    "name": "Somnus · Achrome",
+    "id": "t3-achrome",
+    "name": "T3 Themes · Achrome",
     "group": "Unison",
     "appearance": "dark",
     "about": "Greys from charcoal to chalk. Only system states use color.",
-    "file": "themes/somnus-achrome.json",
-    "preview": "screenshots/somnus-achrome/preview.webp"
+    "file": "themes/t3-achrome.json",
+    "preview": "screenshots/t3-achrome/preview.webp"
   },
   {
-    "id": "somnus-blue-steel",
-    "name": "Somnus · Blue Steel",
+    "id": "t3-blue-steel",
+    "name": "T3 Themes · Blue Steel",
     "group": "Unison",
     "appearance": "dark",
     "about": "A single family of blue greys. The composer is just a little lighter.",
-    "file": "themes/somnus-blue-steel.json",
-    "preview": "screenshots/somnus-blue-steel/preview.webp"
+    "file": "themes/t3-blue-steel.json",
+    "preview": "screenshots/t3-blue-steel/preview.webp"
   },
   {
-    "id": "somnus-green-screen",
-    "name": "Somnus · Green Screen",
+    "id": "t3-green-screen",
+    "name": "T3 Themes · Green Screen",
     "group": "Unison",
     "appearance": "light",
     "about": "One shade of green at different depths from editor to terminal.",
-    "file": "themes/somnus-green-screen.json",
-    "preview": "screenshots/somnus-green-screen/preview.webp"
+    "file": "themes/t3-green-screen.json",
+    "preview": "screenshots/t3-green-screen/preview.webp"
   },
   {
-    "id": "somnus-umber",
-    "name": "Somnus · Umber",
+    "id": "t3-umber",
+    "name": "T3 Themes · Umber",
     "group": "Unison",
     "appearance": "light",
     "about": "Walnut type, sand panels and a brown cursor on a continuous surface.",
-    "file": "themes/somnus-umber.json",
-    "preview": "screenshots/somnus-umber/preview.webp"
+    "file": "themes/t3-umber.json",
+    "preview": "screenshots/t3-umber/preview.webp"
   },
   {
-    "id": "somnus-violet-grey",
-    "name": "Somnus · Violet Grey",
+    "id": "t3-violet-grey",
+    "name": "T3 Themes · Violet Grey",
     "group": "Unison",
     "appearance": "dark",
     "about": "Violet kept close to grey, from the drawer to the chat.",
-    "file": "themes/somnus-violet-grey.json",
-    "preview": "screenshots/somnus-violet-grey/preview.webp"
+    "file": "themes/t3-violet-grey.json",
+    "preview": "screenshots/t3-violet-grey/preview.webp"
   },
   {
-    "id": "somnus-graphite-blue",
-    "name": "Somnus · Graphite Blue",
+    "id": "t3-graphite-blue",
+    "name": "T3 Themes · Graphite Blue",
     "group": "Unison",
     "appearance": "dark",
     "about": "A petrol undertone in graphite. Quiet surfaces keep attention on the code.",
-    "file": "themes/somnus-graphite-blue.json",
-    "preview": "screenshots/somnus-graphite-blue/preview.webp"
+    "file": "themes/t3-graphite-blue.json",
+    "preview": "screenshots/t3-graphite-blue/preview.webp"
   },
   {
-    "id": "somnus-keyline",
-    "name": "Somnus · Keyline",
+    "id": "t3-keyline",
+    "name": "T3 Themes · Keyline",
     "group": "Clarity",
     "appearance": "dark",
     "about": "Gold on deep navy in the dark. Cobalt on cool white in the light.",
-    "file": "themes/somnus-keyline.json",
-    "preview": "screenshots/somnus-keyline/preview.webp"
+    "file": "themes/t3-keyline.json",
+    "preview": "screenshots/t3-keyline/preview.webp"
   },
   {
-    "id": "somnus-halide",
-    "name": "Somnus · Halide",
+    "id": "t3-halide",
+    "name": "T3 Themes · Halide",
     "group": "Clarity",
     "appearance": "light",
     "about": "Icy cyan controls and amber search marks with a crisp boundary around code.",
-    "file": "themes/somnus-halide.json",
-    "preview": "screenshots/somnus-halide/preview.webp"
+    "file": "themes/t3-halide.json",
+    "preview": "screenshots/t3-halide/preview.webp"
   },
   {
-    "id": "somnus-inkstone",
-    "name": "Somnus · Inkstone",
+    "id": "t3-inkstone",
+    "name": "T3 Themes · Inkstone",
     "group": "Clarity",
     "appearance": "dark",
     "about": "Nearly black and white. Bold boundaries and an achromatic cursor.",
-    "file": "themes/somnus-inkstone.json",
-    "preview": "screenshots/somnus-inkstone/preview.webp"
+    "file": "themes/t3-inkstone.json",
+    "preview": "screenshots/t3-inkstone/preview.webp"
   },
   {
-    "id": "somnus-carbon-copy",
-    "name": "Somnus · Carbon Copy",
+    "id": "t3-carbon-copy",
+    "name": "T3 Themes · Carbon Copy",
     "group": "Clarity",
     "appearance": "light",
     "about": "A warm high-contrast setting. Dark brown type and teal search matches.",
-    "file": "themes/somnus-carbon-copy.json",
-    "preview": "screenshots/somnus-carbon-copy/preview.webp"
+    "file": "themes/t3-carbon-copy.json",
+    "preview": "screenshots/t3-carbon-copy/preview.webp"
   },
   {
-    "id": "somnus-focus-mode",
-    "name": "Somnus · Focus Mode",
+    "id": "t3-focus-mode",
+    "name": "T3 Themes · Focus Mode",
     "group": "Clarity",
     "appearance": "dark",
     "about": "Light violet and sea glass. A bright ring follows keyboard focus.",
-    "file": "themes/somnus-focus-mode.json",
-    "preview": "screenshots/somnus-focus-mode/preview.webp"
+    "file": "themes/t3-focus-mode.json",
+    "preview": "screenshots/t3-focus-mode/preview.webp"
   },
   {
-    "id": "somnus-sharp-mint",
-    "name": "Somnus · Sharp Mint",
+    "id": "t3-sharp-mint",
+    "name": "T3 Themes · Sharp Mint",
     "group": "Clarity",
     "appearance": "dark",
     "about": "A high-contrast green workbench. Peach marks the cursor and the current match.",
-    "file": "themes/somnus-sharp-mint.json",
-    "preview": "screenshots/somnus-sharp-mint/preview.webp"
+    "file": "themes/t3-sharp-mint.json",
+    "preview": "screenshots/t3-sharp-mint/preview.webp"
   },
   {
-    "id": "somnus-alpenglow",
-    "name": "Somnus · Alpenglow",
+    "id": "t3-coal-dust",
+    "name": "T3 Themes · Coal Dust",
+    "group": "Lowlight",
+    "appearance": "dark",
+    "about": "Soft grey text on charcoal with a copper cursor.",
+    "file": "themes/t3-coal-dust.json",
+    "preview": "screenshots/t3-coal-dust/preview.webp"
+  },
+  {
+    "id": "t3-bay-leaf",
+    "name": "T3 Themes · Bay Leaf",
+    "group": "Lowlight",
+    "appearance": "dark",
+    "about": "Cool pine with dry sage actions.",
+    "file": "themes/t3-bay-leaf.json",
+    "preview": "screenshots/t3-bay-leaf/preview.webp"
+  },
+  {
+    "id": "t3-ultramarine",
+    "name": "T3 Themes · Ultramarine",
+    "group": "Lowlight",
+    "appearance": "dark",
+    "about": "Deep blue with a peach cursor.",
+    "file": "themes/t3-ultramarine.json",
+    "preview": "screenshots/t3-ultramarine/preview.webp"
+  },
+  {
+    "id": "t3-radio-silence",
+    "name": "T3 Themes · Radio Silence",
+    "group": "Lowlight",
+    "appearance": "dark",
+    "about": "Heather and pale blue.",
+    "file": "themes/t3-radio-silence.json",
+    "preview": "screenshots/t3-radio-silence/preview.webp"
+  },
+  {
+    "id": "t3-tea-light",
+    "name": "T3 Themes · Tea Light",
+    "group": "Lowlight",
+    "appearance": "dark",
+    "about": "Warm amber with soft blue selections.",
+    "file": "themes/t3-tea-light.json",
+    "preview": "screenshots/t3-tea-light/preview.webp"
+  },
+  {
+    "id": "t3-plunge",
+    "name": "T3 Themes · Plunge",
+    "group": "Lowlight",
+    "appearance": "dark",
+    "about": "A dark tidal pool with copper highlights.",
+    "file": "themes/t3-plunge.json",
+    "preview": "screenshots/t3-plunge/preview.webp"
+  },
+  {
+    "id": "t3-quarto",
+    "name": "T3 Themes · Quarto",
+    "group": "Manuscript",
+    "appearance": "light",
+    "about": "Cream pages and raw sienna.",
+    "file": "themes/t3-quarto.json",
+    "preview": "screenshots/t3-quarto/preview.webp"
+  },
+  {
+    "id": "t3-carbon-paper",
+    "name": "T3 Themes · Carbon Paper",
+    "group": "Manuscript",
+    "appearance": "light",
+    "about": "Blue impressions on a cool stock.",
+    "file": "themes/t3-carbon-paper.json",
+    "preview": "screenshots/t3-carbon-paper/preview.webp"
+  },
+  {
+    "id": "t3-cotton-rag",
+    "name": "T3 Themes · Cotton Rag",
+    "group": "Manuscript",
+    "appearance": "light",
+    "about": "A hint of green on cotton white.",
+    "file": "themes/t3-cotton-rag.json",
+    "preview": "screenshots/t3-cotton-rag/preview.webp"
+  },
+  {
+    "id": "t3-rosewood",
+    "name": "T3 Themes · Rosewood",
+    "group": "Manuscript",
+    "appearance": "light",
+    "about": "Red ink with a brass point.",
+    "file": "themes/t3-rosewood.json",
+    "preview": "screenshots/t3-rosewood/preview.webp"
+  },
+  {
+    "id": "t3-papyrus",
+    "name": "T3 Themes · Papyrus",
+    "group": "Manuscript",
+    "appearance": "light",
+    "about": "Olive and straw with terracotta.",
+    "file": "themes/t3-papyrus.json",
+    "preview": "screenshots/t3-papyrus/preview.webp"
+  },
+  {
+    "id": "t3-first-edition",
+    "name": "T3 Themes · First Edition",
+    "group": "Manuscript",
+    "appearance": "light",
+    "about": "Amethyst and soft grey linen.",
+    "file": "themes/t3-first-edition.json",
+    "preview": "screenshots/t3-first-edition/preview.webp"
+  },
+  {
+    "id": "t3-din-rail",
+    "name": "T3 Themes · DIN Rail",
+    "group": "Switchboard",
+    "appearance": "dark",
+    "about": "Graphite with signal yellow.",
+    "file": "themes/t3-din-rail.json",
+    "preview": "screenshots/t3-din-rail/preview.webp"
+  },
+  {
+    "id": "t3-relay",
+    "name": "T3 Themes · Relay",
+    "group": "Switchboard",
+    "appearance": "dark",
+    "about": "Sea green with an orange cursor.",
+    "file": "themes/t3-relay.json",
+    "preview": "screenshots/t3-relay/preview.webp"
+  },
+  {
+    "id": "t3-copper-wire",
+    "name": "T3 Themes · Copper Wire",
+    "group": "Switchboard",
+    "appearance": "dark",
+    "about": "Copper on dark bakelite.",
+    "file": "themes/t3-copper-wire.json",
+    "preview": "screenshots/t3-copper-wire/preview.webp"
+  },
+  {
+    "id": "t3-logic-probe",
+    "name": "T3 Themes · Logic Probe",
+    "group": "Switchboard",
+    "appearance": "dark",
+    "about": "Violet solder mask and a lime probe.",
+    "file": "themes/t3-logic-probe.json",
+    "preview": "screenshots/t3-logic-probe/preview.webp"
+  },
+  {
+    "id": "t3-rack-mount",
+    "name": "T3 Themes · Rack Mount",
+    "group": "Switchboard",
+    "appearance": "dark",
+    "about": "Pale blue with raspberry.",
+    "file": "themes/t3-rack-mount.json",
+    "preview": "screenshots/t3-rack-mount/preview.webp"
+  },
+  {
+    "id": "t3-dumb-terminal",
+    "name": "T3 Themes · Dumb Terminal",
+    "group": "Switchboard",
+    "appearance": "dark",
+    "about": "Grass green with a yellow prompt.",
+    "file": "themes/t3-dumb-terminal.json",
+    "preview": "screenshots/t3-dumb-terminal/preview.webp"
+  },
+  {
+    "id": "t3-blue-pencil",
+    "name": "T3 Themes · Blue Pencil",
+    "group": "Changeset",
+    "appearance": "light",
+    "about": "Blue pencil with an amber selection.",
+    "file": "themes/t3-blue-pencil.json",
+    "preview": "screenshots/t3-blue-pencil/preview.webp"
+  },
+  {
+    "id": "t3-proof-sheet",
+    "name": "T3 Themes · Proof Sheet",
+    "group": "Changeset",
+    "appearance": "light",
+    "about": "Muted lilac and warm gold.",
+    "file": "themes/t3-proof-sheet.json",
+    "preview": "screenshots/t3-proof-sheet/preview.webp"
+  },
+  {
+    "id": "t3-index-card",
+    "name": "T3 Themes · Index Card",
+    "group": "Changeset",
+    "appearance": "light",
+    "about": "Buff paper and blue ink.",
+    "file": "themes/t3-index-card.json",
+    "preview": "screenshots/t3-index-card/preview.webp"
+  },
+  {
+    "id": "t3-rebase",
+    "name": "T3 Themes · Rebase",
+    "group": "Changeset",
+    "appearance": "light",
+    "about": "Patinated copper and apricot.",
+    "file": "themes/t3-rebase.json",
+    "preview": "screenshots/t3-rebase/preview.webp"
+  },
+  {
+    "id": "t3-checkpoint",
+    "name": "T3 Themes · Checkpoint",
+    "group": "Changeset",
+    "appearance": "light",
+    "about": "Cherry on a cool grey panel.",
+    "file": "themes/t3-checkpoint.json",
+    "preview": "screenshots/t3-checkpoint/preview.webp"
+  },
+  {
+    "id": "t3-bisect",
+    "name": "T3 Themes · Bisect",
+    "group": "Changeset",
+    "appearance": "light",
+    "about": "Iris with a clear gold cursor.",
+    "file": "themes/t3-bisect.json",
+    "preview": "screenshots/t3-bisect/preview.webp"
+  },
+  {
+    "id": "t3-silver-halide",
+    "name": "T3 Themes · Silver Halide",
+    "group": "Monotype",
+    "appearance": "dark",
+    "about": "Silver with one warm highlight.",
+    "file": "themes/t3-silver-halide.json",
+    "preview": "screenshots/t3-silver-halide/preview.webp"
+  },
+  {
+    "id": "t3-fog-bank",
+    "name": "T3 Themes · Fog Bank",
+    "group": "Monotype",
+    "appearance": "dark",
+    "about": "Mist grey with a rose cursor.",
+    "file": "themes/t3-fog-bank.json",
+    "preview": "screenshots/t3-fog-bank/preview.webp"
+  },
+  {
+    "id": "t3-smoked-glass",
+    "name": "T3 Themes · Smoked Glass",
+    "group": "Monotype",
+    "appearance": "dark",
+    "about": "Soft green smoke.",
+    "file": "themes/t3-smoked-glass.json",
+    "preview": "screenshots/t3-smoked-glass/preview.webp"
+  },
+  {
+    "id": "t3-wolfram",
+    "name": "T3 Themes · Wolfram",
+    "group": "Monotype",
+    "appearance": "dark",
+    "about": "A whisper of lilac.",
+    "file": "themes/t3-wolfram.json",
+    "preview": "screenshots/t3-wolfram/preview.webp"
+  },
+  {
+    "id": "t3-newsprint",
+    "name": "T3 Themes · Newsprint",
+    "group": "Monotype",
+    "appearance": "dark",
+    "about": "Warm grey and faded red.",
+    "file": "themes/t3-newsprint.json",
+    "preview": "screenshots/t3-newsprint/preview.webp"
+  },
+  {
+    "id": "t3-ash-fall",
+    "name": "T3 Themes · Ash Fall",
+    "group": "Monotype",
+    "appearance": "dark",
+    "about": "Powder grey with pale sky blue.",
+    "file": "themes/t3-ash-fall.json",
+    "preview": "screenshots/t3-ash-fall/preview.webp"
+  },
+  {
+    "id": "t3-apricot-jam",
+    "name": "T3 Themes · Apricot Jam",
+    "group": "Sunroom",
+    "appearance": "light",
+    "about": "Stone fruit and pistachio.",
+    "file": "themes/t3-apricot-jam.json",
+    "preview": "screenshots/t3-apricot-jam/preview.webp"
+  },
+  {
+    "id": "t3-spearmint",
+    "name": "T3 Themes · Spearmint",
+    "group": "Sunroom",
+    "appearance": "light",
+    "about": "Fresh green and coral.",
+    "file": "themes/t3-spearmint.json",
+    "preview": "screenshots/t3-spearmint/preview.webp"
+  },
+  {
+    "id": "t3-skywriting",
+    "name": "T3 Themes · Skywriting",
+    "group": "Sunroom",
+    "appearance": "light",
+    "about": "Pool blue with a sunny cursor.",
+    "file": "themes/t3-skywriting.json",
+    "preview": "screenshots/t3-skywriting/preview.webp"
+  },
+  {
+    "id": "t3-honeycomb",
+    "name": "T3 Themes · Honeycomb",
+    "group": "Sunroom",
+    "appearance": "light",
+    "about": "Pale yellow with indigo.",
+    "file": "themes/t3-honeycomb.json",
+    "preview": "screenshots/t3-honeycomb/preview.webp"
+  },
+  {
+    "id": "t3-lilac-mist",
+    "name": "T3 Themes · Lilac Mist",
+    "group": "Sunroom",
+    "appearance": "light",
+    "about": "Orchid and eucalyptus.",
+    "file": "themes/t3-lilac-mist.json",
+    "preview": "screenshots/t3-lilac-mist/preview.webp"
+  },
+  {
+    "id": "t3-watermelon",
+    "name": "T3 Themes · Watermelon",
+    "group": "Sunroom",
+    "appearance": "light",
+    "about": "Ripe pink and garden green.",
+    "file": "themes/t3-watermelon.json",
+    "preview": "screenshots/t3-watermelon/preview.webp"
+  },
+  {
+    "id": "t3-runway",
+    "name": "T3 Themes · Runway",
+    "group": "Beacon",
+    "appearance": "dark",
+    "about": "Ice blue on blue black.",
+    "file": "themes/t3-runway.json",
+    "preview": "screenshots/t3-runway/preview.webp"
+  },
+  {
+    "id": "t3-cinder",
+    "name": "T3 Themes · Cinder",
+    "group": "Beacon",
+    "appearance": "dark",
+    "about": "Flame orange on charcoal.",
+    "file": "themes/t3-cinder.json",
+    "preview": "screenshots/t3-cinder/preview.webp"
+  },
+  {
+    "id": "t3-quartzite",
+    "name": "T3 Themes · Quartzite",
+    "group": "Beacon",
+    "appearance": "dark",
+    "about": "Chalk with an orchid cursor.",
+    "file": "themes/t3-quartzite.json",
+    "preview": "screenshots/t3-quartzite/preview.webp"
+  },
+  {
+    "id": "t3-prism-green",
+    "name": "T3 Themes · Prism Green",
+    "group": "Beacon",
+    "appearance": "dark",
+    "about": "Clear fern and yellow.",
+    "file": "themes/t3-prism-green.json",
+    "preview": "screenshots/t3-prism-green/preview.webp"
+  },
+  {
+    "id": "t3-fireweed",
+    "name": "T3 Themes · Fireweed",
+    "group": "Beacon",
+    "appearance": "dark",
+    "about": "Bright fuchsia and aqua.",
+    "file": "themes/t3-fireweed.json",
+    "preview": "screenshots/t3-fireweed/preview.webp"
+  },
+  {
+    "id": "t3-arc-light",
+    "name": "T3 Themes · Arc Light",
+    "group": "Beacon",
+    "appearance": "dark",
+    "about": "Bright violet and lemon.",
+    "file": "themes/t3-arc-light.json",
+    "preview": "screenshots/t3-arc-light/preview.webp"
+  },
+  {
+    "id": "t3-malachite",
+    "name": "T3 Themes · Malachite",
+    "group": "Mineral",
+    "appearance": "dark",
+    "about": "Banded green with sandstone.",
+    "file": "themes/t3-malachite.json",
+    "preview": "screenshots/t3-malachite/preview.webp"
+  },
+  {
+    "id": "t3-azurite",
+    "name": "T3 Themes · Azurite",
+    "group": "Mineral",
+    "appearance": "dark",
+    "about": "Blue crystal and rust.",
+    "file": "themes/t3-azurite.json",
+    "preview": "screenshots/t3-azurite/preview.webp"
+  },
+  {
+    "id": "t3-hematite",
+    "name": "T3 Themes · Hematite",
+    "group": "Mineral",
+    "appearance": "dark",
+    "about": "Iron red with a steel cursor.",
+    "file": "themes/t3-hematite.json",
+    "preview": "screenshots/t3-hematite/preview.webp"
+  },
+  {
+    "id": "t3-sulphur",
+    "name": "T3 Themes · Sulphur",
+    "group": "Mineral",
+    "appearance": "dark",
+    "about": "Yellow earth and slate.",
+    "file": "themes/t3-sulphur.json",
+    "preview": "screenshots/t3-sulphur/preview.webp"
+  },
+  {
+    "id": "t3-fluorite",
+    "name": "T3 Themes · Fluorite",
+    "group": "Mineral",
+    "appearance": "dark",
+    "about": "Lilac with mint.",
+    "file": "themes/t3-fluorite.json",
+    "preview": "screenshots/t3-fluorite/preview.webp"
+  },
+  {
+    "id": "t3-jasper",
+    "name": "T3 Themes · Jasper",
+    "group": "Mineral",
+    "appearance": "dark",
+    "about": "Red clay, apricot and moss.",
+    "file": "themes/t3-jasper.json",
+    "preview": "screenshots/t3-jasper/preview.webp"
+  },
+  {
+    "id": "t3-alpenglow",
+    "name": "T3 Themes · Alpenglow",
     "group": "Journeys",
     "appearance": "dark",
     "about": "A red cable car glides between snowfields as the last coral light catches the ridges.",
-    "file": "themes/somnus-alpenglow.json",
-    "preview": "screenshots/somnus-alpenglow/preview.webp"
+    "file": "themes/t3-alpenglow.json",
+    "preview": "screenshots/t3-alpenglow/preview.webp"
   },
   {
-    "id": "somnus-breakwater",
-    "name": "Somnus · Breakwater",
+    "id": "t3-breakwater",
+    "name": "T3 Themes · Breakwater",
     "group": "Journeys",
     "appearance": "dark",
     "about": "A striped lighthouse on the headland sweeps a beam over the waves. A sailboat crosses the bay.",
-    "file": "themes/somnus-breakwater.json",
-    "preview": "screenshots/somnus-breakwater/preview.webp"
+    "file": "themes/t3-breakwater.json",
+    "preview": "screenshots/t3-breakwater/preview.webp"
   },
   {
-    "id": "somnus-silk-road",
-    "name": "Somnus · Silk Road",
+    "id": "t3-silk-road",
+    "name": "T3 Themes · Silk Road",
     "group": "Journeys",
     "appearance": "light",
     "about": "A camel caravan follows the dune line past a cluster of palms. Copper, sand and pool blue.",
-    "file": "themes/somnus-silk-road.json",
-    "preview": "screenshots/somnus-silk-road/preview.webp"
+    "file": "themes/t3-silk-road.json",
+    "preview": "screenshots/t3-silk-road/preview.webp"
   },
   {
-    "id": "somnus-mistral",
-    "name": "Somnus · Mistral",
+    "id": "t3-mistral",
+    "name": "T3 Themes · Mistral",
     "group": "Journeys",
     "appearance": "light",
     "about": "Striped balloons float above banks of cloud. By night the baskets carry little pools of fire.",
-    "file": "themes/somnus-mistral.json",
-    "preview": "screenshots/somnus-mistral/preview.webp"
+    "file": "themes/t3-mistral.json",
+    "preview": "screenshots/t3-mistral/preview.webp"
   },
   {
-    "id": "somnus-cypress",
-    "name": "Somnus · Cypress",
+    "id": "t3-cypress",
+    "name": "T3 Themes · Cypress",
     "group": "Journeys",
     "appearance": "light",
     "about": "A hill town in ochre, long rows of vines and a swallow wheeling above the bell tower.",
-    "file": "themes/somnus-cypress.json",
-    "preview": "screenshots/somnus-cypress/preview.webp"
+    "file": "themes/t3-cypress.json",
+    "preview": "screenshots/t3-cypress/preview.webp"
   },
   {
-    "id": "somnus-canopy",
-    "name": "Somnus · Canopy",
+    "id": "t3-canopy",
+    "name": "T3 Themes · Canopy",
     "group": "Journeys",
     "appearance": "dark",
     "about": "Banana leaves and split foliage frame the chat. A hummingbird hovers at a heliconia.",
-    "file": "themes/somnus-canopy.json",
-    "preview": "screenshots/somnus-canopy/preview.webp"
+    "file": "themes/t3-canopy.json",
+    "preview": "screenshots/t3-canopy/preview.webp"
   },
   {
-    "id": "somnus-longplay",
-    "name": "Somnus · Longplay",
+    "id": "t3-longplay",
+    "name": "T3 Themes · Longplay",
     "group": "Workshop",
     "appearance": "dark",
     "about": "A turntable with a moving label, a hinged tonearm and a pair of level meters.",
-    "file": "themes/somnus-longplay.json",
-    "preview": "screenshots/somnus-longplay/preview.webp"
+    "file": "themes/t3-longplay.json",
+    "preview": "screenshots/t3-longplay/preview.webp"
   },
   {
-    "id": "somnus-escapement",
-    "name": "Somnus · Escapement",
+    "id": "t3-escapement",
+    "name": "T3 Themes · Escapement",
     "group": "Workshop",
     "appearance": "dark",
     "about": "Brass wheels mesh in a skeleton watch. Each turns at the speed set by its tooth count.",
-    "file": "themes/somnus-escapement.json",
-    "preview": "screenshots/somnus-escapement/preview.webp"
+    "file": "themes/t3-escapement.json",
+    "preview": "screenshots/t3-escapement/preview.webp"
   },
   {
-    "id": "somnus-darkroom",
-    "name": "Somnus · Darkroom",
+    "id": "t3-darkroom",
+    "name": "T3 Themes · Darkroom",
     "group": "Workshop",
     "appearance": "dark",
     "about": "An iris opens in the safelight above a strip of miniature landscape negatives.",
-    "file": "themes/somnus-darkroom.json",
-    "preview": "screenshots/somnus-darkroom/preview.webp"
+    "file": "themes/t3-darkroom.json",
+    "preview": "screenshots/t3-darkroom/preview.webp"
   },
   {
-    "id": "somnus-interchange",
-    "name": "Somnus · Interchange",
+    "id": "t3-interchange",
+    "name": "T3 Themes · Interchange",
     "group": "Workshop",
     "appearance": "light",
     "about": "Three trains share an interchange on a pocket transit map. Each runs on its own timetable.",
-    "file": "themes/somnus-interchange.json",
-    "preview": "screenshots/somnus-interchange/preview.webp"
+    "file": "themes/t3-interchange.json",
+    "preview": "screenshots/t3-interchange/preview.webp"
   },
   {
-    "id": "somnus-jacquard",
-    "name": "Somnus · Jacquard",
+    "id": "t3-jacquard",
+    "name": "T3 Themes · Jacquard",
     "group": "Workshop",
     "appearance": "light",
     "about": "A shuttle carries a thread through rows of woven diamonds. Rose, olive and unbleached linen.",
-    "file": "themes/somnus-jacquard.json",
-    "preview": "screenshots/somnus-jacquard/preview.webp"
+    "file": "themes/t3-jacquard.json",
+    "preview": "screenshots/t3-jacquard/preview.webp"
   },
   {
-    "id": "somnus-plotter",
-    "name": "Somnus · Plotter",
+    "id": "t3-plotter",
+    "name": "T3 Themes · Plotter",
     "group": "Workshop",
     "appearance": "dark",
     "about": "A pair of pen arms trace interlocking curves on a ruled bed.",
-    "file": "themes/somnus-plotter.json",
-    "preview": "screenshots/somnus-plotter/preview.webp"
+    "file": "themes/t3-plotter.json",
+    "preview": "screenshots/t3-plotter/preview.webp"
   },
   {
-    "id": "somnus-cloud-courier",
-    "name": "Somnus · Cloud Courier",
+    "id": "t3-cloud-courier",
+    "name": "T3 Themes · Cloud Courier",
     "group": "Arcade",
     "appearance": "light",
     "about": "A little red mail plane threads its way through floating islands.",
-    "file": "themes/somnus-cloud-courier.json",
-    "preview": "screenshots/somnus-cloud-courier/preview.webp"
+    "file": "themes/t3-cloud-courier.json",
+    "preview": "screenshots/t3-cloud-courier/preview.webp"
   },
   {
-    "id": "somnus-moon-pool",
-    "name": "Somnus · Moon Pool",
+    "id": "t3-moon-pool",
+    "name": "T3 Themes · Moon Pool",
     "group": "Arcade",
     "appearance": "dark",
     "about": "A yellow submersible explores a drowned city while bubble trails climb toward the light.",
-    "file": "themes/somnus-moon-pool.json",
-    "preview": "screenshots/somnus-moon-pool/preview.webp"
+    "file": "themes/t3-moon-pool.json",
+    "preview": "screenshots/t3-moon-pool/preview.webp"
   },
   {
-    "id": "somnus-matcha-run",
-    "name": "Somnus · Matcha Run",
+    "id": "t3-matcha-run",
+    "name": "T3 Themes · Matcha Run",
     "group": "Arcade",
     "appearance": "light",
     "about": "A fox crosses the paths of a hillside tea farm, between the rows and a vermilion gate.",
-    "file": "themes/somnus-matcha-run.json",
-    "preview": "screenshots/somnus-matcha-run/preview.webp"
+    "file": "themes/t3-matcha-run.json",
+    "preview": "screenshots/t3-matcha-run/preview.webp"
   },
   {
-    "id": "somnus-outrider",
-    "name": "Somnus · Outrider",
+    "id": "t3-outrider",
+    "name": "T3 Themes · Outrider",
     "group": "Arcade",
     "appearance": "dark",
     "about": "An electric blue roadster follows a violet highway into the striped sun.",
-    "file": "themes/somnus-outrider.json",
-    "preview": "screenshots/somnus-outrider/preview.webp"
+    "file": "themes/t3-outrider.json",
+    "preview": "screenshots/t3-outrider/preview.webp"
   },
   {
-    "id": "somnus-cold-storage",
-    "name": "Somnus · Cold Storage",
+    "id": "t3-cold-storage",
+    "name": "T3 Themes · Cold Storage",
     "group": "Arcade",
     "appearance": "dark",
     "about": "Drifting icebergs and a penguin on a tiny floe. Ice blue with a dash of tangerine.",
-    "file": "themes/somnus-cold-storage.json",
-    "preview": "screenshots/somnus-cold-storage/preview.webp"
+    "file": "themes/t3-cold-storage.json",
+    "preview": "screenshots/t3-cold-storage/preview.webp"
   },
   {
-    "id": "somnus-star-orchard",
-    "name": "Somnus · Star Orchard",
+    "id": "t3-star-orchard",
+    "name": "T3 Themes · Star Orchard",
     "group": "Arcade",
     "appearance": "light",
     "about": "A pollen courier visits an orchard of red apples, backed by an old windmill.",
-    "file": "themes/somnus-star-orchard.json",
-    "preview": "screenshots/somnus-star-orchard/preview.webp"
+    "file": "themes/t3-star-orchard.json",
+    "preview": "screenshots/t3-star-orchard/preview.webp"
   },
   {
-    "id": "somnus-dungeon-post",
-    "name": "Somnus · Dungeon Post",
+    "id": "t3-dungeon-post",
+    "name": "T3 Themes · Dungeon Post",
     "group": "Arcade",
     "appearance": "dark",
     "about": "An envelope with wings flits between the torches of a vaulted library.",
-    "file": "themes/somnus-dungeon-post.json",
-    "preview": "screenshots/somnus-dungeon-post/preview.webp"
+    "file": "themes/t3-dungeon-post.json",
+    "preview": "screenshots/t3-dungeon-post/preview.webp"
   },
   {
-    "id": "somnus-magma-lift",
-    "name": "Somnus · Magma Lift",
+    "id": "t3-magma-lift",
+    "name": "T3 Themes · Magma Lift",
     "group": "Arcade",
     "appearance": "dark",
     "about": "A mine cart crosses a trestle over a river of glowing lava.",
-    "file": "themes/somnus-magma-lift.json",
-    "preview": "screenshots/somnus-magma-lift/preview.webp"
+    "file": "themes/t3-magma-lift.json",
+    "preview": "screenshots/t3-magma-lift/preview.webp"
   },
   {
-    "id": "somnus-totality",
-    "name": "Somnus · Totality",
+    "id": "t3-totality",
+    "name": "T3 Themes · Totality",
     "group": "Observatory",
     "appearance": "dark",
     "about": "Light slips past a black disc. A bead of fire runs around its edge.",
-    "file": "themes/somnus-totality.json",
-    "preview": "screenshots/somnus-totality/preview.webp"
+    "file": "themes/t3-totality.json",
+    "preview": "screenshots/t3-totality/preview.webp"
   },
   {
-    "id": "somnus-selenite",
-    "name": "Somnus · Selenite",
+    "id": "t3-selenite",
+    "name": "T3 Themes · Selenite",
     "group": "Observatory",
     "appearance": "light",
     "about": "An almanac of the moon with eight phases and a cratered globe.",
-    "file": "themes/somnus-selenite.json",
-    "preview": "screenshots/somnus-selenite/preview.webp"
+    "file": "themes/t3-selenite.json",
+    "preview": "screenshots/t3-selenite/preview.webp"
   },
   {
-    "id": "somnus-perseid",
-    "name": "Somnus · Perseid",
+    "id": "t3-perseid",
+    "name": "T3 Themes · Perseid",
     "group": "Observatory",
     "appearance": "dark",
     "about": "Three ice-blue trails cross a rose horizon and a row of dark pines.",
-    "file": "themes/somnus-perseid.json",
-    "preview": "screenshots/somnus-perseid/preview.webp"
+    "file": "themes/t3-perseid.json",
+    "preview": "screenshots/t3-perseid/preview.webp"
   },
   {
-    "id": "somnus-transit-of-io",
-    "name": "Somnus · Transit of Io",
+    "id": "t3-transit-of-io",
+    "name": "T3 Themes · Transit of Io",
     "group": "Observatory",
     "appearance": "dark",
     "about": "A striped gas giant, a red storm and the shadow of a passing moon.",
-    "file": "themes/somnus-transit-of-io.json",
-    "preview": "screenshots/somnus-transit-of-io/preview.webp"
+    "file": "themes/t3-transit-of-io.json",
+    "preview": "screenshots/t3-transit-of-io/preview.webp"
   },
   {
-    "id": "somnus-red-shift",
-    "name": "Somnus · Red Shift",
+    "id": "t3-red-shift",
+    "name": "T3 Themes · Red Shift",
     "group": "Observatory",
     "appearance": "dark",
     "about": "A spectroscope draws bright emission lines across a bank of red and amber. A reticle tracks the band.",
-    "file": "themes/somnus-red-shift.json",
-    "preview": "screenshots/somnus-red-shift/preview.webp"
+    "file": "themes/t3-red-shift.json",
+    "preview": "screenshots/t3-red-shift/preview.webp"
   },
   {
-    "id": "somnus-meridian",
-    "name": "Somnus · Meridian",
+    "id": "t3-meridian",
+    "name": "T3 Themes · Meridian",
     "group": "Observatory",
     "appearance": "light",
     "about": "A brass armillary sphere turns above an engraved compass rose.",
-    "file": "themes/somnus-meridian.json",
-    "preview": "screenshots/somnus-meridian/preview.webp"
+    "file": "themes/t3-meridian.json",
+    "preview": "screenshots/t3-meridian/preview.webp"
   },
   {
-    "id": "somnus-binary",
-    "name": "Somnus · Binary",
+    "id": "t3-binary",
+    "name": "T3 Themes · Binary",
     "group": "Observatory",
     "appearance": "dark",
     "about": "Twin stars circle a shared centre. Their tidal wakes entwine in cyan and pink.",
-    "file": "themes/somnus-binary.json",
-    "preview": "screenshots/somnus-binary/preview.webp"
+    "file": "themes/t3-binary.json",
+    "preview": "screenshots/t3-binary/preview.webp"
   },
   {
-    "id": "somnus-cape-north",
-    "name": "Somnus · Cape North",
+    "id": "t3-cape-north",
+    "name": "T3 Themes · Cape North",
     "group": "Observatory",
     "appearance": "dark",
     "about": "A radio telescope listens beneath curtains of green and blue light.",
-    "file": "themes/somnus-cape-north.json",
-    "preview": "screenshots/somnus-cape-north/preview.webp"
+    "file": "themes/t3-cape-north.json",
+    "preview": "screenshots/t3-cape-north/preview.webp"
   },
   {
-    "id": "somnus-maidenhair",
-    "name": "Somnus · Maidenhair",
+    "id": "t3-maidenhair",
+    "name": "T3 Themes · Maidenhair",
     "group": "Botanica",
     "appearance": "light",
     "about": "Delicate branching ferns and a fiddlehead, in moss and celadon.",
-    "file": "themes/somnus-maidenhair.json",
-    "preview": "screenshots/somnus-maidenhair/preview.webp"
+    "file": "themes/t3-maidenhair.json",
+    "preview": "screenshots/t3-maidenhair/preview.webp"
   },
   {
-    "id": "somnus-ginkgo",
-    "name": "Somnus · Ginkgo",
+    "id": "t3-ginkgo",
+    "name": "T3 Themes · Ginkgo",
     "group": "Botanica",
     "appearance": "light",
     "about": "Fan leaves and their fine veins turn to gold. A single leaf drifts down.",
-    "file": "themes/somnus-ginkgo.json",
-    "preview": "screenshots/somnus-ginkgo/preview.webp"
+    "file": "themes/t3-ginkgo.json",
+    "preview": "screenshots/t3-ginkgo/preview.webp"
   },
   {
-    "id": "somnus-lavandula",
-    "name": "Somnus · Lavandula",
+    "id": "t3-lavandula",
+    "name": "T3 Themes · Lavandula",
     "group": "Botanica",
     "appearance": "light",
     "about": "Lavender spires carry violet buds. A tiny bee hovers over the stems.",
-    "file": "themes/somnus-lavandula.json",
-    "preview": "screenshots/somnus-lavandula/preview.webp"
+    "file": "themes/t3-lavandula.json",
+    "preview": "screenshots/t3-lavandula/preview.webp"
   },
   {
-    "id": "somnus-bitter-orange",
-    "name": "Somnus · Bitter Orange",
+    "id": "t3-bitter-orange",
+    "name": "T3 Themes · Bitter Orange",
     "group": "Botanica",
     "appearance": "light",
     "about": "Sliced citrus, white flowers and glossy leaves on unbleached cream.",
-    "file": "themes/somnus-bitter-orange.json",
-    "preview": "screenshots/somnus-bitter-orange/preview.webp"
+    "file": "themes/t3-bitter-orange.json",
+    "preview": "screenshots/t3-bitter-orange/preview.webp"
   },
   {
-    "id": "somnus-water-garden",
-    "name": "Somnus · Water Garden",
+    "id": "t3-water-garden",
+    "name": "T3 Themes · Water Garden",
     "group": "Botanica",
     "appearance": "dark",
     "about": "Carp slip under the lily pads. Concentric ripples spread from the open flowers.",
-    "file": "themes/somnus-water-garden.json",
-    "preview": "screenshots/somnus-water-garden/preview.webp"
+    "file": "themes/t3-water-garden.json",
+    "preview": "screenshots/t3-water-garden/preview.webp"
   },
   {
-    "id": "somnus-saffron-cap",
-    "name": "Somnus · Saffron Cap",
+    "id": "t3-saffron-cap",
+    "name": "T3 Themes · Saffron Cap",
     "group": "Botanica",
     "appearance": "dark",
     "about": "A mycologist’s collection of pleated caps, spores and a radial spore print.",
-    "file": "themes/somnus-saffron-cap.json",
-    "preview": "screenshots/somnus-saffron-cap/preview.webp"
+    "file": "themes/t3-saffron-cap.json",
+    "preview": "screenshots/t3-saffron-cap/preview.webp"
   },
   {
-    "id": "somnus-blue-thistle",
-    "name": "Somnus · Blue Thistle",
+    "id": "t3-blue-thistle",
+    "name": "T3 Themes · Blue Thistle",
     "group": "Botanica",
     "appearance": "dark",
     "about": "Steel-blue flowers, thorny leaves and a small silver moth.",
-    "file": "themes/somnus-blue-thistle.json",
-    "preview": "screenshots/somnus-blue-thistle/preview.webp"
+    "file": "themes/t3-blue-thistle.json",
+    "preview": "screenshots/t3-blue-thistle/preview.webp"
   },
   {
-    "id": "somnus-corn-poppy",
-    "name": "Somnus · Corn Poppy",
+    "id": "t3-corn-poppy",
+    "name": "T3 Themes · Corn Poppy",
     "group": "Botanica",
     "appearance": "light",
     "about": "Painted vermilion poppies stand among arching stems and dry seed heads.",
-    "file": "themes/somnus-corn-poppy.json",
-    "preview": "screenshots/somnus-corn-poppy/preview.webp"
+    "file": "themes/t3-corn-poppy.json",
+    "preview": "screenshots/t3-corn-poppy/preview.webp"
   },
   {
-    "id": "somnus-alcazar",
-    "name": "Somnus · Alcazar",
+    "id": "t3-alcazar",
+    "name": "T3 Themes · Alcazar",
     "group": "Tessera",
     "appearance": "dark",
     "about": "Interlaced eight-pointed stars, cream joints and a brass compass.",
-    "file": "themes/somnus-alcazar.json",
-    "preview": "screenshots/somnus-alcazar/preview.webp"
+    "file": "themes/t3-alcazar.json",
+    "preview": "screenshots/t3-alcazar/preview.webp"
   },
   {
-    "id": "somnus-fanlight",
-    "name": "Somnus · Fanlight",
+    "id": "t3-fanlight",
+    "name": "T3 Themes · Fanlight",
     "group": "Tessera",
     "appearance": "dark",
     "about": "Scalloped fans repeat in rows of fine brass wire over charcoal.",
-    "file": "themes/somnus-fanlight.json",
-    "preview": "screenshots/somnus-fanlight/preview.webp"
+    "file": "themes/t3-fanlight.json",
+    "preview": "screenshots/t3-fanlight/preview.webp"
   },
   {
-    "id": "somnus-confetti",
-    "name": "Somnus · Confetti",
+    "id": "t3-confetti",
+    "name": "T3 Themes · Confetti",
     "group": "Tessera",
     "appearance": "light",
     "about": "Chips of coral, lapis and jade set in a warm terrazzo floor.",
-    "file": "themes/somnus-confetti.json",
-    "preview": "screenshots/somnus-confetti/preview.webp"
+    "file": "themes/t3-confetti.json",
+    "preview": "screenshots/t3-confetti/preview.webp"
   },
   {
-    "id": "somnus-clerestory",
-    "name": "Somnus · Clerestory",
+    "id": "t3-clerestory",
+    "name": "T3 Themes · Clerestory",
     "group": "Tessera",
     "appearance": "dark",
     "about": "Two rose windows in cobalt glass. A small shaft of light crosses the tracery.",
-    "file": "themes/somnus-clerestory.json",
-    "preview": "screenshots/somnus-clerestory/preview.webp"
+    "file": "themes/t3-clerestory.json",
+    "preview": "screenshots/t3-clerestory/preview.webp"
   },
   {
-    "id": "somnus-bend",
-    "name": "Somnus · Bend",
+    "id": "t3-bend",
+    "name": "T3 Themes · Bend",
     "group": "Tessera",
     "appearance": "light",
     "about": "Quarter circles turn corners, cross and reconnect like painted wooden tracks.",
-    "file": "themes/somnus-bend.json",
-    "preview": "screenshots/somnus-bend/preview.webp"
+    "file": "themes/t3-bend.json",
+    "preview": "screenshots/t3-bend/preview.webp"
   },
   {
-    "id": "somnus-azulejo",
-    "name": "Somnus · Azulejo",
+    "id": "t3-azulejo",
+    "name": "T3 Themes · Azulejo",
     "group": "Tessera",
     "appearance": "light",
     "about": "Tin glaze and cobalt brushwork in the four corners of a square tile.",
-    "file": "themes/somnus-azulejo.json",
-    "preview": "screenshots/somnus-azulejo/preview.webp"
+    "file": "themes/t3-azulejo.json",
+    "preview": "screenshots/t3-azulejo/preview.webp"
   },
   {
-    "id": "somnus-isometric",
-    "name": "Somnus · Isometric",
+    "id": "t3-isometric",
+    "name": "T3 Themes · Isometric",
     "group": "Tessera",
     "appearance": "dark",
     "about": "Three rhombi fold into a cube. Look again and it becomes a stair.",
-    "file": "themes/somnus-isometric.json",
-    "preview": "screenshots/somnus-isometric/preview.webp"
+    "file": "themes/t3-isometric.json",
+    "preview": "screenshots/t3-isometric/preview.webp"
   },
   {
-    "id": "somnus-seigaiha",
-    "name": "Somnus · Seigaiha",
+    "id": "t3-seigaiha",
+    "name": "T3 Themes · Seigaiha",
     "group": "Tessera",
     "appearance": "light",
     "about": "Overlapping arcs run up a linen shore. A copper fish breaks the surface.",
-    "file": "themes/somnus-seigaiha.json",
-    "preview": "screenshots/somnus-seigaiha/preview.webp"
+    "file": "themes/t3-seigaiha.json",
+    "preview": "screenshots/t3-seigaiha/preview.webp"
   },
   {
-    "id": "somnus-sounding",
-    "name": "Somnus · Sounding",
+    "id": "t3-sounding",
+    "name": "T3 Themes · Sounding",
     "group": "Contour",
     "appearance": "dark",
     "about": "Depth lines surround a reef. A survey vessel traces the outer sounding.",
-    "file": "themes/somnus-sounding.json",
-    "preview": "screenshots/somnus-sounding/preview.webp"
+    "file": "themes/t3-sounding.json",
+    "preview": "screenshots/t3-sounding/preview.webp"
   },
   {
-    "id": "somnus-wire-range",
-    "name": "Somnus · Wire Range",
+    "id": "t3-wire-range",
+    "name": "T3 Themes · Wire Range",
     "group": "Contour",
     "appearance": "dark",
     "about": "A landscape built from two families of projected lines. Dawn moves over the ridge.",
-    "file": "themes/somnus-wire-range.json",
-    "preview": "screenshots/somnus-wire-range/preview.webp"
+    "file": "themes/t3-wire-range.json",
+    "preview": "screenshots/t3-wire-range/preview.webp"
   },
   {
-    "id": "somnus-lodestone",
-    "name": "Somnus · Lodestone",
+    "id": "t3-lodestone",
+    "name": "T3 Themes · Lodestone",
     "group": "Contour",
     "appearance": "light",
     "about": "Iron filings map the field between a pair of opposing poles.",
-    "file": "themes/somnus-lodestone.json",
-    "preview": "screenshots/somnus-lodestone/preview.webp"
+    "file": "themes/t3-lodestone.json",
+    "preview": "screenshots/t3-lodestone/preview.webp"
   },
   {
-    "id": "somnus-brocade",
-    "name": "Somnus · Brocade",
+    "id": "t3-brocade",
+    "name": "T3 Themes · Brocade",
     "group": "Contour",
     "appearance": "dark",
     "about": "Two ribbons of curved thread weave past one another in damson and gold.",
-    "file": "themes/somnus-brocade.json",
-    "preview": "screenshots/somnus-brocade/preview.webp"
+    "file": "themes/t3-brocade.json",
+    "preview": "screenshots/t3-brocade/preview.webp"
   },
   {
-    "id": "somnus-jetstream",
-    "name": "Somnus · Jetstream",
+    "id": "t3-jetstream",
+    "name": "T3 Themes · Jetstream",
     "group": "Contour",
     "appearance": "light",
     "about": "Wind vectors bend round a quiet eye. Red streamlines trace its edge.",
-    "file": "themes/somnus-jetstream.json",
-    "preview": "screenshots/somnus-jetstream/preview.webp"
+    "file": "themes/t3-jetstream.json",
+    "preview": "screenshots/t3-jetstream/preview.webp"
   },
   {
-    "id": "somnus-caustic",
-    "name": "Somnus · Caustic",
+    "id": "t3-caustic",
+    "name": "T3 Themes · Caustic",
     "group": "Contour",
     "appearance": "dark",
     "about": "Two slotted discs turn at different speeds, casting pools of green interference.",
-    "file": "themes/somnus-caustic.json",
-    "preview": "screenshots/somnus-caustic/preview.webp"
+    "file": "themes/t3-caustic.json",
+    "preview": "screenshots/t3-caustic/preview.webp"
   },
   {
-    "id": "somnus-delta-study",
-    "name": "Somnus · Delta Study",
+    "id": "t3-delta-study",
+    "name": "T3 Themes · Delta Study",
     "group": "Contour",
     "appearance": "light",
     "about": "Channels split and rejoin on a field map. Copper dots follow the currents.",
-    "file": "themes/somnus-delta-study.json",
-    "preview": "screenshots/somnus-delta-study/preview.webp"
+    "file": "themes/t3-delta-study.json",
+    "preview": "screenshots/t3-delta-study/preview.webp"
   },
   {
-    "id": "somnus-knot-theory",
-    "name": "Somnus · Knot Theory",
+    "id": "t3-knot-theory",
+    "name": "T3 Themes · Knot Theory",
     "group": "Contour",
     "appearance": "dark",
     "about": "A three-lobed knot and its smaller companions turn through one another.",
-    "file": "themes/somnus-knot-theory.json",
-    "preview": "screenshots/somnus-knot-theory/preview.webp"
+    "file": "themes/t3-knot-theory.json",
+    "preview": "screenshots/t3-knot-theory/preview.webp"
   },
   {
-    "id": "somnus-phase-scope",
-    "name": "Somnus · Phase Scope",
+    "id": "t3-phase-scope",
+    "name": "T3 Themes · Phase Scope",
     "group": "Signal",
     "appearance": "dark",
     "about": "Two traces and a green Lissajous figure on a calibrated grid.",
-    "file": "themes/somnus-phase-scope.json",
-    "preview": "screenshots/somnus-phase-scope/preview.webp"
+    "file": "themes/t3-phase-scope.json",
+    "preview": "screenshots/t3-phase-scope/preview.webp"
   },
   {
-    "id": "somnus-b-side",
-    "name": "Somnus · B Side",
+    "id": "t3-b-side",
+    "name": "T3 Themes · B Side",
     "group": "Signal",
     "appearance": "light",
     "about": "A cassette with a striped label and a pair of white spools.",
-    "file": "themes/somnus-b-side.json",
-    "preview": "screenshots/somnus-b-side/preview.webp"
+    "file": "themes/t3-b-side.json",
+    "preview": "screenshots/t3-b-side/preview.webp"
   },
   {
-    "id": "somnus-patch-bay",
-    "name": "Somnus · Patch Bay",
+    "id": "t3-patch-bay",
+    "name": "T3 Themes · Patch Bay",
     "group": "Signal",
     "appearance": "dark",
     "about": "Loose cables link two banks of colorful jacks. Level lights follow the signal.",
-    "file": "themes/somnus-patch-bay.json",
-    "preview": "screenshots/somnus-patch-bay/preview.webp"
+    "file": "themes/t3-patch-bay.json",
+    "preview": "screenshots/t3-patch-bay/preview.webp"
   },
   {
-    "id": "somnus-sixteen-steps",
-    "name": "Somnus · Sixteen Steps",
+    "id": "t3-sixteen-steps",
+    "name": "T3 Themes · Sixteen Steps",
     "group": "Signal",
     "appearance": "dark",
     "about": "Sixteen pads, a sliding playhead and a four-color kick pattern.",
-    "file": "themes/somnus-sixteen-steps.json",
-    "preview": "screenshots/somnus-sixteen-steps/preview.webp"
+    "file": "themes/t3-sixteen-steps.json",
+    "preview": "screenshots/t3-sixteen-steps/preview.webp"
   },
   {
-    "id": "somnus-shortwave",
-    "name": "Somnus · Shortwave",
+    "id": "t3-shortwave",
+    "name": "T3 Themes · Shortwave",
     "group": "Signal",
     "appearance": "light",
     "about": "A red tuning needle crosses a cream dial between two walnut speaker grilles.",
-    "file": "themes/somnus-shortwave.json",
-    "preview": "screenshots/somnus-shortwave/preview.webp"
+    "file": "themes/t3-shortwave.json",
+    "preview": "screenshots/t3-shortwave/preview.webp"
   },
   {
-    "id": "somnus-piano-roll",
-    "name": "Somnus · Piano Roll",
+    "id": "t3-piano-roll",
+    "name": "T3 Themes · Piano Roll",
     "group": "Signal",
     "appearance": "light",
     "about": "Falling piano notes line up with a full-width keyboard.",
-    "file": "themes/somnus-piano-roll.json",
-    "preview": "screenshots/somnus-piano-roll/preview.webp"
+    "file": "themes/t3-piano-roll.json",
+    "preview": "screenshots/t3-piano-roll/preview.webp"
   },
   {
-    "id": "somnus-tape-echo",
-    "name": "Somnus · Tape Echo",
+    "id": "t3-tape-echo",
+    "name": "T3 Themes · Tape Echo",
     "group": "Signal",
     "appearance": "dark",
     "about": "Two open reels feed a tape over four guides. Brown oxide against brushed steel.",
-    "file": "themes/somnus-tape-echo.json",
-    "preview": "screenshots/somnus-tape-echo/preview.webp"
+    "file": "themes/t3-tape-echo.json",
+    "preview": "screenshots/t3-tape-echo/preview.webp"
   },
   {
-    "id": "somnus-soundcheck",
-    "name": "Somnus · Soundcheck",
+    "id": "t3-soundcheck",
+    "name": "T3 Themes · Soundcheck",
     "group": "Signal",
     "appearance": "dark",
     "about": "A mirrored frequency display with floating peak markers and violet shadows.",
-    "file": "themes/somnus-soundcheck.json",
-    "preview": "screenshots/somnus-soundcheck/preview.webp"
+    "file": "themes/t3-soundcheck.json",
+    "preview": "screenshots/t3-soundcheck/preview.webp"
   },
   {
-    "id": "somnus-red-crown",
-    "name": "Somnus · Red Crown",
+    "id": "t3-red-crown",
+    "name": "T3 Themes · Red Crown",
     "group": "Paperfold",
     "appearance": "light",
     "about": "A folded crane crosses a vermilion sun above distant peaks.",
-    "file": "themes/somnus-red-crown.json",
-    "preview": "screenshots/somnus-red-crown/preview.webp"
+    "file": "themes/t3-red-crown.json",
+    "preview": "screenshots/t3-red-crown/preview.webp"
   },
   {
-    "id": "somnus-foxglove",
-    "name": "Somnus · Foxglove",
+    "id": "t3-foxglove",
+    "name": "T3 Themes · Foxglove",
     "group": "Paperfold",
     "appearance": "dark",
     "about": "A russet fox among spruce trees, with birch leaves riding the wind.",
-    "file": "themes/somnus-foxglove.json",
-    "preview": "screenshots/somnus-foxglove/preview.webp"
+    "file": "themes/t3-foxglove.json",
+    "preview": "screenshots/t3-foxglove/preview.webp"
   },
   {
-    "id": "somnus-paper-whale",
-    "name": "Somnus · Paper Whale",
+    "id": "t3-paper-whale",
+    "name": "T3 Themes · Paper Whale",
     "group": "Paperfold",
     "appearance": "dark",
     "about": "A folded blue whale surfaces in a sea cut from layers of blue paper.",
-    "file": "themes/somnus-paper-whale.json",
-    "preview": "screenshots/somnus-paper-whale/preview.webp"
+    "file": "themes/t3-paper-whale.json",
+    "preview": "screenshots/t3-paper-whale/preview.webp"
   },
   {
-    "id": "somnus-moon-rabbit",
-    "name": "Somnus · Moon Rabbit",
+    "id": "t3-moon-rabbit",
+    "name": "T3 Themes · Moon Rabbit",
     "group": "Paperfold",
     "appearance": "light",
     "about": "A paper hare watches the moon rise above pale violet grass.",
-    "file": "themes/somnus-moon-rabbit.json",
-    "preview": "screenshots/somnus-moon-rabbit/preview.webp"
+    "file": "themes/t3-moon-rabbit.json",
+    "preview": "screenshots/t3-moon-rabbit/preview.webp"
   },
   {
-    "id": "somnus-regatta",
-    "name": "Somnus · Regatta",
+    "id": "t3-regatta",
+    "name": "T3 Themes · Regatta",
     "group": "Paperfold",
     "appearance": "light",
     "about": "A flotilla of folded paper boats follows the chop of a blue inlet.",
-    "file": "themes/somnus-regatta.json",
-    "preview": "screenshots/somnus-regatta/preview.webp"
+    "file": "themes/t3-regatta.json",
+    "preview": "screenshots/t3-regatta/preview.webp"
   },
   {
-    "id": "somnus-window-seat",
-    "name": "Somnus · Window Seat",
+    "id": "t3-window-seat",
+    "name": "T3 Themes · Window Seat",
     "group": "Paperfold",
     "appearance": "dark",
     "about": "A black cat in a sunlit window and a drifting paper plane.",
-    "file": "themes/somnus-window-seat.json",
-    "preview": "screenshots/somnus-window-seat/preview.webp"
+    "file": "themes/t3-window-seat.json",
+    "preview": "screenshots/t3-window-seat/preview.webp"
   },
   {
-    "id": "somnus-glasswing",
-    "name": "Somnus · Glasswing",
+    "id": "t3-glasswing",
+    "name": "T3 Themes · Glasswing",
     "group": "Paperfold",
     "appearance": "light",
     "about": "Geometric moths scatter over the edge of a lilac sheet.",
-    "file": "themes/somnus-glasswing.json",
-    "preview": "screenshots/somnus-glasswing/preview.webp"
+    "file": "themes/t3-glasswing.json",
+    "preview": "screenshots/t3-glasswing/preview.webp"
   },
   {
-    "id": "somnus-frost-hart",
-    "name": "Somnus · Frost Hart",
+    "id": "t3-frost-hart",
+    "name": "T3 Themes · Frost Hart",
     "group": "Paperfold",
     "appearance": "dark",
     "about": "A stag stands in a cut-paper forest as snow comes through the branches.",
-    "file": "themes/somnus-frost-hart.json",
-    "preview": "screenshots/somnus-frost-hart/preview.webp"
+    "file": "themes/t3-frost-hart.json",
+    "preview": "screenshots/t3-frost-hart/preview.webp"
   },
   {
-    "id": "somnus-celadon",
-    "name": "Somnus · Celadon",
+    "id": "t3-celadon",
+    "name": "T3 Themes · Celadon",
     "group": "Kiln",
     "appearance": "light",
     "about": "Pale crackle glaze on a pair of fluted teacups. Steam rises in two strokes.",
-    "file": "themes/somnus-celadon.json",
-    "preview": "screenshots/somnus-celadon/preview.webp"
+    "file": "themes/t3-celadon.json",
+    "preview": "screenshots/t3-celadon/preview.webp"
   },
   {
-    "id": "somnus-kintsugi",
-    "name": "Somnus · Kintsugi",
+    "id": "t3-kintsugi",
+    "name": "T3 Themes · Kintsugi",
     "group": "Kiln",
     "appearance": "dark",
     "about": "Gold follows the joins in blue-black stoneware.",
-    "file": "themes/somnus-kintsugi.json",
-    "preview": "screenshots/somnus-kintsugi/preview.webp"
+    "file": "themes/t3-kintsugi.json",
+    "preview": "screenshots/t3-kintsugi/preview.webp"
   },
   {
-    "id": "somnus-sgraffito",
-    "name": "Somnus · Sgraffito",
+    "id": "t3-sgraffito",
+    "name": "T3 Themes · Sgraffito",
     "group": "Kiln",
     "appearance": "light",
     "about": "A white slip pattern scratched through to red clay. Two sprigs of rosemary complete the still life.",
-    "file": "themes/somnus-sgraffito.json",
-    "preview": "screenshots/somnus-sgraffito/preview.webp"
+    "file": "themes/t3-sgraffito.json",
+    "preview": "screenshots/t3-sgraffito/preview.webp"
   },
   {
-    "id": "somnus-indigo-ware",
-    "name": "Somnus · Indigo Ware",
+    "id": "t3-indigo-ware",
+    "name": "T3 Themes · Indigo Ware",
     "group": "Kiln",
     "appearance": "light",
     "about": "Brush-painted irises on a porcelain vase and a saucer edged in cobalt.",
-    "file": "themes/somnus-indigo-ware.json",
-    "preview": "screenshots/somnus-indigo-ware/preview.webp"
+    "file": "themes/t3-indigo-ware.json",
+    "preview": "screenshots/t3-indigo-ware/preview.webp"
   },
   {
-    "id": "somnus-raku",
-    "name": "Somnus · Raku",
+    "id": "t3-raku",
+    "name": "T3 Themes · Raku",
     "group": "Kiln",
     "appearance": "dark",
     "about": "Smoked copper glaze gives way to bare clay. A little incense burns in the foreground.",
-    "file": "themes/somnus-raku.json",
-    "preview": "screenshots/somnus-raku/preview.webp"
+    "file": "themes/t3-raku.json",
+    "preview": "screenshots/t3-raku/preview.webp"
   },
   {
-    "id": "somnus-sandstone",
-    "name": "Somnus · Sandstone",
+    "id": "t3-sandstone",
+    "name": "T3 Themes · Sandstone",
     "group": "Kiln",
     "appearance": "light",
     "about": "Stacked bowls pick up the colors of the dunes, from pale sand to burnt sienna.",
-    "file": "themes/somnus-sandstone.json",
-    "preview": "screenshots/somnus-sandstone/preview.webp"
+    "file": "themes/t3-sandstone.json",
+    "preview": "screenshots/t3-sandstone/preview.webp"
   },
   {
-    "id": "somnus-tenmoku",
-    "name": "Somnus · Tenmoku",
+    "id": "t3-tenmoku",
+    "name": "T3 Themes · Tenmoku",
     "group": "Kiln",
     "appearance": "dark",
     "about": "A deep tea bowl with an oil-spot glaze and a fine iron rim.",
-    "file": "themes/somnus-tenmoku.json",
-    "preview": "screenshots/somnus-tenmoku/preview.webp"
+    "file": "themes/t3-tenmoku.json",
+    "preview": "screenshots/t3-tenmoku/preview.webp"
   },
   {
-    "id": "somnus-slipstream",
-    "name": "Somnus · Slipstream",
+    "id": "t3-slipstream",
+    "name": "T3 Themes · Slipstream",
     "group": "Kiln",
     "appearance": "dark",
     "about": "Bands of colored slip twist around a jug and pitcher. A droplet falls into a puddle of blue.",
-    "file": "themes/somnus-slipstream.json",
-    "preview": "screenshots/somnus-slipstream/preview.webp"
+    "file": "themes/t3-slipstream.json",
+    "preview": "screenshots/t3-slipstream/preview.webp"
   },
   {
-    "id": "somnus-night-owl",
-    "name": "Somnus · Night Owl",
+    "id": "t3-night-owl",
+    "name": "T3 Themes · Night Owl",
     "group": "Neon",
     "appearance": "dark",
     "about": "A neon cup above a chrome diner. Headlights wash over the wet street.",
-    "file": "themes/somnus-night-owl.json",
-    "preview": "screenshots/somnus-night-owl/preview.webp"
+    "file": "themes/t3-night-owl.json",
+    "preview": "screenshots/t3-night-owl/preview.webp"
   },
   {
-    "id": "somnus-waypoint",
-    "name": "Somnus · Waypoint",
+    "id": "t3-waypoint",
+    "name": "T3 Themes · Waypoint",
     "group": "Neon",
     "appearance": "dark",
     "about": "A jet banks over a runway lined with pairs of blue lamps.",
-    "file": "themes/somnus-waypoint.json",
-    "preview": "screenshots/somnus-waypoint/preview.webp"
+    "file": "themes/t3-waypoint.json",
+    "preview": "screenshots/t3-waypoint/preview.webp"
   },
   {
-    "id": "somnus-spin-cycle",
-    "name": "Somnus · Spin Cycle",
+    "id": "t3-spin-cycle",
+    "name": "T3 Themes · Spin Cycle",
     "group": "Neon",
     "appearance": "light",
     "about": "Round washer doors, candy-colored socks and rising soap bubbles. A midnight laundromat.",
-    "file": "themes/somnus-spin-cycle.json",
-    "preview": "screenshots/somnus-spin-cycle/preview.webp"
+    "file": "themes/t3-spin-cycle.json",
+    "preview": "screenshots/t3-spin-cycle/preview.webp"
   },
   {
-    "id": "somnus-high-score",
-    "name": "Somnus · High Score",
+    "id": "t3-high-score",
+    "name": "T3 Themes · High Score",
     "group": "Neon",
     "appearance": "dark",
     "about": "A chrome pinball glides around a bank of candy-colored bumpers.",
-    "file": "themes/somnus-high-score.json",
-    "preview": "screenshots/somnus-high-score/preview.webp"
+    "file": "themes/t3-high-score.json",
+    "preview": "screenshots/t3-high-score/preview.webp"
   },
   {
-    "id": "somnus-noodle-bar",
-    "name": "Somnus · Noodle Bar",
+    "id": "t3-noodle-bar",
+    "name": "T3 Themes · Noodle Bar",
     "group": "Neon",
     "appearance": "dark",
     "about": "Scarlet lanterns and a bowl of noodles in a window. Steam curls through the light.",
-    "file": "themes/somnus-noodle-bar.json",
-    "preview": "screenshots/somnus-noodle-bar/preview.webp"
+    "file": "themes/t3-noodle-bar.json",
+    "preview": "screenshots/t3-noodle-bar/preview.webp"
   },
   {
-    "id": "somnus-last-train",
-    "name": "Somnus · Last Train",
+    "id": "t3-last-train",
+    "name": "T3 Themes · Last Train",
     "group": "Neon",
     "appearance": "dark",
     "about": "An elevated train crosses a band of apricot sky between two towers.",
-    "file": "themes/somnus-last-train.json",
-    "preview": "screenshots/somnus-last-train/preview.webp"
+    "file": "themes/t3-last-train.json",
+    "preview": "screenshots/t3-last-train/preview.webp"
   },
   {
-    "id": "somnus-blue-note",
-    "name": "Somnus · Blue Note",
+    "id": "t3-blue-note",
+    "name": "T3 Themes · Blue Note",
     "group": "Neon",
     "appearance": "dark",
     "about": "A glowing clef and two spotlights over a tiny stage.",
-    "file": "themes/somnus-blue-note.json",
-    "preview": "screenshots/somnus-blue-note/preview.webp"
+    "file": "themes/t3-blue-note.json",
+    "preview": "screenshots/t3-blue-note/preview.webp"
   },
   {
-    "id": "somnus-drive-in",
-    "name": "Somnus · Drive In",
+    "id": "t3-drive-in",
+    "name": "T3 Themes · Drive In",
     "group": "Neon",
     "appearance": "dark",
     "about": "A roadside cinema with a star marquee and a looping countdown on the screen.",
-    "file": "themes/somnus-drive-in.json",
-    "preview": "screenshots/somnus-drive-in/preview.webp"
+    "file": "themes/t3-drive-in.json",
+    "preview": "screenshots/t3-drive-in/preview.webp"
   },
   {
-    "id": "somnus-apothecary",
-    "name": "Somnus · Apothecary",
+    "id": "t3-apothecary",
+    "name": "T3 Themes · Apothecary",
     "group": "Bookplate",
     "appearance": "light",
     "about": "A mortar and pestle framed by olive branches, with the fine lines of a botanical engraving.",
-    "file": "themes/somnus-apothecary.json",
-    "preview": "screenshots/somnus-apothecary/preview.webp"
+    "file": "themes/t3-apothecary.json",
+    "preview": "screenshots/t3-apothecary/preview.webp"
   },
   {
-    "id": "somnus-nautilus",
-    "name": "Somnus · Nautilus",
+    "id": "t3-nautilus",
+    "name": "T3 Themes · Nautilus",
     "group": "Bookplate",
     "appearance": "light",
     "about": "A chambered shell and fan corals, printed in two marine inks.",
-    "file": "themes/somnus-nautilus.json",
-    "preview": "screenshots/somnus-nautilus/preview.webp"
+    "file": "themes/t3-nautilus.json",
+    "preview": "screenshots/t3-nautilus/preview.webp"
   },
   {
-    "id": "somnus-cartographer",
-    "name": "Somnus · Cartographer",
+    "id": "t3-cartographer",
+    "name": "T3 Themes · Cartographer",
     "group": "Bookplate",
     "appearance": "dark",
     "about": "A brass compass and rhumb lines on the flyleaf of a sea atlas.",
-    "file": "themes/somnus-cartographer.json",
-    "preview": "screenshots/somnus-cartographer/preview.webp"
+    "file": "themes/t3-cartographer.json",
+    "preview": "screenshots/t3-cartographer/preview.webp"
   },
   {
-    "id": "somnus-scriptorium",
-    "name": "Somnus · Scriptorium",
+    "id": "t3-scriptorium",
+    "name": "T3 Themes · Scriptorium",
     "group": "Bookplate",
     "appearance": "light",
     "about": "A long feather, an ink pot and the thin returning curves of a pen exercise.",
-    "file": "themes/somnus-scriptorium.json",
-    "preview": "screenshots/somnus-scriptorium/preview.webp"
+    "file": "themes/t3-scriptorium.json",
+    "preview": "screenshots/t3-scriptorium/preview.webp"
   },
   {
-    "id": "somnus-lyra",
-    "name": "Somnus · Lyra",
+    "id": "t3-lyra",
+    "name": "T3 Themes · Lyra",
     "group": "Bookplate",
     "appearance": "dark",
     "about": "A small gold lyre under a canopy of stars and ornamental strings.",
-    "file": "themes/somnus-lyra.json",
-    "preview": "screenshots/somnus-lyra/preview.webp"
+    "file": "themes/t3-lyra.json",
+    "preview": "screenshots/t3-lyra/preview.webp"
   },
   {
-    "id": "somnus-lapidary",
-    "name": "Somnus · Lapidary",
+    "id": "t3-lapidary",
+    "name": "T3 Themes · Lapidary",
     "group": "Bookplate",
     "appearance": "dark",
     "about": "A gem cutter’s plate of brilliant, cushion and step cuts.",
-    "file": "themes/somnus-lapidary.json",
-    "preview": "screenshots/somnus-lapidary/preview.webp"
+    "file": "themes/t3-lapidary.json",
+    "preview": "screenshots/t3-lapidary/preview.webp"
   },
   {
-    "id": "somnus-noctua",
-    "name": "Somnus · Noctua",
+    "id": "t3-noctua",
+    "name": "T3 Themes · Noctua",
     "group": "Bookplate",
     "appearance": "dark",
     "about": "A watchful little owl in a thicket of oak leaves, violet ink and antique gold.",
-    "file": "themes/somnus-noctua.json",
-    "preview": "screenshots/somnus-noctua/preview.webp"
+    "file": "themes/t3-noctua.json",
+    "preview": "screenshots/t3-noctua/preview.webp"
   },
   {
-    "id": "somnus-red-letter",
-    "name": "Somnus · Red Letter",
+    "id": "t3-red-letter",
+    "name": "T3 Themes · Red Letter",
     "group": "Bookplate",
     "appearance": "light",
     "about": "An envelope, a wax seal and the postmark of a faraway city.",
-    "file": "themes/somnus-red-letter.json",
-    "preview": "screenshots/somnus-red-letter/preview.webp"
+    "file": "themes/t3-red-letter.json",
+    "preview": "screenshots/t3-red-letter/preview.webp"
   },
   {
-    "id": "somnus-newton-cradle",
-    "name": "Somnus · Newton Cradle",
+    "id": "t3-newton-cradle",
+    "name": "T3 Themes · Newton Cradle",
     "group": "Kinetic",
     "appearance": "dark",
     "about": "Five steel spheres trade momentum across a desk, with a circular pendulum study overhead.",
-    "file": "themes/somnus-newton-cradle.json",
-    "preview": "screenshots/somnus-newton-cradle/preview.webp"
+    "file": "themes/t3-newton-cradle.json",
+    "preview": "screenshots/t3-newton-cradle/preview.webp"
   },
   {
-    "id": "somnus-sandglass",
-    "name": "Somnus · Sandglass",
+    "id": "t3-sandglass",
+    "name": "T3 Themes · Sandglass",
     "group": "Kinetic",
     "appearance": "light",
     "about": "Amber sand flows through a glass neck into the lower bulb.",
-    "file": "themes/somnus-sandglass.json",
-    "preview": "screenshots/somnus-sandglass/preview.webp"
+    "file": "themes/t3-sandglass.json",
+    "preview": "screenshots/t3-sandglass/preview.webp"
   },
   {
-    "id": "somnus-cantilever",
-    "name": "Somnus · Cantilever",
+    "id": "t3-cantilever",
+    "name": "T3 Themes · Cantilever",
     "group": "Kinetic",
     "appearance": "light",
     "about": "A wire mobile balances painted discs and crescents against a quiet wall.",
-    "file": "themes/somnus-cantilever.json",
-    "preview": "screenshots/somnus-cantilever/preview.webp"
+    "file": "themes/t3-cantilever.json",
+    "preview": "screenshots/t3-cantilever/preview.webp"
   },
   {
-    "id": "somnus-marble-run",
-    "name": "Somnus · Marble Run",
+    "id": "t3-marble-run",
+    "name": "T3 Themes · Marble Run",
     "group": "Kinetic",
     "appearance": "dark",
     "about": "Glass marbles roll down two wooden tracks and circle back in a lift.",
-    "file": "themes/somnus-marble-run.json",
-    "preview": "screenshots/somnus-marble-run/preview.webp"
+    "file": "themes/t3-marble-run.json",
+    "preview": "screenshots/t3-marble-run/preview.webp"
   },
   {
-    "id": "somnus-pinwheel",
-    "name": "Somnus · Pinwheel",
+    "id": "t3-pinwheel",
+    "name": "T3 Themes · Pinwheel",
     "group": "Kinetic",
     "appearance": "light",
     "about": "Three folded pinwheels catch a breeze over a patchwork field.",
-    "file": "themes/somnus-pinwheel.json",
-    "preview": "screenshots/somnus-pinwheel/preview.webp"
+    "file": "themes/t3-pinwheel.json",
+    "preview": "screenshots/t3-pinwheel/preview.webp"
   },
   {
-    "id": "somnus-punch-card",
-    "name": "Somnus · Punch Card",
+    "id": "t3-punch-card",
+    "name": "T3 Themes · Punch Card",
     "group": "Kinetic",
     "appearance": "light",
     "about": "A punched paper tape runs over sprockets and through a brass reader.",
-    "file": "themes/somnus-punch-card.json",
-    "preview": "screenshots/somnus-punch-card/preview.webp"
+    "file": "themes/t3-punch-card.json",
+    "preview": "screenshots/t3-punch-card/preview.webp"
   },
   {
-    "id": "somnus-crankshaft",
-    "name": "Somnus · Crankshaft",
+    "id": "t3-crankshaft",
+    "name": "T3 Themes · Crankshaft",
     "group": "Kinetic",
     "appearance": "dark",
     "about": "A flywheel turns a slider crank in a blue engineering drawing.",
-    "file": "themes/somnus-crankshaft.json",
-    "preview": "screenshots/somnus-crankshaft/preview.webp"
+    "file": "themes/t3-crankshaft.json",
+    "preview": "screenshots/t3-crankshaft/preview.webp"
   },
   {
-    "id": "somnus-millpond",
-    "name": "Somnus · Millpond",
+    "id": "t3-millpond",
+    "name": "T3 Themes · Millpond",
     "group": "Kinetic",
     "appearance": "dark",
     "about": "Water spills past the paddles of a wooden wheel beside a little mill.",
-    "file": "themes/somnus-millpond.json",
-    "preview": "screenshots/somnus-millpond/preview.webp"
+    "file": "themes/t3-millpond.json",
+    "preview": "screenshots/t3-millpond/preview.webp"
   },
   {
-    "id": "somnus-insomnia",
-    "name": "Somnus · Insomnia",
+    "id": "t3-torii",
+    "name": "T3 Themes · Torii",
+    "group": "Postcards",
+    "appearance": "dark",
+    "about": "Vermilion gate above a mountain lake.",
+    "file": "themes/t3-torii.json",
+    "preview": "screenshots/t3-torii/preview.webp"
+  },
+  {
+    "id": "t3-high-desert",
+    "name": "T3 Themes · High Desert",
+    "group": "Postcards",
+    "appearance": "light",
+    "about": "A saguaro beneath the sandstone mesas.",
+    "file": "themes/t3-high-desert.json",
+    "preview": "screenshots/t3-high-desert/preview.webp"
+  },
+  {
+    "id": "t3-north-star",
+    "name": "T3 Themes · North Star",
+    "group": "Postcards",
+    "appearance": "dark",
+    "about": "A cabin in a snow valley.",
+    "file": "themes/t3-north-star.json",
+    "preview": "screenshots/t3-north-star/preview.webp"
+  },
+  {
+    "id": "t3-bell-tower",
+    "name": "T3 Themes · Bell Tower",
+    "group": "Postcards",
+    "appearance": "dark",
+    "about": "An Italian campanile among ochre ridgelines.",
+    "file": "themes/t3-bell-tower.json",
+    "preview": "screenshots/t3-bell-tower/preview.webp"
+  },
+  {
+    "id": "t3-tea-terraces",
+    "name": "T3 Themes · Tea Terraces",
+    "group": "Postcards",
+    "appearance": "light",
+    "about": "A hilltop pavilion over green terraces.",
+    "file": "themes/t3-tea-terraces.json",
+    "preview": "screenshots/t3-tea-terraces/preview.webp"
+  },
+  {
+    "id": "t3-salt-flats",
+    "name": "T3 Themes · Salt Flats",
+    "group": "Postcards",
+    "appearance": "dark",
+    "about": "Three white sails in a high blue basin.",
+    "file": "themes/t3-salt-flats.json",
+    "preview": "screenshots/t3-salt-flats/preview.webp"
+  },
+  {
+    "id": "t3-wind-country",
+    "name": "T3 Themes · Wind Country",
+    "group": "Postcards",
+    "appearance": "dark",
+    "about": "A windmill turns above the fields.",
+    "file": "themes/t3-wind-country.json",
+    "preview": "screenshots/t3-wind-country/preview.webp"
+  },
+  {
+    "id": "t3-red-planet",
+    "name": "T3 Themes · Red Planet",
+    "group": "Postcards",
+    "appearance": "light",
+    "about": "A listening station on a distant ridge.",
+    "file": "themes/t3-red-planet.json",
+    "preview": "screenshots/t3-red-planet/preview.webp"
+  },
+  {
+    "id": "t3-moon-jelly",
+    "name": "T3 Themes · Moon Jelly",
+    "group": "Pelagic",
+    "appearance": "dark",
+    "about": "A lilac jellyfish with silk tentacles.",
+    "file": "themes/t3-moon-jelly.json",
+    "preview": "screenshots/t3-moon-jelly/preview.webp"
+  },
+  {
+    "id": "t3-manta",
+    "name": "T3 Themes · Manta",
+    "group": "Pelagic",
+    "appearance": "light",
+    "about": "A pale ray gliding on broad wings.",
+    "file": "themes/t3-manta.json",
+    "preview": "screenshots/t3-manta/preview.webp"
+  },
+  {
+    "id": "t3-nautical-mile",
+    "name": "T3 Themes · Nautical Mile",
+    "group": "Pelagic",
+    "appearance": "dark",
+    "about": "A shoal of golden reef fish.",
+    "file": "themes/t3-nautical-mile.json",
+    "preview": "screenshots/t3-nautical-mile/preview.webp"
+  },
+  {
+    "id": "t3-sea-turtle",
+    "name": "T3 Themes · Sea Turtle",
+    "group": "Pelagic",
+    "appearance": "dark",
+    "about": "A green turtle in a garden of kelp.",
+    "file": "themes/t3-sea-turtle.json",
+    "preview": "screenshots/t3-sea-turtle/preview.webp"
+  },
+  {
+    "id": "t3-lionfish",
+    "name": "T3 Themes · Lionfish",
+    "group": "Pelagic",
+    "appearance": "light",
+    "about": "Striped fins and coral spines.",
+    "file": "themes/t3-lionfish.json",
+    "preview": "screenshots/t3-lionfish/preview.webp"
+  },
+  {
+    "id": "t3-sea-star",
+    "name": "T3 Themes · Sea Star",
+    "group": "Pelagic",
+    "appearance": "dark",
+    "about": "A five armed star patterned with pearls.",
+    "file": "themes/t3-sea-star.json",
+    "preview": "screenshots/t3-sea-star/preview.webp"
+  },
+  {
+    "id": "t3-blue-whale",
+    "name": "T3 Themes · Blue Whale",
+    "group": "Pelagic",
+    "appearance": "dark",
+    "about": "A blue whale and its calf.",
+    "file": "themes/t3-blue-whale.json",
+    "preview": "screenshots/t3-blue-whale/preview.webp"
+  },
+  {
+    "id": "t3-sea-dragon",
+    "name": "T3 Themes · Sea Dragon",
+    "group": "Pelagic",
+    "appearance": "light",
+    "about": "A curled seahorse among ribbons of eelgrass.",
+    "file": "themes/t3-sea-dragon.json",
+    "preview": "screenshots/t3-sea-dragon/preview.webp"
+  },
+  {
+    "id": "t3-parallax",
+    "name": "T3 Themes · Parallax",
+    "group": "Optics",
+    "appearance": "dark",
+    "about": "Overlapping rings drift in and out of phase.",
+    "file": "themes/t3-parallax.json",
+    "preview": "screenshots/t3-parallax/preview.webp"
+  },
+  {
+    "id": "t3-diffraction",
+    "name": "T3 Themes · Diffraction",
+    "group": "Optics",
+    "appearance": "light",
+    "about": "Rays of light through an offset aperture.",
+    "file": "themes/t3-diffraction.json",
+    "preview": "screenshots/t3-diffraction/preview.webp"
+  },
+  {
+    "id": "t3-ripple-tank",
+    "name": "T3 Themes · Ripple Tank",
+    "group": "Optics",
+    "appearance": "dark",
+    "about": "Two sources send waves across a pool.",
+    "file": "themes/t3-ripple-tank.json",
+    "preview": "screenshots/t3-ripple-tank/preview.webp"
+  },
+  {
+    "id": "t3-vortex",
+    "name": "T3 Themes · Vortex",
+    "group": "Optics",
+    "appearance": "dark",
+    "about": "A spiral of folded squares.",
+    "file": "themes/t3-vortex.json",
+    "preview": "screenshots/t3-vortex/preview.webp"
+  },
+  {
+    "id": "t3-chromatic",
+    "name": "T3 Themes · Chromatic",
+    "group": "Optics",
+    "appearance": "light",
+    "about": "Three transparent filters overlap.",
+    "file": "themes/t3-chromatic.json",
+    "preview": "screenshots/t3-chromatic/preview.webp"
+  },
+  {
+    "id": "t3-sun-dial",
+    "name": "T3 Themes · Sun Dial",
+    "group": "Optics",
+    "appearance": "dark",
+    "about": "A striped disc against horizontal shadows.",
+    "file": "themes/t3-sun-dial.json",
+    "preview": "screenshots/t3-sun-dial/preview.webp"
+  },
+  {
+    "id": "t3-fresnel",
+    "name": "T3 Themes · Fresnel",
+    "group": "Optics",
+    "appearance": "dark",
+    "about": "A stepped lens focuses on a single point.",
+    "file": "themes/t3-fresnel.json",
+    "preview": "screenshots/t3-fresnel/preview.webp"
+  },
+  {
+    "id": "t3-strobe-print",
+    "name": "T3 Themes · Strobe Print",
+    "group": "Optics",
+    "appearance": "light",
+    "about": "A slow twist in a stack of coloured bars.",
+    "file": "themes/t3-strobe-print.json",
+    "preview": "screenshots/t3-strobe-print/preview.webp"
+  },
+  {
+    "id": "t3-insomnia",
+    "name": "T3 Themes · Insomnia",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "The original: violet dusk over blue-black.",
-    "file": "themes/somnus-insomnia.json",
-    "preview": "screenshots/somnus-insomnia/preview.webp"
+    "file": "themes/t3-insomnia.json",
+    "preview": "screenshots/t3-insomnia/preview.webp"
   },
   {
-    "id": "somnus-insomnia-dune",
-    "name": "Somnus · Insomnia Dune",
+    "id": "t3-insomnia-dune",
+    "name": "T3 Themes · Insomnia Dune",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "Warm stars over a desert horizon, dusty rose; a sun over the dunes by day.",
-    "file": "themes/somnus-insomnia-dune.json",
-    "preview": "screenshots/somnus-insomnia-dune/preview.webp"
+    "file": "themes/t3-insomnia-dune.json",
+    "preview": "screenshots/t3-insomnia-dune/preview.webp"
   },
   {
-    "id": "somnus-insomnia-ember",
-    "name": "Somnus · Insomnia Ember",
+    "id": "t3-insomnia-ember",
+    "name": "T3 Themes · Insomnia Ember",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "A campfire night: warm stars and an ember-orange glow.",
-    "file": "themes/somnus-insomnia-ember.json",
-    "preview": "screenshots/somnus-insomnia-ember/preview.webp"
+    "file": "themes/t3-insomnia-ember.json",
+    "preview": "screenshots/t3-insomnia-ember/preview.webp"
   },
   {
-    "id": "somnus-insomnia-deep-sea",
-    "name": "Somnus · Insomnia Deep Sea",
+    "id": "t3-insomnia-deep-sea",
+    "name": "T3 Themes · Insomnia Deep Sea",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "The sky seen from under water: ocean blue on abyssal blue.",
-    "file": "themes/somnus-insomnia-deep-sea.json",
-    "preview": "screenshots/somnus-insomnia-deep-sea/preview.webp"
+    "file": "themes/t3-insomnia-deep-sea.json",
+    "preview": "screenshots/t3-insomnia-deep-sea/preview.webp"
   },
   {
-    "id": "somnus-insomnia-pine",
-    "name": "Somnus · Insomnia Pine",
+    "id": "t3-insomnia-pine",
+    "name": "T3 Themes · Insomnia Pine",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "A clearing at night: sage green on dark fir.",
-    "file": "themes/somnus-insomnia-pine.json",
-    "preview": "screenshots/somnus-insomnia-pine/preview.webp"
+    "file": "themes/t3-insomnia-pine.json",
+    "preview": "screenshots/t3-insomnia-pine/preview.webp"
   },
   {
-    "id": "somnus-insomnia-plum",
-    "name": "Somnus · Insomnia Plum",
+    "id": "t3-insomnia-plum",
+    "name": "T3 Themes · Insomnia Plum",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "Late and purple: violet turning pink.",
-    "file": "themes/somnus-insomnia-plum.json",
-    "preview": "screenshots/somnus-insomnia-plum/preview.webp"
+    "file": "themes/t3-insomnia-plum.json",
+    "preview": "screenshots/t3-insomnia-plum/preview.webp"
   },
   {
-    "id": "somnus-insomnia-aurora",
-    "name": "Somnus · Insomnia Aurora",
+    "id": "t3-insomnia-aurora",
+    "name": "T3 Themes · Insomnia Aurora",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "A polar night: bright cyan in the sky.",
-    "file": "themes/somnus-insomnia-aurora.json",
-    "preview": "screenshots/somnus-insomnia-aurora/preview.webp"
+    "file": "themes/t3-insomnia-aurora.json",
+    "preview": "screenshots/t3-insomnia-aurora/preview.webp"
   },
   {
-    "id": "somnus-insomnia-sunset",
-    "name": "Somnus · Insomnia Sunset",
+    "id": "t3-insomnia-sunset",
+    "name": "T3 Themes · Insomnia Sunset",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "The magenta afterglow, just before the stars.",
-    "file": "themes/somnus-insomnia-sunset.json",
-    "preview": "screenshots/somnus-insomnia-sunset/preview.webp"
+    "file": "themes/t3-insomnia-sunset.json",
+    "preview": "screenshots/t3-insomnia-sunset/preview.webp"
   },
   {
-    "id": "somnus-insomnia-amber",
-    "name": "Somnus · Insomnia Amber",
+    "id": "t3-insomnia-amber",
+    "name": "T3 Themes · Insomnia Amber",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "Lamplight: amber on blue-black.",
-    "file": "themes/somnus-insomnia-amber.json",
-    "preview": "screenshots/somnus-insomnia-amber/preview.webp"
+    "file": "themes/t3-insomnia-amber.json",
+    "preview": "screenshots/t3-insomnia-amber/preview.webp"
   },
   {
-    "id": "somnus-insomnia-lagoon",
-    "name": "Somnus · Insomnia Lagoon",
+    "id": "t3-insomnia-lagoon",
+    "name": "T3 Themes · Insomnia Lagoon",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "Teal water under the stars.",
-    "file": "themes/somnus-insomnia-lagoon.json",
-    "preview": "screenshots/somnus-insomnia-lagoon/preview.webp"
+    "file": "themes/t3-insomnia-lagoon.json",
+    "preview": "screenshots/t3-insomnia-lagoon/preview.webp"
   },
   {
-    "id": "somnus-insomnia-graphite",
-    "name": "Somnus · Insomnia Graphite",
+    "id": "t3-insomnia-graphite",
+    "name": "T3 Themes · Insomnia Graphite",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "No colour at all: starlight on graphite.",
-    "file": "themes/somnus-insomnia-graphite.json",
-    "preview": "screenshots/somnus-insomnia-graphite/preview.webp"
+    "file": "themes/t3-insomnia-graphite.json",
+    "preview": "screenshots/t3-insomnia-graphite/preview.webp"
   },
   {
-    "id": "somnus-insomnia-high-contrast",
-    "name": "Somnus · Insomnia High Contrast",
+    "id": "t3-insomnia-high-contrast",
+    "name": "T3 Themes · Insomnia High Contrast",
     "group": "Insomnia",
     "appearance": "dark",
     "about": "Insomnia with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-insomnia-high-contrast.json",
-    "preview": "screenshots/somnus-insomnia-high-contrast/preview.webp"
+    "file": "themes/t3-insomnia-high-contrast.json",
+    "preview": "screenshots/t3-insomnia-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-nocturne",
-    "name": "Somnus · Nocturne",
+    "id": "t3-nocturne",
+    "name": "T3 Themes · Nocturne",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Cyan and periwinkle curtains over midnight blue.",
-    "file": "themes/somnus-nocturne.json",
-    "preview": "screenshots/somnus-nocturne/preview.webp"
+    "file": "themes/t3-nocturne.json",
+    "preview": "screenshots/t3-nocturne/preview.webp"
   },
   {
-    "id": "somnus-nocturne-cobalt",
-    "name": "Somnus · Nocturne Cobalt",
+    "id": "t3-nocturne-cobalt",
+    "name": "T3 Themes · Nocturne Cobalt",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "A deeper blue aurora, violet at its edge.",
-    "file": "themes/somnus-nocturne-cobalt.json",
-    "preview": "screenshots/somnus-nocturne-cobalt/preview.webp"
+    "file": "themes/t3-nocturne-cobalt.json",
+    "preview": "screenshots/t3-nocturne-cobalt/preview.webp"
   },
   {
-    "id": "somnus-nocturne-prism",
-    "name": "Somnus · Nocturne Prism",
+    "id": "t3-nocturne-prism",
+    "name": "T3 Themes · Nocturne Prism",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Violet curtains turning pink, over plum.",
-    "file": "themes/somnus-nocturne-prism.json",
-    "preview": "screenshots/somnus-nocturne-prism/preview.webp"
+    "file": "themes/t3-nocturne-prism.json",
+    "preview": "screenshots/t3-nocturne-prism/preview.webp"
   },
   {
-    "id": "somnus-nocturne-rose",
-    "name": "Somnus · Nocturne Rose",
+    "id": "t3-nocturne-rose",
+    "name": "T3 Themes · Nocturne Rose",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "A dusty pink aurora, rare and soft.",
-    "file": "themes/somnus-nocturne-rose.json",
-    "preview": "screenshots/somnus-nocturne-rose/preview.webp"
+    "file": "themes/t3-nocturne-rose.json",
+    "preview": "screenshots/t3-nocturne-rose/preview.webp"
   },
   {
-    "id": "somnus-nocturne-deep-sea",
-    "name": "Somnus · Nocturne Deep Sea",
+    "id": "t3-nocturne-deep-sea",
+    "name": "T3 Themes · Nocturne Deep Sea",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Bioluminescence rather than sky.",
-    "file": "themes/somnus-nocturne-deep-sea.json",
-    "preview": "screenshots/somnus-nocturne-deep-sea/preview.webp"
+    "file": "themes/t3-nocturne-deep-sea.json",
+    "preview": "screenshots/t3-nocturne-deep-sea/preview.webp"
   },
   {
-    "id": "somnus-nocturne-holo",
-    "name": "Somnus · Nocturne Holo",
+    "id": "t3-nocturne-holo",
+    "name": "T3 Themes · Nocturne Holo",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Periwinkle into orchid, like an oil film.",
-    "file": "themes/somnus-nocturne-holo.json",
-    "preview": "screenshots/somnus-nocturne-holo/preview.webp"
+    "file": "themes/t3-nocturne-holo.json",
+    "preview": "screenshots/t3-nocturne-holo/preview.webp"
   },
   {
-    "id": "somnus-nocturne-sunset",
-    "name": "Somnus · Nocturne Sunset",
+    "id": "t3-nocturne-sunset",
+    "name": "T3 Themes · Nocturne Sunset",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Magenta curtains.",
-    "file": "themes/somnus-nocturne-sunset.json",
-    "preview": "screenshots/somnus-nocturne-sunset/preview.webp"
+    "file": "themes/t3-nocturne-sunset.json",
+    "preview": "screenshots/t3-nocturne-sunset/preview.webp"
   },
   {
-    "id": "somnus-nocturne-mint",
-    "name": "Somnus · Nocturne Mint",
+    "id": "t3-nocturne-mint",
+    "name": "T3 Themes · Nocturne Mint",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Green curtains, as the aurora mostly is.",
-    "file": "themes/somnus-nocturne-mint.json",
-    "preview": "screenshots/somnus-nocturne-mint/preview.webp"
+    "file": "themes/t3-nocturne-mint.json",
+    "preview": "screenshots/t3-nocturne-mint/preview.webp"
   },
   {
-    "id": "somnus-nocturne-orchid",
-    "name": "Somnus · Nocturne Orchid",
+    "id": "t3-nocturne-orchid",
+    "name": "T3 Themes · Nocturne Orchid",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Orchid curtains.",
-    "file": "themes/somnus-nocturne-orchid.json",
-    "preview": "screenshots/somnus-nocturne-orchid/preview.webp"
+    "file": "themes/t3-nocturne-orchid.json",
+    "preview": "screenshots/t3-nocturne-orchid/preview.webp"
   },
   {
-    "id": "somnus-nocturne-neon",
-    "name": "Somnus · Nocturne Neon",
+    "id": "t3-nocturne-neon",
+    "name": "T3 Themes · Nocturne Neon",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Electric cyan curtains.",
-    "file": "themes/somnus-nocturne-neon.json",
-    "preview": "screenshots/somnus-nocturne-neon/preview.webp"
+    "file": "themes/t3-nocturne-neon.json",
+    "preview": "screenshots/t3-nocturne-neon/preview.webp"
   },
   {
-    "id": "somnus-nocturne-high-contrast",
-    "name": "Somnus · Nocturne High Contrast",
+    "id": "t3-nocturne-high-contrast",
+    "name": "T3 Themes · Nocturne High Contrast",
     "group": "Nocturne",
     "appearance": "dark",
     "about": "Nocturne with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-nocturne-high-contrast.json",
-    "preview": "screenshots/somnus-nocturne-high-contrast/preview.webp"
+    "file": "themes/t3-nocturne-high-contrast.json",
+    "preview": "screenshots/t3-nocturne-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-obsidian",
-    "name": "Somnus · Obsidian",
+    "id": "t3-obsidian",
+    "name": "T3 Themes · Obsidian",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Sage-green light on black glass.",
-    "file": "themes/somnus-obsidian.json",
-    "preview": "screenshots/somnus-obsidian/preview.webp"
+    "file": "themes/t3-obsidian.json",
+    "preview": "screenshots/t3-obsidian/preview.webp"
   },
   {
-    "id": "somnus-obsidian-cobalt",
-    "name": "Somnus · Obsidian Cobalt",
+    "id": "t3-obsidian-cobalt",
+    "name": "T3 Themes · Obsidian Cobalt",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Electric blue edges.",
-    "file": "themes/somnus-obsidian-cobalt.json",
-    "preview": "screenshots/somnus-obsidian-cobalt/preview.webp"
+    "file": "themes/t3-obsidian-cobalt.json",
+    "preview": "screenshots/t3-obsidian-cobalt/preview.webp"
   },
   {
-    "id": "somnus-obsidian-ember",
-    "name": "Somnus · Obsidian Ember",
+    "id": "t3-obsidian-ember",
+    "name": "T3 Themes · Obsidian Ember",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Volcanic glass: ember light in red-black rock.",
-    "file": "themes/somnus-obsidian-ember.json",
-    "preview": "screenshots/somnus-obsidian-ember/preview.webp"
+    "file": "themes/t3-obsidian-ember.json",
+    "preview": "screenshots/t3-obsidian-ember/preview.webp"
   },
   {
-    "id": "somnus-obsidian-slate",
-    "name": "Somnus · Obsidian Slate",
+    "id": "t3-obsidian-slate",
+    "name": "T3 Themes · Obsidian Slate",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Cool and quiet, sky blue on slate.",
-    "file": "themes/somnus-obsidian-slate.json",
-    "preview": "screenshots/somnus-obsidian-slate/preview.webp"
+    "file": "themes/t3-obsidian-slate.json",
+    "preview": "screenshots/t3-obsidian-slate/preview.webp"
   },
   {
-    "id": "somnus-obsidian-holo",
-    "name": "Somnus · Obsidian Holo",
+    "id": "t3-obsidian-holo",
+    "name": "T3 Themes · Obsidian Holo",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Oil-slick edges: periwinkle into orchid.",
-    "file": "themes/somnus-obsidian-holo.json",
-    "preview": "screenshots/somnus-obsidian-holo/preview.webp"
+    "file": "themes/t3-obsidian-holo.json",
+    "preview": "screenshots/t3-obsidian-holo/preview.webp"
   },
   {
-    "id": "somnus-obsidian-sunset",
-    "name": "Somnus · Obsidian Sunset",
+    "id": "t3-obsidian-sunset",
+    "name": "T3 Themes · Obsidian Sunset",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Magenta edges.",
-    "file": "themes/somnus-obsidian-sunset.json",
-    "preview": "screenshots/somnus-obsidian-sunset/preview.webp"
+    "file": "themes/t3-obsidian-sunset.json",
+    "preview": "screenshots/t3-obsidian-sunset/preview.webp"
   },
   {
-    "id": "somnus-obsidian-ruby",
-    "name": "Somnus · Obsidian Ruby",
+    "id": "t3-obsidian-ruby",
+    "name": "T3 Themes · Obsidian Ruby",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Red edges.",
-    "file": "themes/somnus-obsidian-ruby.json",
-    "preview": "screenshots/somnus-obsidian-ruby/preview.webp"
+    "file": "themes/t3-obsidian-ruby.json",
+    "preview": "screenshots/t3-obsidian-ruby/preview.webp"
   },
   {
-    "id": "somnus-obsidian-citrine",
-    "name": "Somnus · Obsidian Citrine",
+    "id": "t3-obsidian-citrine",
+    "name": "T3 Themes · Obsidian Citrine",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Yellow edges.",
-    "file": "themes/somnus-obsidian-citrine.json",
-    "preview": "screenshots/somnus-obsidian-citrine/preview.webp"
+    "file": "themes/t3-obsidian-citrine.json",
+    "preview": "screenshots/t3-obsidian-citrine/preview.webp"
   },
   {
-    "id": "somnus-obsidian-mint",
-    "name": "Somnus · Obsidian Mint",
+    "id": "t3-obsidian-mint",
+    "name": "T3 Themes · Obsidian Mint",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Green edges.",
-    "file": "themes/somnus-obsidian-mint.json",
-    "preview": "screenshots/somnus-obsidian-mint/preview.webp"
+    "file": "themes/t3-obsidian-mint.json",
+    "preview": "screenshots/t3-obsidian-mint/preview.webp"
   },
   {
-    "id": "somnus-obsidian-high-contrast",
-    "name": "Somnus · Obsidian High Contrast",
+    "id": "t3-obsidian-high-contrast",
+    "name": "T3 Themes · Obsidian High Contrast",
     "group": "Obsidian",
     "appearance": "dark",
     "about": "Obsidian with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-obsidian-high-contrast.json",
-    "preview": "screenshots/somnus-obsidian-high-contrast/preview.webp"
+    "file": "themes/t3-obsidian-high-contrast.json",
+    "preview": "screenshots/t3-obsidian-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-carbon",
-    "name": "Somnus · Carbon",
+    "id": "t3-carbon",
+    "name": "T3 Themes · Carbon",
     "group": "Carbon",
     "appearance": "dark",
     "about": "Black, white, and nothing else.",
-    "file": "themes/somnus-carbon.json",
-    "preview": "screenshots/somnus-carbon/preview.webp"
+    "file": "themes/t3-carbon.json",
+    "preview": "screenshots/t3-carbon/preview.webp"
   },
   {
-    "id": "somnus-carbon-cobalt",
-    "name": "Somnus · Carbon Cobalt",
+    "id": "t3-carbon-cobalt",
+    "name": "T3 Themes · Carbon Cobalt",
     "group": "Carbon",
     "appearance": "dark",
     "about": "One blue wire.",
-    "file": "themes/somnus-carbon-cobalt.json",
-    "preview": "screenshots/somnus-carbon-cobalt/preview.webp"
+    "file": "themes/t3-carbon-cobalt.json",
+    "preview": "screenshots/t3-carbon-cobalt/preview.webp"
   },
   {
-    "id": "somnus-carbon-magenta",
-    "name": "Somnus · Carbon Magenta",
+    "id": "t3-carbon-magenta",
+    "name": "T3 Themes · Carbon Magenta",
     "group": "Carbon",
     "appearance": "dark",
     "about": "One magenta wire.",
-    "file": "themes/somnus-carbon-magenta.json",
-    "preview": "screenshots/somnus-carbon-magenta/preview.webp"
+    "file": "themes/t3-carbon-magenta.json",
+    "preview": "screenshots/t3-carbon-magenta/preview.webp"
   },
   {
-    "id": "somnus-carbon-sage",
-    "name": "Somnus · Carbon Sage",
+    "id": "t3-carbon-sage",
+    "name": "T3 Themes · Carbon Sage",
     "group": "Carbon",
     "appearance": "dark",
     "about": "One green wire.",
-    "file": "themes/somnus-carbon-sage.json",
-    "preview": "screenshots/somnus-carbon-sage/preview.webp"
+    "file": "themes/t3-carbon-sage.json",
+    "preview": "screenshots/t3-carbon-sage/preview.webp"
   },
   {
-    "id": "somnus-carbon-phosphor",
-    "name": "Somnus · Carbon Phosphor",
+    "id": "t3-carbon-phosphor",
+    "name": "T3 Themes · Carbon Phosphor",
     "group": "Carbon",
     "appearance": "dark",
     "about": "A green-screen terminal.",
-    "file": "themes/somnus-carbon-phosphor.json",
-    "preview": "screenshots/somnus-carbon-phosphor/preview.webp"
+    "file": "themes/t3-carbon-phosphor.json",
+    "preview": "screenshots/t3-carbon-phosphor/preview.webp"
   },
   {
-    "id": "somnus-carbon-amber",
-    "name": "Somnus · Carbon Amber",
+    "id": "t3-carbon-amber",
+    "name": "T3 Themes · Carbon Amber",
     "group": "Carbon",
     "appearance": "dark",
     "about": "An amber monitor.",
-    "file": "themes/somnus-carbon-amber.json",
-    "preview": "screenshots/somnus-carbon-amber/preview.webp"
+    "file": "themes/t3-carbon-amber.json",
+    "preview": "screenshots/t3-carbon-amber/preview.webp"
   },
   {
-    "id": "somnus-carbon-ruby",
-    "name": "Somnus · Carbon Ruby",
+    "id": "t3-carbon-ruby",
+    "name": "T3 Themes · Carbon Ruby",
     "group": "Carbon",
     "appearance": "dark",
     "about": "One red wire.",
-    "file": "themes/somnus-carbon-ruby.json",
-    "preview": "screenshots/somnus-carbon-ruby/preview.webp"
+    "file": "themes/t3-carbon-ruby.json",
+    "preview": "screenshots/t3-carbon-ruby/preview.webp"
   },
   {
-    "id": "somnus-carbon-high-contrast",
-    "name": "Somnus · Carbon High Contrast",
+    "id": "t3-carbon-high-contrast",
+    "name": "T3 Themes · Carbon High Contrast",
     "group": "Carbon",
     "appearance": "dark",
     "about": "Carbon with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-carbon-high-contrast.json",
-    "preview": "screenshots/somnus-carbon-high-contrast/preview.webp"
+    "file": "themes/t3-carbon-high-contrast.json",
+    "preview": "screenshots/t3-carbon-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-vellum",
-    "name": "Somnus · Vellum",
+    "id": "t3-vellum",
+    "name": "T3 Themes · Vellum",
     "group": "Vellum",
     "appearance": "light",
     "about": "Sepia ink on cream paper.",
-    "file": "themes/somnus-vellum.json",
-    "preview": "screenshots/somnus-vellum/preview.webp"
+    "file": "themes/t3-vellum.json",
+    "preview": "screenshots/t3-vellum/preview.webp"
   },
   {
-    "id": "somnus-vellum-rose",
-    "name": "Somnus · Vellum Rose",
+    "id": "t3-vellum-rose",
+    "name": "T3 Themes · Vellum Rose",
     "group": "Vellum",
     "appearance": "light",
     "about": "Madder rose ink.",
-    "file": "themes/somnus-vellum-rose.json",
-    "preview": "screenshots/somnus-vellum-rose/preview.webp"
+    "file": "themes/t3-vellum-rose.json",
+    "preview": "screenshots/t3-vellum-rose/preview.webp"
   },
   {
-    "id": "somnus-vellum-sage",
-    "name": "Somnus · Vellum Sage",
+    "id": "t3-vellum-sage",
+    "name": "T3 Themes · Vellum Sage",
     "group": "Vellum",
     "appearance": "light",
     "about": "Green ink on a cooler sheet.",
-    "file": "themes/somnus-vellum-sage.json",
-    "preview": "screenshots/somnus-vellum-sage/preview.webp"
+    "file": "themes/t3-vellum-sage.json",
+    "preview": "screenshots/t3-vellum-sage/preview.webp"
   },
   {
-    "id": "somnus-vellum-ink",
-    "name": "Somnus · Vellum Ink",
+    "id": "t3-vellum-ink",
+    "name": "T3 Themes · Vellum Ink",
     "group": "Vellum",
     "appearance": "light",
     "about": "Black ink, as written.",
-    "file": "themes/somnus-vellum-ink.json",
-    "preview": "screenshots/somnus-vellum-ink/preview.webp"
+    "file": "themes/t3-vellum-ink.json",
+    "preview": "screenshots/t3-vellum-ink/preview.webp"
   },
   {
-    "id": "somnus-vellum-dusk",
-    "name": "Somnus · Vellum Dusk",
+    "id": "t3-vellum-dusk",
+    "name": "T3 Themes · Vellum Dusk",
     "group": "Vellum",
     "appearance": "light",
     "about": "Violet ink on a lilac sheet.",
-    "file": "themes/somnus-vellum-dusk.json",
-    "preview": "screenshots/somnus-vellum-dusk/preview.webp"
+    "file": "themes/t3-vellum-dusk.json",
+    "preview": "screenshots/t3-vellum-dusk/preview.webp"
   },
   {
-    "id": "somnus-vellum-cinnabar",
-    "name": "Somnus · Vellum Cinnabar",
+    "id": "t3-vellum-cinnabar",
+    "name": "T3 Themes · Vellum Cinnabar",
     "group": "Vellum",
     "appearance": "light",
     "about": "Red ink, as for corrections.",
-    "file": "themes/somnus-vellum-cinnabar.json",
-    "preview": "screenshots/somnus-vellum-cinnabar/preview.webp"
+    "file": "themes/t3-vellum-cinnabar.json",
+    "preview": "screenshots/t3-vellum-cinnabar/preview.webp"
   },
   {
-    "id": "somnus-vellum-indigo",
-    "name": "Somnus · Vellum Indigo",
+    "id": "t3-vellum-indigo",
+    "name": "T3 Themes · Vellum Indigo",
     "group": "Vellum",
     "appearance": "light",
     "about": "Indigo ink.",
-    "file": "themes/somnus-vellum-indigo.json",
-    "preview": "screenshots/somnus-vellum-indigo/preview.webp"
+    "file": "themes/t3-vellum-indigo.json",
+    "preview": "screenshots/t3-vellum-indigo/preview.webp"
   },
   {
-    "id": "somnus-vellum-umber",
-    "name": "Somnus · Vellum Umber",
+    "id": "t3-vellum-umber",
+    "name": "T3 Themes · Vellum Umber",
     "group": "Vellum",
     "appearance": "light",
     "about": "Brown ink.",
-    "file": "themes/somnus-vellum-umber.json",
-    "preview": "screenshots/somnus-vellum-umber/preview.webp"
+    "file": "themes/t3-vellum-umber.json",
+    "preview": "screenshots/t3-vellum-umber/preview.webp"
   },
   {
-    "id": "somnus-vellum-high-contrast",
-    "name": "Somnus · Vellum High Contrast",
+    "id": "t3-vellum-high-contrast",
+    "name": "T3 Themes · Vellum High Contrast",
     "group": "Vellum",
     "appearance": "light",
     "about": "Vellum with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-vellum-high-contrast.json",
-    "preview": "screenshots/somnus-vellum-high-contrast/preview.webp"
+    "file": "themes/t3-vellum-high-contrast.json",
+    "preview": "screenshots/t3-vellum-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-porcelain",
-    "name": "Somnus · Porcelain",
+    "id": "t3-porcelain",
+    "name": "T3 Themes · Porcelain",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Cobalt on white, the classic.",
-    "file": "themes/somnus-porcelain.json",
-    "preview": "screenshots/somnus-porcelain/preview.webp"
+    "file": "themes/t3-porcelain.json",
+    "preview": "screenshots/t3-porcelain/preview.webp"
   },
   {
-    "id": "somnus-porcelain-rose",
-    "name": "Somnus · Porcelain Rose",
+    "id": "t3-porcelain-rose",
+    "name": "T3 Themes · Porcelain Rose",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Famille rose.",
-    "file": "themes/somnus-porcelain-rose.json",
-    "preview": "screenshots/somnus-porcelain-rose/preview.webp"
+    "file": "themes/t3-porcelain-rose.json",
+    "preview": "screenshots/t3-porcelain-rose/preview.webp"
   },
   {
-    "id": "somnus-porcelain-celadon",
-    "name": "Somnus · Porcelain Celadon",
+    "id": "t3-porcelain-celadon",
+    "name": "T3 Themes · Porcelain Celadon",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Grey-green celadon glaze.",
-    "file": "themes/somnus-porcelain-celadon.json",
-    "preview": "screenshots/somnus-porcelain-celadon/preview.webp"
+    "file": "themes/t3-porcelain-celadon.json",
+    "preview": "screenshots/t3-porcelain-celadon/preview.webp"
   },
   {
-    "id": "somnus-porcelain-bone",
-    "name": "Somnus · Porcelain Bone",
+    "id": "t3-porcelain-bone",
+    "name": "T3 Themes · Porcelain Bone",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Warm bone china with a sand glaze.",
-    "file": "themes/somnus-porcelain-bone.json",
-    "preview": "screenshots/somnus-porcelain-bone/preview.webp"
+    "file": "themes/t3-porcelain-bone.json",
+    "preview": "screenshots/t3-porcelain-bone/preview.webp"
   },
   {
-    "id": "somnus-porcelain-dusk",
-    "name": "Somnus · Porcelain Dusk",
+    "id": "t3-porcelain-dusk",
+    "name": "T3 Themes · Porcelain Dusk",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Lavender glaze.",
-    "file": "themes/somnus-porcelain-dusk.json",
-    "preview": "screenshots/somnus-porcelain-dusk/preview.webp"
+    "file": "themes/t3-porcelain-dusk.json",
+    "preview": "screenshots/t3-porcelain-dusk/preview.webp"
   },
   {
-    "id": "somnus-porcelain-kintsugi",
-    "name": "Somnus · Porcelain Kintsugi",
+    "id": "t3-porcelain-kintsugi",
+    "name": "T3 Themes · Porcelain Kintsugi",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Gold on warm bone china.",
-    "file": "themes/somnus-porcelain-kintsugi.json",
-    "preview": "screenshots/somnus-porcelain-kintsugi/preview.webp"
+    "file": "themes/t3-porcelain-kintsugi.json",
+    "preview": "screenshots/t3-porcelain-kintsugi/preview.webp"
   },
   {
-    "id": "somnus-porcelain-peony",
-    "name": "Somnus · Porcelain Peony",
+    "id": "t3-porcelain-peony",
+    "name": "T3 Themes · Porcelain Peony",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Peony pink.",
-    "file": "themes/somnus-porcelain-peony.json",
-    "preview": "screenshots/somnus-porcelain-peony/preview.webp"
+    "file": "themes/t3-porcelain-peony.json",
+    "preview": "screenshots/t3-porcelain-peony/preview.webp"
   },
   {
-    "id": "somnus-porcelain-high-contrast",
-    "name": "Somnus · Porcelain High Contrast",
+    "id": "t3-porcelain-high-contrast",
+    "name": "T3 Themes · Porcelain High Contrast",
     "group": "Porcelain",
     "appearance": "light",
     "about": "Porcelain with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-porcelain-high-contrast.json",
-    "preview": "screenshots/somnus-porcelain-high-contrast/preview.webp"
+    "file": "themes/t3-porcelain-high-contrast.json",
+    "preview": "screenshots/t3-porcelain-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-classic",
-    "name": "Somnus · Classic",
+    "id": "t3-classic",
+    "name": "T3 Themes · Classic",
     "group": "Classic",
     "appearance": "dark",
-    "about": "Graphite and stone, as Somnus ships.",
-    "file": "themes/somnus-classic.json",
-    "preview": "screenshots/somnus-classic/preview.webp"
+    "about": "Graphite and stone with fine contour lines.",
+    "file": "themes/t3-classic.json",
+    "preview": "screenshots/t3-classic/preview.webp"
   },
   {
-    "id": "somnus-classic-stone",
-    "name": "Somnus · Classic Stone",
+    "id": "t3-classic-stone",
+    "name": "T3 Themes · Classic Stone",
     "group": "Classic",
     "appearance": "dark",
     "about": "Sandstone: warm greys, a sand accent.",
-    "file": "themes/somnus-classic-stone.json",
-    "preview": "screenshots/somnus-classic-stone/preview.webp"
+    "file": "themes/t3-classic-stone.json",
+    "preview": "screenshots/t3-classic-stone/preview.webp"
   },
   {
-    "id": "somnus-classic-pine",
-    "name": "Somnus · Classic Pine",
+    "id": "t3-classic-pine",
+    "name": "T3 Themes · Classic Pine",
     "group": "Classic",
     "appearance": "dark",
     "about": "A forest survey.",
-    "file": "themes/somnus-classic-pine.json",
-    "preview": "screenshots/somnus-classic-pine/preview.webp"
+    "file": "themes/t3-classic-pine.json",
+    "preview": "screenshots/t3-classic-pine/preview.webp"
   },
   {
-    "id": "somnus-classic-plum",
-    "name": "Somnus · Classic Plum",
+    "id": "t3-classic-plum",
+    "name": "T3 Themes · Classic Plum",
     "group": "Classic",
     "appearance": "dark",
     "about": "Violet over plum-black.",
-    "file": "themes/somnus-classic-plum.json",
-    "preview": "screenshots/somnus-classic-plum/preview.webp"
+    "file": "themes/t3-classic-plum.json",
+    "preview": "screenshots/t3-classic-plum/preview.webp"
   },
   {
-    "id": "somnus-classic-deep-sea",
-    "name": "Somnus · Classic Deep Sea",
+    "id": "t3-classic-deep-sea",
+    "name": "T3 Themes · Classic Deep Sea",
     "group": "Classic",
     "appearance": "dark",
     "about": "A sea chart: depth lines in blue.",
-    "file": "themes/somnus-classic-deep-sea.json",
-    "preview": "screenshots/somnus-classic-deep-sea/preview.webp"
+    "file": "themes/t3-classic-deep-sea.json",
+    "preview": "screenshots/t3-classic-deep-sea/preview.webp"
   },
   {
-    "id": "somnus-classic-ember",
-    "name": "Somnus · Classic Ember",
+    "id": "t3-classic-ember",
+    "name": "T3 Themes · Classic Ember",
     "group": "Classic",
     "appearance": "dark",
     "about": "Cooling lava: ember orange over red-black rock.",
-    "file": "themes/somnus-classic-ember.json",
-    "preview": "screenshots/somnus-classic-ember/preview.webp"
+    "file": "themes/t3-classic-ember.json",
+    "preview": "screenshots/t3-classic-ember/preview.webp"
   },
   {
-    "id": "somnus-classic-moss",
-    "name": "Somnus · Classic Moss",
+    "id": "t3-classic-moss",
+    "name": "T3 Themes · Classic Moss",
     "group": "Classic",
     "appearance": "dark",
     "about": "Moss green on graphite.",
-    "file": "themes/somnus-classic-moss.json",
-    "preview": "screenshots/somnus-classic-moss/preview.webp"
+    "file": "themes/t3-classic-moss.json",
+    "preview": "screenshots/t3-classic-moss/preview.webp"
   },
   {
-    "id": "somnus-classic-clay",
-    "name": "Somnus · Classic Clay",
+    "id": "t3-classic-clay",
+    "name": "T3 Themes · Classic Clay",
     "group": "Classic",
     "appearance": "dark",
     "about": "Terracotta on graphite.",
-    "file": "themes/somnus-classic-clay.json",
-    "preview": "screenshots/somnus-classic-clay/preview.webp"
+    "file": "themes/t3-classic-clay.json",
+    "preview": "screenshots/t3-classic-clay/preview.webp"
   },
   {
-    "id": "somnus-classic-high-contrast",
-    "name": "Somnus · Classic High Contrast",
+    "id": "t3-classic-high-contrast",
+    "name": "T3 Themes · Classic High Contrast",
     "group": "Classic",
     "appearance": "dark",
     "about": "Classic with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-classic-high-contrast.json",
-    "preview": "screenshots/somnus-classic-high-contrast/preview.webp"
+    "file": "themes/t3-classic-high-contrast.json",
+    "preview": "screenshots/t3-classic-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-luminous",
-    "name": "Somnus · Luminous",
+    "id": "t3-luminous",
+    "name": "T3 Themes · Luminous",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Neutral grey, sky-blue light.",
-    "file": "themes/somnus-luminous.json",
-    "preview": "screenshots/somnus-luminous/preview.webp"
+    "file": "themes/t3-luminous.json",
+    "preview": "screenshots/t3-luminous/preview.webp"
   },
   {
-    "id": "somnus-luminous-prism",
-    "name": "Somnus · Luminous Prism",
+    "id": "t3-luminous-prism",
+    "name": "T3 Themes · Luminous Prism",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Violet into pink.",
-    "file": "themes/somnus-luminous-prism.json",
-    "preview": "screenshots/somnus-luminous-prism/preview.webp"
+    "file": "themes/t3-luminous-prism.json",
+    "preview": "screenshots/t3-luminous-prism/preview.webp"
   },
   {
-    "id": "somnus-luminous-sunset",
-    "name": "Somnus · Luminous Sunset",
+    "id": "t3-luminous-sunset",
+    "name": "T3 Themes · Luminous Sunset",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Magenta into coral.",
-    "file": "themes/somnus-luminous-sunset.json",
-    "preview": "screenshots/somnus-luminous-sunset/preview.webp"
+    "file": "themes/t3-luminous-sunset.json",
+    "preview": "screenshots/t3-luminous-sunset/preview.webp"
   },
   {
-    "id": "somnus-luminous-aurora",
-    "name": "Somnus · Luminous Aurora",
+    "id": "t3-luminous-aurora",
+    "name": "T3 Themes · Luminous Aurora",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Cyan into periwinkle.",
-    "file": "themes/somnus-luminous-aurora.json",
-    "preview": "screenshots/somnus-luminous-aurora/preview.webp"
+    "file": "themes/t3-luminous-aurora.json",
+    "preview": "screenshots/t3-luminous-aurora/preview.webp"
   },
   {
-    "id": "somnus-luminous-sol",
-    "name": "Somnus · Luminous Sol",
+    "id": "t3-luminous-sol",
+    "name": "T3 Themes · Luminous Sol",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Gold light.",
-    "file": "themes/somnus-luminous-sol.json",
-    "preview": "screenshots/somnus-luminous-sol/preview.webp"
+    "file": "themes/t3-luminous-sol.json",
+    "preview": "screenshots/t3-luminous-sol/preview.webp"
   },
   {
-    "id": "somnus-luminous-candy",
-    "name": "Somnus · Luminous Candy",
+    "id": "t3-luminous-candy",
+    "name": "T3 Themes · Luminous Candy",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Hot pink light.",
-    "file": "themes/somnus-luminous-candy.json",
-    "preview": "screenshots/somnus-luminous-candy/preview.webp"
+    "file": "themes/t3-luminous-candy.json",
+    "preview": "screenshots/t3-luminous-candy/preview.webp"
   },
   {
-    "id": "somnus-luminous-glacier",
-    "name": "Somnus · Luminous Glacier",
+    "id": "t3-luminous-glacier",
+    "name": "T3 Themes · Luminous Glacier",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Ice light.",
-    "file": "themes/somnus-luminous-glacier.json",
-    "preview": "screenshots/somnus-luminous-glacier/preview.webp"
+    "file": "themes/t3-luminous-glacier.json",
+    "preview": "screenshots/t3-luminous-glacier/preview.webp"
   },
   {
-    "id": "somnus-luminous-high-contrast",
-    "name": "Somnus · Luminous High Contrast",
+    "id": "t3-luminous-high-contrast",
+    "name": "T3 Themes · Luminous High Contrast",
     "group": "Luminous",
     "appearance": "dark",
     "about": "Luminous with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-luminous-high-contrast.json",
-    "preview": "screenshots/somnus-luminous-high-contrast/preview.webp"
+    "file": "themes/t3-luminous-high-contrast.json",
+    "preview": "screenshots/t3-luminous-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-pebble",
-    "name": "Somnus · Pebble",
+    "id": "t3-pebble",
+    "name": "T3 Themes · Pebble",
     "group": "Pebble",
     "appearance": "light",
     "about": "Sage green, the look as designed.",
-    "file": "themes/somnus-pebble.json",
-    "preview": "screenshots/somnus-pebble/preview.webp"
+    "file": "themes/t3-pebble.json",
+    "preview": "screenshots/t3-pebble/preview.webp"
   },
   {
-    "id": "somnus-pebble-rose",
-    "name": "Somnus · Pebble Rose",
+    "id": "t3-pebble-rose",
+    "name": "T3 Themes · Pebble Rose",
     "group": "Pebble",
     "appearance": "light",
     "about": "Rose quartz.",
-    "file": "themes/somnus-pebble-rose.json",
-    "preview": "screenshots/somnus-pebble-rose/preview.webp"
+    "file": "themes/t3-pebble-rose.json",
+    "preview": "screenshots/t3-pebble-rose/preview.webp"
   },
   {
-    "id": "somnus-pebble-sky",
-    "name": "Somnus · Pebble Sky",
+    "id": "t3-pebble-sky",
+    "name": "T3 Themes · Pebble Sky",
     "group": "Pebble",
     "appearance": "light",
     "about": "River stone under blue water.",
-    "file": "themes/somnus-pebble-sky.json",
-    "preview": "screenshots/somnus-pebble-sky/preview.webp"
+    "file": "themes/t3-pebble-sky.json",
+    "preview": "screenshots/t3-pebble-sky/preview.webp"
   },
   {
-    "id": "somnus-pebble-sand",
-    "name": "Somnus · Pebble Sand",
+    "id": "t3-pebble-sand",
+    "name": "T3 Themes · Pebble Sand",
     "group": "Pebble",
     "appearance": "light",
     "about": "A warm beach pebble.",
-    "file": "themes/somnus-pebble-sand.json",
-    "preview": "screenshots/somnus-pebble-sand/preview.webp"
+    "file": "themes/t3-pebble-sand.json",
+    "preview": "screenshots/t3-pebble-sand/preview.webp"
   },
   {
-    "id": "somnus-pebble-fern",
-    "name": "Somnus · Pebble Fern",
+    "id": "t3-pebble-fern",
+    "name": "T3 Themes · Pebble Fern",
     "group": "Pebble",
     "appearance": "light",
     "about": "Fern green.",
-    "file": "themes/somnus-pebble-fern.json",
-    "preview": "screenshots/somnus-pebble-fern/preview.webp"
+    "file": "themes/t3-pebble-fern.json",
+    "preview": "screenshots/t3-pebble-fern/preview.webp"
   },
   {
-    "id": "somnus-pebble-clay",
-    "name": "Somnus · Pebble Clay",
+    "id": "t3-pebble-clay",
+    "name": "T3 Themes · Pebble Clay",
     "group": "Pebble",
     "appearance": "light",
     "about": "A terracotta pebble.",
-    "file": "themes/somnus-pebble-clay.json",
-    "preview": "screenshots/somnus-pebble-clay/preview.webp"
+    "file": "themes/t3-pebble-clay.json",
+    "preview": "screenshots/t3-pebble-clay/preview.webp"
   },
   {
-    "id": "somnus-pebble-tide",
-    "name": "Somnus · Pebble Tide",
+    "id": "t3-pebble-tide",
+    "name": "T3 Themes · Pebble Tide",
     "group": "Pebble",
     "appearance": "light",
     "about": "Tide-pool blue.",
-    "file": "themes/somnus-pebble-tide.json",
-    "preview": "screenshots/somnus-pebble-tide/preview.webp"
+    "file": "themes/t3-pebble-tide.json",
+    "preview": "screenshots/t3-pebble-tide/preview.webp"
   },
   {
-    "id": "somnus-pebble-high-contrast",
-    "name": "Somnus · Pebble High Contrast",
+    "id": "t3-pebble-high-contrast",
+    "name": "T3 Themes · Pebble High Contrast",
     "group": "Pebble",
     "appearance": "light",
     "about": "Pebble with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-pebble-high-contrast.json",
-    "preview": "screenshots/somnus-pebble-high-contrast/preview.webp"
+    "file": "themes/t3-pebble-high-contrast.json",
+    "preview": "screenshots/t3-pebble-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-candor",
-    "name": "Somnus · Candor",
+    "id": "t3-candor",
+    "name": "T3 Themes · Candor",
     "group": "Candor",
     "appearance": "light",
     "about": "Clear blue on white.",
-    "file": "themes/somnus-candor.json",
-    "preview": "screenshots/somnus-candor/preview.webp"
+    "file": "themes/t3-candor.json",
+    "preview": "screenshots/t3-candor/preview.webp"
   },
   {
-    "id": "somnus-candor-forest",
-    "name": "Somnus · Candor Forest",
+    "id": "t3-candor-forest",
+    "name": "T3 Themes · Candor Forest",
     "group": "Candor",
     "appearance": "light",
     "about": "Clear green.",
-    "file": "themes/somnus-candor-forest.json",
-    "preview": "screenshots/somnus-candor-forest/preview.webp"
+    "file": "themes/t3-candor-forest.json",
+    "preview": "screenshots/t3-candor-forest/preview.webp"
   },
   {
-    "id": "somnus-candor-ink",
-    "name": "Somnus · Candor Ink",
+    "id": "t3-candor-ink",
+    "name": "T3 Themes · Candor Ink",
     "group": "Candor",
     "appearance": "light",
     "about": "Black on white, and that is all.",
-    "file": "themes/somnus-candor-ink.json",
-    "preview": "screenshots/somnus-candor-ink/preview.webp"
+    "file": "themes/t3-candor-ink.json",
+    "preview": "screenshots/t3-candor-ink/preview.webp"
   },
   {
-    "id": "somnus-candor-ruby",
-    "name": "Somnus · Candor Ruby",
+    "id": "t3-candor-ruby",
+    "name": "T3 Themes · Candor Ruby",
     "group": "Candor",
     "appearance": "light",
     "about": "Clear red.",
-    "file": "themes/somnus-candor-ruby.json",
-    "preview": "screenshots/somnus-candor-ruby/preview.webp"
+    "file": "themes/t3-candor-ruby.json",
+    "preview": "screenshots/t3-candor-ruby/preview.webp"
   },
   {
-    "id": "somnus-candor-high-contrast",
-    "name": "Somnus · Candor High Contrast",
+    "id": "t3-candor-high-contrast",
+    "name": "T3 Themes · Candor High Contrast",
     "group": "Candor",
     "appearance": "light",
     "about": "Candor with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-candor-high-contrast.json",
-    "preview": "screenshots/somnus-candor-high-contrast/preview.webp"
+    "file": "themes/t3-candor-high-contrast.json",
+    "preview": "screenshots/t3-candor-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-orchard",
-    "name": "Somnus · Orchard",
+    "id": "t3-orchard",
+    "name": "T3 Themes · Orchard",
     "group": "Orchard",
     "appearance": "light",
     "about": "Orchard blue, the look as designed.",
-    "file": "themes/somnus-orchard.json",
-    "preview": "screenshots/somnus-orchard/preview.webp"
+    "file": "themes/t3-orchard.json",
+    "preview": "screenshots/t3-orchard/preview.webp"
   },
   {
-    "id": "somnus-orchard-rose",
-    "name": "Somnus · Orchard Rose",
+    "id": "t3-orchard-rose",
+    "name": "T3 Themes · Orchard Rose",
     "group": "Orchard",
     "appearance": "light",
     "about": "Blossom pink.",
-    "file": "themes/somnus-orchard-rose.json",
-    "preview": "screenshots/somnus-orchard-rose/preview.webp"
+    "file": "themes/t3-orchard-rose.json",
+    "preview": "screenshots/t3-orchard-rose/preview.webp"
   },
   {
-    "id": "somnus-orchard-sage",
-    "name": "Somnus · Orchard Sage",
+    "id": "t3-orchard-sage",
+    "name": "T3 Themes · Orchard Sage",
     "group": "Orchard",
     "appearance": "light",
     "about": "Leaf green.",
-    "file": "themes/somnus-orchard-sage.json",
-    "preview": "screenshots/somnus-orchard-sage/preview.webp"
+    "file": "themes/t3-orchard-sage.json",
+    "preview": "screenshots/t3-orchard-sage/preview.webp"
   },
   {
-    "id": "somnus-orchard-prism",
-    "name": "Somnus · Orchard Prism",
+    "id": "t3-orchard-prism",
+    "name": "T3 Themes · Orchard Prism",
     "group": "Orchard",
     "appearance": "light",
     "about": "Violet.",
-    "file": "themes/somnus-orchard-prism.json",
-    "preview": "screenshots/somnus-orchard-prism/preview.webp"
+    "file": "themes/t3-orchard-prism.json",
+    "preview": "screenshots/t3-orchard-prism/preview.webp"
   },
   {
-    "id": "somnus-orchard-sunset",
-    "name": "Somnus · Orchard Sunset",
+    "id": "t3-orchard-sunset",
+    "name": "T3 Themes · Orchard Sunset",
     "group": "Orchard",
     "appearance": "light",
     "about": "Magenta.",
-    "file": "themes/somnus-orchard-sunset.json",
-    "preview": "screenshots/somnus-orchard-sunset/preview.webp"
+    "file": "themes/t3-orchard-sunset.json",
+    "preview": "screenshots/t3-orchard-sunset/preview.webp"
   },
   {
-    "id": "somnus-orchard-apricot",
-    "name": "Somnus · Orchard Apricot",
+    "id": "t3-orchard-apricot",
+    "name": "T3 Themes · Orchard Apricot",
     "group": "Orchard",
     "appearance": "light",
     "about": "Orange.",
-    "file": "themes/somnus-orchard-apricot.json",
-    "preview": "screenshots/somnus-orchard-apricot/preview.webp"
+    "file": "themes/t3-orchard-apricot.json",
+    "preview": "screenshots/t3-orchard-apricot/preview.webp"
   },
   {
-    "id": "somnus-orchard-mint",
-    "name": "Somnus · Orchard Mint",
+    "id": "t3-orchard-mint",
+    "name": "T3 Themes · Orchard Mint",
     "group": "Orchard",
     "appearance": "light",
     "about": "Mint green.",
-    "file": "themes/somnus-orchard-mint.json",
-    "preview": "screenshots/somnus-orchard-mint/preview.webp"
+    "file": "themes/t3-orchard-mint.json",
+    "preview": "screenshots/t3-orchard-mint/preview.webp"
   },
   {
-    "id": "somnus-orchard-cherry",
-    "name": "Somnus · Orchard Cherry",
+    "id": "t3-orchard-cherry",
+    "name": "T3 Themes · Orchard Cherry",
     "group": "Orchard",
     "appearance": "light",
     "about": "Red.",
-    "file": "themes/somnus-orchard-cherry.json",
-    "preview": "screenshots/somnus-orchard-cherry/preview.webp"
+    "file": "themes/t3-orchard-cherry.json",
+    "preview": "screenshots/t3-orchard-cherry/preview.webp"
   },
   {
-    "id": "somnus-orchard-high-contrast",
-    "name": "Somnus · Orchard High Contrast",
+    "id": "t3-orchard-high-contrast",
+    "name": "T3 Themes · Orchard High Contrast",
     "group": "Orchard",
     "appearance": "light",
     "about": "Orchard with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-orchard-high-contrast.json",
-    "preview": "screenshots/somnus-orchard-high-contrast/preview.webp"
+    "file": "themes/t3-orchard-high-contrast.json",
+    "preview": "screenshots/t3-orchard-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-strata",
-    "name": "Somnus · Strata",
+    "id": "t3-strata",
+    "name": "T3 Themes · Strata",
     "group": "Strata",
     "appearance": "dark",
     "about": "Azure layers, the look as designed.",
-    "file": "themes/somnus-strata.json",
-    "preview": "screenshots/somnus-strata/preview.webp"
+    "file": "themes/t3-strata.json",
+    "preview": "screenshots/t3-strata/preview.webp"
   },
   {
-    "id": "somnus-strata-forest",
-    "name": "Somnus · Strata Forest",
+    "id": "t3-strata-forest",
+    "name": "T3 Themes · Strata Forest",
     "group": "Strata",
     "appearance": "dark",
     "about": "Moss and slate.",
-    "file": "themes/somnus-strata-forest.json",
-    "preview": "screenshots/somnus-strata-forest/preview.webp"
+    "file": "themes/t3-strata-forest.json",
+    "preview": "screenshots/t3-strata-forest/preview.webp"
   },
   {
-    "id": "somnus-strata-dusk",
-    "name": "Somnus · Strata Dusk",
+    "id": "t3-strata-dusk",
+    "name": "T3 Themes · Strata Dusk",
     "group": "Strata",
     "appearance": "dark",
     "about": "Lavender layers.",
-    "file": "themes/somnus-strata-dusk.json",
-    "preview": "screenshots/somnus-strata-dusk/preview.webp"
+    "file": "themes/t3-strata-dusk.json",
+    "preview": "screenshots/t3-strata-dusk/preview.webp"
   },
   {
-    "id": "somnus-strata-sand",
-    "name": "Somnus · Strata Sand",
+    "id": "t3-strata-sand",
+    "name": "T3 Themes · Strata Sand",
     "group": "Strata",
     "appearance": "dark",
     "about": "Sandstone layers.",
-    "file": "themes/somnus-strata-sand.json",
-    "preview": "screenshots/somnus-strata-sand/preview.webp"
+    "file": "themes/t3-strata-sand.json",
+    "preview": "screenshots/t3-strata-sand/preview.webp"
   },
   {
-    "id": "somnus-strata-harbor",
-    "name": "Somnus · Strata Harbor",
+    "id": "t3-strata-harbor",
+    "name": "T3 Themes · Strata Harbor",
     "group": "Strata",
     "appearance": "dark",
     "about": "Harbour blue layers.",
-    "file": "themes/somnus-strata-harbor.json",
-    "preview": "screenshots/somnus-strata-harbor/preview.webp"
+    "file": "themes/t3-strata-harbor.json",
+    "preview": "screenshots/t3-strata-harbor/preview.webp"
   },
   {
-    "id": "somnus-strata-heather",
-    "name": "Somnus · Strata Heather",
+    "id": "t3-strata-heather",
+    "name": "T3 Themes · Strata Heather",
     "group": "Strata",
     "appearance": "dark",
     "about": "Heather layers.",
-    "file": "themes/somnus-strata-heather.json",
-    "preview": "screenshots/somnus-strata-heather/preview.webp"
+    "file": "themes/t3-strata-heather.json",
+    "preview": "screenshots/t3-strata-heather/preview.webp"
   },
   {
-    "id": "somnus-strata-red-rock",
-    "name": "Somnus · Strata Red Rock",
+    "id": "t3-strata-red-rock",
+    "name": "T3 Themes · Strata Red Rock",
     "group": "Strata",
     "appearance": "dark",
     "about": "Red rock layers.",
-    "file": "themes/somnus-strata-red-rock.json",
-    "preview": "screenshots/somnus-strata-red-rock/preview.webp"
+    "file": "themes/t3-strata-red-rock.json",
+    "preview": "screenshots/t3-strata-red-rock/preview.webp"
   },
   {
-    "id": "somnus-strata-high-contrast",
-    "name": "Somnus · Strata High Contrast",
+    "id": "t3-strata-high-contrast",
+    "name": "T3 Themes · Strata High Contrast",
     "group": "Strata",
     "appearance": "dark",
     "about": "Strata with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-strata-high-contrast.json",
-    "preview": "screenshots/somnus-strata-high-contrast/preview.webp"
+    "file": "themes/t3-strata-high-contrast.json",
+    "preview": "screenshots/t3-strata-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-jubilee",
-    "name": "Somnus · Jubilee",
+    "id": "t3-jubilee",
+    "name": "T3 Themes · Jubilee",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Jubilee as designed.",
-    "file": "themes/somnus-jubilee.json",
-    "preview": "screenshots/somnus-jubilee/preview.webp"
+    "file": "themes/t3-jubilee.json",
+    "preview": "screenshots/t3-jubilee/preview.webp"
   },
   {
-    "id": "somnus-jubilee-sunset",
-    "name": "Somnus · Jubilee Sunset",
+    "id": "t3-jubilee-sunset",
+    "name": "T3 Themes · Jubilee Sunset",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Magenta and coral.",
-    "file": "themes/somnus-jubilee-sunset.json",
-    "preview": "screenshots/somnus-jubilee-sunset/preview.webp"
+    "file": "themes/t3-jubilee-sunset.json",
+    "preview": "screenshots/t3-jubilee-sunset/preview.webp"
   },
   {
-    "id": "somnus-jubilee-aurora",
-    "name": "Somnus · Jubilee Aurora",
+    "id": "t3-jubilee-aurora",
+    "name": "T3 Themes · Jubilee Aurora",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Cyan and blue.",
-    "file": "themes/somnus-jubilee-aurora.json",
-    "preview": "screenshots/somnus-jubilee-aurora/preview.webp"
+    "file": "themes/t3-jubilee-aurora.json",
+    "preview": "screenshots/t3-jubilee-aurora/preview.webp"
   },
   {
-    "id": "somnus-jubilee-rose",
-    "name": "Somnus · Jubilee Rose",
+    "id": "t3-jubilee-rose",
+    "name": "T3 Themes · Jubilee Rose",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Pink on pink.",
-    "file": "themes/somnus-jubilee-rose.json",
-    "preview": "screenshots/somnus-jubilee-rose/preview.webp"
+    "file": "themes/t3-jubilee-rose.json",
+    "preview": "screenshots/t3-jubilee-rose/preview.webp"
   },
   {
-    "id": "somnus-jubilee-sky",
-    "name": "Somnus · Jubilee Sky",
+    "id": "t3-jubilee-sky",
+    "name": "T3 Themes · Jubilee Sky",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Blue on blue.",
-    "file": "themes/somnus-jubilee-sky.json",
-    "preview": "screenshots/somnus-jubilee-sky/preview.webp"
+    "file": "themes/t3-jubilee-sky.json",
+    "preview": "screenshots/t3-jubilee-sky/preview.webp"
   },
   {
-    "id": "somnus-jubilee-candy",
-    "name": "Somnus · Jubilee Candy",
+    "id": "t3-jubilee-candy",
+    "name": "T3 Themes · Jubilee Candy",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Hot pink.",
-    "file": "themes/somnus-jubilee-candy.json",
-    "preview": "screenshots/somnus-jubilee-candy/preview.webp"
+    "file": "themes/t3-jubilee-candy.json",
+    "preview": "screenshots/t3-jubilee-candy/preview.webp"
   },
   {
-    "id": "somnus-jubilee-citrine",
-    "name": "Somnus · Jubilee Citrine",
+    "id": "t3-jubilee-citrine",
+    "name": "T3 Themes · Jubilee Citrine",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Yellow.",
-    "file": "themes/somnus-jubilee-citrine.json",
-    "preview": "screenshots/somnus-jubilee-citrine/preview.webp"
+    "file": "themes/t3-jubilee-citrine.json",
+    "preview": "screenshots/t3-jubilee-citrine/preview.webp"
   },
   {
-    "id": "somnus-jubilee-mint",
-    "name": "Somnus · Jubilee Mint",
+    "id": "t3-jubilee-mint",
+    "name": "T3 Themes · Jubilee Mint",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Mint green.",
-    "file": "themes/somnus-jubilee-mint.json",
-    "preview": "screenshots/somnus-jubilee-mint/preview.webp"
+    "file": "themes/t3-jubilee-mint.json",
+    "preview": "screenshots/t3-jubilee-mint/preview.webp"
   },
   {
-    "id": "somnus-jubilee-high-contrast",
-    "name": "Somnus · Jubilee High Contrast",
+    "id": "t3-jubilee-high-contrast",
+    "name": "T3 Themes · Jubilee High Contrast",
     "group": "Jubilee",
     "appearance": "light",
     "about": "Jubilee with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-jubilee-high-contrast.json",
-    "preview": "screenshots/somnus-jubilee-high-contrast/preview.webp"
+    "file": "themes/t3-jubilee-high-contrast.json",
+    "preview": "screenshots/t3-jubilee-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-sticker",
-    "name": "Somnus · Sticker",
+    "id": "t3-sticker",
+    "name": "T3 Themes · Sticker",
     "group": "Sticker",
     "appearance": "light",
     "about": "Hot pink, the look as designed.",
-    "file": "themes/somnus-sticker.json",
-    "preview": "screenshots/somnus-sticker/preview.webp"
+    "file": "themes/t3-sticker.json",
+    "preview": "screenshots/t3-sticker/preview.webp"
   },
   {
-    "id": "somnus-sticker-cobalt",
-    "name": "Somnus · Sticker Cobalt",
+    "id": "t3-sticker-cobalt",
+    "name": "T3 Themes · Sticker Cobalt",
     "group": "Sticker",
     "appearance": "light",
     "about": "Blue pop.",
-    "file": "themes/somnus-sticker-cobalt.json",
-    "preview": "screenshots/somnus-sticker-cobalt/preview.webp"
+    "file": "themes/t3-sticker-cobalt.json",
+    "preview": "screenshots/t3-sticker-cobalt/preview.webp"
   },
   {
-    "id": "somnus-sticker-aurora",
-    "name": "Somnus · Sticker Aurora",
+    "id": "t3-sticker-aurora",
+    "name": "T3 Themes · Sticker Aurora",
     "group": "Sticker",
     "appearance": "light",
     "about": "Cyan pop.",
-    "file": "themes/somnus-sticker-aurora.json",
-    "preview": "screenshots/somnus-sticker-aurora/preview.webp"
+    "file": "themes/t3-sticker-aurora.json",
+    "preview": "screenshots/t3-sticker-aurora/preview.webp"
   },
   {
-    "id": "somnus-sticker-prism",
-    "name": "Somnus · Sticker Prism",
+    "id": "t3-sticker-prism",
+    "name": "T3 Themes · Sticker Prism",
     "group": "Sticker",
     "appearance": "light",
     "about": "Violet pop.",
-    "file": "themes/somnus-sticker-prism.json",
-    "preview": "screenshots/somnus-sticker-prism/preview.webp"
+    "file": "themes/t3-sticker-prism.json",
+    "preview": "screenshots/t3-sticker-prism/preview.webp"
   },
   {
-    "id": "somnus-sticker-sage",
-    "name": "Somnus · Sticker Sage",
+    "id": "t3-sticker-sage",
+    "name": "T3 Themes · Sticker Sage",
     "group": "Sticker",
     "appearance": "light",
     "about": "Green pop.",
-    "file": "themes/somnus-sticker-sage.json",
-    "preview": "screenshots/somnus-sticker-sage/preview.webp"
+    "file": "themes/t3-sticker-sage.json",
+    "preview": "screenshots/t3-sticker-sage/preview.webp"
   },
   {
-    "id": "somnus-sticker-holo",
-    "name": "Somnus · Sticker Holo",
+    "id": "t3-sticker-holo",
+    "name": "T3 Themes · Sticker Holo",
     "group": "Sticker",
     "appearance": "light",
     "about": "Periwinkle, like a holographic sticker.",
-    "file": "themes/somnus-sticker-holo.json",
-    "preview": "screenshots/somnus-sticker-holo/preview.webp"
+    "file": "themes/t3-sticker-holo.json",
+    "preview": "screenshots/t3-sticker-holo/preview.webp"
   },
   {
-    "id": "somnus-sticker-neon",
-    "name": "Somnus · Sticker Neon",
+    "id": "t3-sticker-neon",
+    "name": "T3 Themes · Sticker Neon",
     "group": "Sticker",
     "appearance": "light",
     "about": "Electric cyan pop.",
-    "file": "themes/somnus-sticker-neon.json",
-    "preview": "screenshots/somnus-sticker-neon/preview.webp"
+    "file": "themes/t3-sticker-neon.json",
+    "preview": "screenshots/t3-sticker-neon/preview.webp"
   },
   {
-    "id": "somnus-sticker-saffron",
-    "name": "Somnus · Sticker Saffron",
+    "id": "t3-sticker-saffron",
+    "name": "T3 Themes · Sticker Saffron",
     "group": "Sticker",
     "appearance": "light",
     "about": "Amber pop.",
-    "file": "themes/somnus-sticker-saffron.json",
-    "preview": "screenshots/somnus-sticker-saffron/preview.webp"
+    "file": "themes/t3-sticker-saffron.json",
+    "preview": "screenshots/t3-sticker-saffron/preview.webp"
   },
   {
-    "id": "somnus-sticker-cinnabar",
-    "name": "Somnus · Sticker Cinnabar",
+    "id": "t3-sticker-cinnabar",
+    "name": "T3 Themes · Sticker Cinnabar",
     "group": "Sticker",
     "appearance": "light",
     "about": "Red pop.",
-    "file": "themes/somnus-sticker-cinnabar.json",
-    "preview": "screenshots/somnus-sticker-cinnabar/preview.webp"
+    "file": "themes/t3-sticker-cinnabar.json",
+    "preview": "screenshots/t3-sticker-cinnabar/preview.webp"
   },
   {
-    "id": "somnus-sticker-high-contrast",
-    "name": "Somnus · Sticker High Contrast",
+    "id": "t3-sticker-high-contrast",
+    "name": "T3 Themes · Sticker High Contrast",
     "group": "Sticker",
     "appearance": "light",
     "about": "Sticker with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-sticker-high-contrast.json",
-    "preview": "screenshots/somnus-sticker-high-contrast/preview.webp"
+    "file": "themes/t3-sticker-high-contrast.json",
+    "preview": "screenshots/t3-sticker-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-atelier",
-    "name": "Somnus · Atelier",
+    "id": "t3-atelier",
+    "name": "T3 Themes · Atelier",
     "group": "Atelier",
     "appearance": "dark",
     "about": "Selection blue.",
-    "file": "themes/somnus-atelier.json",
-    "preview": "screenshots/somnus-atelier/preview.webp"
+    "file": "themes/t3-atelier.json",
+    "preview": "screenshots/t3-atelier/preview.webp"
   },
   {
-    "id": "somnus-atelier-sunset",
-    "name": "Somnus · Atelier Sunset",
+    "id": "t3-atelier-sunset",
+    "name": "T3 Themes · Atelier Sunset",
     "group": "Atelier",
     "appearance": "dark",
     "about": "Magenta guides.",
-    "file": "themes/somnus-atelier-sunset.json",
-    "preview": "screenshots/somnus-atelier-sunset/preview.webp"
+    "file": "themes/t3-atelier-sunset.json",
+    "preview": "screenshots/t3-atelier-sunset/preview.webp"
   },
   {
-    "id": "somnus-atelier-forest",
-    "name": "Somnus · Atelier Forest",
+    "id": "t3-atelier-forest",
+    "name": "T3 Themes · Atelier Forest",
     "group": "Atelier",
     "appearance": "dark",
     "about": "Green guides.",
-    "file": "themes/somnus-atelier-forest.json",
-    "preview": "screenshots/somnus-atelier-forest/preview.webp"
+    "file": "themes/t3-atelier-forest.json",
+    "preview": "screenshots/t3-atelier-forest/preview.webp"
   },
   {
-    "id": "somnus-atelier-ink",
-    "name": "Somnus · Atelier Ink",
+    "id": "t3-atelier-ink",
+    "name": "T3 Themes · Atelier Ink",
     "group": "Atelier",
     "appearance": "dark",
     "about": "Neutral, nothing but grey.",
-    "file": "themes/somnus-atelier-ink.json",
-    "preview": "screenshots/somnus-atelier-ink/preview.webp"
+    "file": "themes/t3-atelier-ink.json",
+    "preview": "screenshots/t3-atelier-ink/preview.webp"
   },
   {
-    "id": "somnus-atelier-apricot",
-    "name": "Somnus · Atelier Apricot",
+    "id": "t3-atelier-apricot",
+    "name": "T3 Themes · Atelier Apricot",
     "group": "Atelier",
     "appearance": "dark",
     "about": "Orange guides.",
-    "file": "themes/somnus-atelier-apricot.json",
-    "preview": "screenshots/somnus-atelier-apricot/preview.webp"
+    "file": "themes/t3-atelier-apricot.json",
+    "preview": "screenshots/t3-atelier-apricot/preview.webp"
   },
   {
-    "id": "somnus-atelier-mint",
-    "name": "Somnus · Atelier Mint",
+    "id": "t3-atelier-mint",
+    "name": "T3 Themes · Atelier Mint",
     "group": "Atelier",
     "appearance": "dark",
     "about": "Green guides.",
-    "file": "themes/somnus-atelier-mint.json",
-    "preview": "screenshots/somnus-atelier-mint/preview.webp"
+    "file": "themes/t3-atelier-mint.json",
+    "preview": "screenshots/t3-atelier-mint/preview.webp"
   },
   {
-    "id": "somnus-atelier-high-contrast",
-    "name": "Somnus · Atelier High Contrast",
+    "id": "t3-atelier-high-contrast",
+    "name": "T3 Themes · Atelier High Contrast",
     "group": "Atelier",
     "appearance": "dark",
     "about": "Atelier with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-atelier-high-contrast.json",
-    "preview": "screenshots/somnus-atelier-high-contrast/preview.webp"
+    "file": "themes/t3-atelier-high-contrast.json",
+    "preview": "screenshots/t3-atelier-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-plain",
-    "name": "Somnus · Plain",
+    "id": "t3-plain",
+    "name": "T3 Themes · Plain",
     "group": "Plain",
     "appearance": "dark",
     "about": "Neutral greys, a slate accent.",
-    "file": "themes/somnus-plain.json",
-    "preview": "screenshots/somnus-plain/preview.webp"
+    "file": "themes/t3-plain.json",
+    "preview": "screenshots/t3-plain/preview.webp"
   },
   {
-    "id": "somnus-plain-graphite",
-    "name": "Somnus · Plain Graphite",
+    "id": "t3-plain-graphite",
+    "name": "T3 Themes · Plain Graphite",
     "group": "Plain",
     "appearance": "dark",
     "about": "No colour at all.",
-    "file": "themes/somnus-plain-graphite.json",
-    "preview": "screenshots/somnus-plain-graphite/preview.webp"
+    "file": "themes/t3-plain-graphite.json",
+    "preview": "screenshots/t3-plain-graphite/preview.webp"
   },
   {
-    "id": "somnus-plain-slate",
-    "name": "Somnus · Plain Slate",
+    "id": "t3-plain-slate",
+    "name": "T3 Themes · Plain Slate",
     "group": "Plain",
     "appearance": "dark",
     "about": "Cool greys, sky blue.",
-    "file": "themes/somnus-plain-slate.json",
-    "preview": "screenshots/somnus-plain-slate/preview.webp"
+    "file": "themes/t3-plain-slate.json",
+    "preview": "screenshots/t3-plain-slate/preview.webp"
   },
   {
-    "id": "somnus-plain-pine",
-    "name": "Somnus · Plain Pine",
+    "id": "t3-plain-pine",
+    "name": "T3 Themes · Plain Pine",
     "group": "Plain",
     "appearance": "dark",
     "about": "Dark fir, sage green.",
-    "file": "themes/somnus-plain-pine.json",
-    "preview": "screenshots/somnus-plain-pine/preview.webp"
+    "file": "themes/t3-plain-pine.json",
+    "preview": "screenshots/t3-plain-pine/preview.webp"
   },
   {
-    "id": "somnus-plain-plum",
-    "name": "Somnus · Plain Plum",
+    "id": "t3-plain-plum",
+    "name": "T3 Themes · Plain Plum",
     "group": "Plain",
     "appearance": "dark",
     "about": "Plum, violet.",
-    "file": "themes/somnus-plain-plum.json",
-    "preview": "screenshots/somnus-plain-plum/preview.webp"
+    "file": "themes/t3-plain-plum.json",
+    "preview": "screenshots/t3-plain-plum/preview.webp"
   },
   {
-    "id": "somnus-plain-ember",
-    "name": "Somnus · Plain Ember",
+    "id": "t3-plain-ember",
+    "name": "T3 Themes · Plain Ember",
     "group": "Plain",
     "appearance": "dark",
     "about": "Red-black, ember orange.",
-    "file": "themes/somnus-plain-ember.json",
-    "preview": "screenshots/somnus-plain-ember/preview.webp"
+    "file": "themes/t3-plain-ember.json",
+    "preview": "screenshots/t3-plain-ember/preview.webp"
   },
   {
-    "id": "somnus-plain-deep-sea",
-    "name": "Somnus · Plain Deep Sea",
+    "id": "t3-plain-deep-sea",
+    "name": "T3 Themes · Plain Deep Sea",
     "group": "Plain",
     "appearance": "dark",
     "about": "Abyssal blue, ocean blue.",
-    "file": "themes/somnus-plain-deep-sea.json",
-    "preview": "screenshots/somnus-plain-deep-sea/preview.webp"
+    "file": "themes/t3-plain-deep-sea.json",
+    "preview": "screenshots/t3-plain-deep-sea/preview.webp"
   },
   {
-    "id": "somnus-plain-dune",
-    "name": "Somnus · Plain Dune",
+    "id": "t3-plain-dune",
+    "name": "T3 Themes · Plain Dune",
     "group": "Plain",
     "appearance": "dark",
     "about": "Warm greys, sand.",
-    "file": "themes/somnus-plain-dune.json",
-    "preview": "screenshots/somnus-plain-dune/preview.webp"
+    "file": "themes/t3-plain-dune.json",
+    "preview": "screenshots/t3-plain-dune/preview.webp"
   },
   {
-    "id": "somnus-plain-high-contrast",
-    "name": "Somnus · Plain High Contrast",
+    "id": "t3-plain-high-contrast",
+    "name": "T3 Themes · Plain High Contrast",
     "group": "Plain",
     "appearance": "dark",
     "about": "Plain with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-plain-high-contrast.json",
-    "preview": "screenshots/somnus-plain-high-contrast/preview.webp"
+    "file": "themes/t3-plain-high-contrast.json",
+    "preview": "screenshots/t3-plain-high-contrast/preview.webp"
   },
   {
-    "id": "somnus-quiet",
-    "name": "Somnus · Quiet",
+    "id": "t3-quiet",
+    "name": "T3 Themes · Quiet",
     "group": "Quiet",
     "appearance": "light",
     "about": "Soft white, a slate accent.",
-    "file": "themes/somnus-quiet.json",
-    "preview": "screenshots/somnus-quiet/preview.webp"
+    "file": "themes/t3-quiet.json",
+    "preview": "screenshots/t3-quiet/preview.webp"
   },
   {
-    "id": "somnus-quiet-rose",
-    "name": "Somnus · Quiet Rose",
+    "id": "t3-quiet-rose",
+    "name": "T3 Themes · Quiet Rose",
     "group": "Quiet",
     "appearance": "light",
     "about": "A dusty pink accent.",
-    "file": "themes/somnus-quiet-rose.json",
-    "preview": "screenshots/somnus-quiet-rose/preview.webp"
+    "file": "themes/t3-quiet-rose.json",
+    "preview": "screenshots/t3-quiet-rose/preview.webp"
   },
   {
-    "id": "somnus-quiet-sage",
-    "name": "Somnus · Quiet Sage",
+    "id": "t3-quiet-sage",
+    "name": "T3 Themes · Quiet Sage",
     "group": "Quiet",
     "appearance": "light",
     "about": "Green-grey paper, sage.",
-    "file": "themes/somnus-quiet-sage.json",
-    "preview": "screenshots/somnus-quiet-sage/preview.webp"
+    "file": "themes/t3-quiet-sage.json",
+    "preview": "screenshots/t3-quiet-sage/preview.webp"
   },
   {
-    "id": "somnus-quiet-sky",
-    "name": "Somnus · Quiet Sky",
+    "id": "t3-quiet-sky",
+    "name": "T3 Themes · Quiet Sky",
     "group": "Quiet",
     "appearance": "light",
     "about": "A sky blue accent.",
-    "file": "themes/somnus-quiet-sky.json",
-    "preview": "screenshots/somnus-quiet-sky/preview.webp"
+    "file": "themes/t3-quiet-sky.json",
+    "preview": "screenshots/t3-quiet-sky/preview.webp"
   },
   {
-    "id": "somnus-quiet-sand",
-    "name": "Somnus · Quiet Sand",
+    "id": "t3-quiet-sand",
+    "name": "T3 Themes · Quiet Sand",
     "group": "Quiet",
     "appearance": "light",
     "about": "Warm paper, sand.",
-    "file": "themes/somnus-quiet-sand.json",
-    "preview": "screenshots/somnus-quiet-sand/preview.webp"
+    "file": "themes/t3-quiet-sand.json",
+    "preview": "screenshots/t3-quiet-sand/preview.webp"
   },
   {
-    "id": "somnus-quiet-iris",
-    "name": "Somnus · Quiet Iris",
+    "id": "t3-quiet-iris",
+    "name": "T3 Themes · Quiet Iris",
     "group": "Quiet",
     "appearance": "light",
     "about": "An iris accent.",
-    "file": "themes/somnus-quiet-iris.json",
-    "preview": "screenshots/somnus-quiet-iris/preview.webp"
+    "file": "themes/t3-quiet-iris.json",
+    "preview": "screenshots/t3-quiet-iris/preview.webp"
   },
   {
-    "id": "somnus-quiet-clay",
-    "name": "Somnus · Quiet Clay",
+    "id": "t3-quiet-clay",
+    "name": "T3 Themes · Quiet Clay",
     "group": "Quiet",
     "appearance": "light",
     "about": "A clay accent.",
-    "file": "themes/somnus-quiet-clay.json",
-    "preview": "screenshots/somnus-quiet-clay/preview.webp"
+    "file": "themes/t3-quiet-clay.json",
+    "preview": "screenshots/t3-quiet-clay/preview.webp"
   },
   {
-    "id": "somnus-quiet-ink",
-    "name": "Somnus · Quiet Ink",
+    "id": "t3-quiet-ink",
+    "name": "T3 Themes · Quiet Ink",
     "group": "Quiet",
     "appearance": "light",
     "about": "Black on soft white.",
-    "file": "themes/somnus-quiet-ink.json",
-    "preview": "screenshots/somnus-quiet-ink/preview.webp"
+    "file": "themes/t3-quiet-ink.json",
+    "preview": "screenshots/t3-quiet-ink/preview.webp"
   },
   {
-    "id": "somnus-quiet-high-contrast",
-    "name": "Somnus · Quiet High Contrast",
+    "id": "t3-quiet-high-contrast",
+    "name": "T3 Themes · Quiet High Contrast",
     "group": "Quiet",
     "appearance": "light",
     "about": "Quiet with stronger lines and brighter secondary text.",
-    "file": "themes/somnus-quiet-high-contrast.json",
-    "preview": "screenshots/somnus-quiet-high-contrast/preview.webp"
+    "file": "themes/t3-quiet-high-contrast.json",
+    "preview": "screenshots/t3-quiet-high-contrast/preview.webp"
   }
 ]

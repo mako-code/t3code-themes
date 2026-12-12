@@ -17,7 +17,7 @@ export const CSS_LIMIT = 50000; // T3 Code ignores a theme's CSS beyond this
 export const NAME_LIMIT = 48;
 /** the longest of `names` that T3 Code shows; failing all, the last cut to fit */
 const fitName = (...names) => names.find((n) => n.length <= NAME_LIMIT) ?? names.at(-1).slice(0, NAME_LIMIT).trim();
-const unbrand = (n) => n.replace(/^Somnus · /, '');
+const unbrand = (n) => n.replace(/^(?:T3 Themes|Somnus) · /, '');
 /** how many theme files T3 Code reads from its themes folder (the first so many by name) */
 export const THEME_FILES = 32;
 
@@ -515,12 +515,12 @@ export function compose(theme, { scene, feel, form } = {}, { own = false, name }
     + (scene ? carry(parts(scene).scene, scene, theme, own) : base.scene);
   out.css = css.length > CSS_LIMIT ? stripComments(css) : css;
   const names = [theme, scene, feel, form].filter(Boolean).map((t) => unbrand(t.name)).filter((n, i, all) => all.indexOf(n) === i);
-  out.name = name || fitName(`Somnus · ${names.join(' × ')}`, names.join(' × '), `${names[0]} × ${names[1]}${names.length > 2 ? ` +${names.length - 2}` : ''}`, `${names[0]} (built)`);
+  out.name = name || fitName(`T3 Themes · ${names.join(' × ')}`, names.join(' × '), `${names[0]} × ${names[1]}${names.length > 2 ? ` +${names.length - 2}` : ''}`, `${names[0]} (built)`);
   return out;
 }
 /** the file name of a built theme: its colours' theme and the themes of its parts */
 export const mixId = (id, ids = {}) => {
-  const all = `${id}-${[...new Set(Object.entries(ids).filter(([k, x]) => PARTS[k] && typeof x === 'string' && x !== id).map(([, x]) => x.replace(/^somnus-/, '')))].join('-')}`;
+  const all = `${id}-${[...new Set(Object.entries(ids).filter(([k, x]) => PARTS[k] && typeof x === 'string' && x !== id).map(([, x]) => x.replace(/^t3-/, '')))].join('-')}`;
   if (all.length <= NAME_LIMIT) return all;
   // too long for T3 Code: the colours' theme and a short mark of the parts, the same for the same parts
   let h = 0;
@@ -545,10 +545,10 @@ export const customId = (id, options = {}, built = false) => {
 /** the terminal command that makes the same theme; `parts` names the themes a built theme takes its parts from */
 export const command = (id, options = {}, { remote = false, parts = {}, own = false } = {}) => {
   const q = (v) => (/^[\w.#-]+$/.test(String(v)) ? String(v) : `'${String(v).replaceAll("'", "'\\''")}'`);
-  const built = Object.entries(parts).filter(([k, v]) => PARTS[k] && v && v !== id).map(([k, v]) => `--${k} ${v.replace(/^somnus-/, '')}`);
+  const built = Object.entries(parts).filter(([k, v]) => PARTS[k] && v && v !== id).map(([k, v]) => `--${k} ${v.replace(/^t3-/, '')}`);
   if (built.length && own && parts.scene && parts.scene !== id) built.push('--own');
   const args = Object.entries(changed(options)).map(([k, v]) => (OPTIONS[k].kind === 'boolean' ? (OPTIONS[k].default ? `--no-${k}` : `--${k}`) : `--${k} ${q(v)}`));
-  return `${remote ? `curl -fsSL ${RAW}/studio/customize.mjs | node --input-type=module -` : 'node studio/customize.mjs'} ${[id.replace(/^somnus-/, ''), ...built, ...args].join(' ')}`;
+  return `${remote ? `curl -fsSL ${RAW}/studio/customize.mjs | node --input-type=module -` : 'node studio/customize.mjs'} ${[id.replace(/^t3-/, ''), ...built, ...args].join(' ')}`;
 };
 
 // ───────────────────────────── terminal ─────────────────────────────
@@ -602,7 +602,7 @@ async function main(argv) {
   if (flags.list) {
     const index = JSON.parse(local ? fs.readFileSync(path.join(local, '..', 'themes.json'), 'utf8') : await get(`${RAW}/themes.json`));
     let group = '';
-    for (const t of index) { if (t.group !== group) console.log(`\n${(group = t.group)}`); console.log(`  ${t.id.replace(/^somnus-/, '').padEnd(28)} ${t.about || ''}`); }
+    for (const t of index) { if (t.group !== group) console.log(`\n${(group = t.group)}`); console.log(`  ${t.id.replace(/^t3-/, '').padEnd(28)} ${t.about || ''}`); }
     return;
   }
   if (flags.check) return check(fs, path, local || rest[0]);
@@ -610,7 +610,8 @@ async function main(argv) {
   const fetchTheme = async (want) => {
     if (/^https?:/.test(want)) return [path.basename(new URL(want).pathname, '.json'), await get(want)];
     if (fs.existsSync(want) && fs.statSync(want).isFile()) return [path.basename(want, '.json'), fs.readFileSync(want, 'utf8')];
-    const id = /^somnus-/.test(want) ? want : `somnus-${want}`;
+    want = want.replace(/^somnus-/, 't3-');
+    const id = /^t3-/.test(want) ? want : `t3-${want}`;
     if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`no such theme: ${want}`);
     if (local && fs.existsSync(path.join(local, `${id}.json`))) return [id, fs.readFileSync(path.join(local, `${id}.json`), 'utf8')];
     return [id, await get(`${RAW}/themes/${id}.json`).catch(() => { throw new Error(`no such theme: ${want} (see: node studio/customize.mjs --list)`); })];
