@@ -27,7 +27,7 @@ h2{font-size:15px;letter-spacing:-.035em;font-weight:610;gap:9px;margin:0;height
 small,p,.field output,code,kbd{color:var(--faint)}small,output,code,kbd{font:var(--mono)}
 #count,#pos{margin-right:auto;letter-spacing:0}
 #reset{margin-left:auto;font-weight:450;color:var(--faint);padding:3px 6px}
-.search,select,textarea,input[list],dialog input{border:1px solid var(--line);background:var(--bg);border-radius:8px;min-height:35px;font-size:12px;padding:5px 9px}
+.search,select,textarea,input[list],dialog input:not([type=checkbox]){border:1px solid var(--line);background:var(--bg);border-radius:8px;min-height:35px;font-size:12px;padding:5px 9px}
 .search{gap:7px;color:var(--faint)}.search input{padding:0;flex:1;outline:none;color:var(--ink)}.search svg{width:15px}
 .search:focus-within{outline:2px solid var(--red)}
 kbd{border-radius:4px;padding:0 5px;border:1px solid var(--line)}
@@ -82,18 +82,23 @@ h3{font-size:10px;color:var(--faint);margin:21px 0 11px;padding-top:20px;border-
 .field{flex-wrap:wrap;justify-content:space-between;margin:16px 0}
 .field span{margin-right:auto}
 input[type=range]{width:100%;margin:1px 0;height:14px;accent-color:var(--red)}
-input[type=checkbox]{appearance:none;margin:0;width:30px;height:18px;padding:3px;border-radius:20px;background:var(--line)}
+.field.boolean{min-height:36px;flex-wrap:nowrap;cursor:pointer}
+.field.boolean:has(:disabled){cursor:default;color:var(--faint)}
+input[type=checkbox]{appearance:none;display:block;flex:none;margin:0;width:38px;height:22px;border:0;padding:3px;border-radius:20px;background:color-mix(in srgb,var(--ink) 44%,var(--panel))}
 input[type=checkbox]:checked{background:var(--red)}
-input[type=checkbox]:before{display:block;content:'';width:12px;height:12px;background:var(--pop);border-radius:50%}
-input[type=checkbox]:checked:before{transform:translateX(12px);background:white}
+input[type=checkbox]:before{display:block;content:'';width:16px;height:16px;background:white;border-radius:50%}
+input[type=checkbox]:checked:before{transform:translateX(16px);background:var(--panel)}
+input[type=checkbox]:disabled{opacity:.55;cursor:default}
+input[type=checkbox]:focus-visible{outline-offset:2px}
+@media(max-width:1100px),(pointer:coarse){.field.boolean{min-height:44px}}
 input[type=color]{height:28px;width:35px;padding:0}
-textarea,input[list],dialog input{width:100%}textarea{font:var(--mono);min-height:106px;resize:vertical}
+textarea,input[list],dialog input:not([type=checkbox]){width:100%}textarea{font:var(--mono);min-height:106px;resize:vertical}
 #stats{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;color:var(--faint);font-size:11px;max-height:140px;overflow:auto;padding:15px 0 21px}
 #stats strong{display:block;color:var(--ink);font:13px Mono;margin-top:3px}
 dialog{background:var(--panel);color:var(--ink);width:min(420px,95vw);padding:28px;border:none;border-radius:17px;box-shadow:0 30px 80px #0003}
 dialog::backdrop{background:#12100fac;backdrop-filter:blur(4px)}
 dialog h1{font-size:36px;margin:0}#close{position:absolute;right:17px;top:16px}
-dialog input:not([hidden]){display:block;margin:6px 0 12px}.primary{width:100%;margin:0;height:41px}a{color:var(--red)}
+dialog input:not([hidden],[type=checkbox]){display:block;margin:6px 0 12px}.primary{width:100%;margin:0;height:41px}a{color:var(--red)}
 #copyCmd{border:1px solid var(--line)}
 #toast:not(:empty){position:fixed;bottom:32px;left:50%;transform:translateX(-50%);border-radius:10px;background:var(--ink);color:var(--bg);padding:10px 20px;z-index:10}
 .mobile,#closeLib,#closePanel,.focus aside,.focus #title,.focus #about,.focus #related,.focus .mobile{display:none}
@@ -223,8 +228,7 @@ header{background:transparent;border:none;padding:0 24px}
 #space{padding:0 var(--gutter) var(--gutter);grid-template-columns:clamp(225px,18.1vw,330px) minmax(0,1fr) clamp(272px,21vw,349px)}
 #space aside{background:color-mix(in srgb,var(--panel) 95%,var(--tone) 5%);border:1px solid var(--line);border-radius:19px;box-shadow:0 10px 24px #08071006;padding:17px 16px 0}
 #space aside h2{letter-spacing:-.028em;font-size:16px}
-#space aside input,#space aside select,#space aside .search,#space aside .hex{border-radius:9px}
-#space aside input[type=checkbox]{border-radius:30px}
+#space aside input:not([type=checkbox]),#space aside select,#space aside .search,#space aside .hex{border-radius:9px}
 #space aside :is(select,.search,.hex,#projectName){background-color:color-mix(in srgb,var(--bg) 67%,transparent)}
 .sample i{transition:flex .48s var(--spring)}
 button:hover .sample i:nth-child(3){flex:3}
@@ -305,12 +309,12 @@ header .brand .logo{margin:0 3px 0 0;width:31px;height:31px}
 #builder h2,#panel h2{flex:none}
 #panel #reset,#builder #reset{margin-left:auto;font-size:12px;padding:0 3px;color:var(--red)}
 #depth{flex:none}
-#depth button{font-size:13px;font-weight:550;min-height:31px}
+#depth button{font-size:13px;font-weight:550;min-height:34px}
 #maker,#controls{overscroll-behavior:contain}
 #depth,#tabs,#stats{flex-shrink:0}
 .detailed #maker,body:not(.detailed) :is(#tabs,#controls,#stats){display:none}
 #tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:none;border:1px solid var(--line);border-radius:12px}
-#tabs button{padding-inline:1px;font-size:12px}
+#tabs button{min-height:34px;padding-inline:1px;font-size:12px}
 #tabs button[aria-pressed=true]{background:color-mix(in srgb,var(--tone) 21%,var(--pop))}
 #controls{min-height:0;min-width:0;padding:2px 16px 25px;scrollbar-gutter:stable}
 #controls h3{display:flex;align-items:center;font-size:13px;letter-spacing:-.02em;gap:6px}
@@ -319,14 +323,15 @@ header .brand .logo{margin:0 3px 0 0;width:31px;height:31px}
 #controls .caption{display:grid;gap:6px;font-size:12px}
 #advName,#findRole,#controls .tokens-top select{width:100%;background:var(--bg)}
 #stats{padding:10px 0 14px;max-height:105px;overflow-wrap:anywhere;line-height:1.45}
-.setting{position:relative;padding-right:24px}
+.setting{position:relative;padding-right:32px}
 .setting .field{margin:12px 0}
-.setting [data-unset],.ink button{color:var(--faint);width:22px;min-height:24px;padding:0;font:17px Inter}
+.setting [data-unset],.ink button{color:var(--faint);width:30px;min-height:30px;padding:0;font:17px Inter}
 .setting [data-unset]{position:absolute;right:0;top:-2px}
-.setting:has(.boolean) [data-unset]{top:-4px}
+.setting:has(.boolean) [data-unset]{top:50%;transform:translateY(-50%)}
+.setting .field.boolean{margin-block:4px}
 .setting:has(.color) [data-unset]{top:2px}
 .setting [data-unset]:disabled,.ink button:disabled{opacity:.15}
-.setting input[type=range]{margin-right:-23px;width:calc(100% + 23px)}
+.setting input[type=range]{margin:0;width:100%;min-height:24px}
 .setting label{font-size:12px}
 .setting label:has(input[type=range]){row-gap:6px}
 .setting textarea,.setting input[list]{width:100%}
@@ -376,7 +381,6 @@ header .brand .logo{margin:0 3px 0 0;width:31px;height:31px}
  #builder,#panel{gap:6px}
  #tabs{display:flex;border:none;gap:0;padding:0}
  #tabs button{font-size:11.5px}
- #builder #depth button{min-height:26px}
  #space #controls input:not([type=checkbox],[type=range],[type=color]),#cssEditor{font-size:16px}
  #stats{max-height:52px;padding:4px 0 8px}
 }
@@ -544,14 +548,12 @@ body.mixing:not(.focus) #space{display:grid;grid-template-columns:minmax(0,1fr) 
  #root #advName{min-height:43px;padding:8px 11px;border:1px solid var(--line);border-radius:9px}
  #root #styles button,#root .setting label,#root #maker h3{font-size:13px}
  #root #seeds button{max-width:38px}
- #root .setting input[type=range]{width:100%;margin-right:0}
- #root .setting [data-unset],#root .ink button{min-width:32px;min-height:32px}
- #root .setting{padding-right:34px}
+ #root .setting [data-unset],#root .ink button{min-width:36px;min-height:36px}
+ #root .setting{padding-right:40px}
  #root #stage:not(:has(.compare)){touch-action:pan-y pinch-zoom}
  #root .bar .tools button[aria-pressed=true]{color:var(--red)}
  #root #space>aside h2 button#reset{font-size:13px}
  #root #space>aside #depth button{min-height:36px}
- #root :is(#controls,#maker) .field.boolean{min-height:39px}
  #root :is(#controls,#maker) input[type=color]{height:38px;min-width:38px}
  #root aside h2 button:last-child{margin-right:0}
  #root aside :is(select,.search){min-height:42px}
@@ -559,7 +561,7 @@ body.mixing:not(.focus) #space{display:grid;grid-template-columns:minmax(0,1fr) 
  #root aside select{font-size:14px}
  #root .search kbd{display:none}
  #root aside .seg button{min-height:36px;font-size:13px}
- #root aside #tabs button{font-size:12px;min-height:38px;flex:auto;padding-inline:3px}
+ #root aside #tabs button{font-size:12px;min-height:42px;flex:auto;padding-inline:3px}
  #root :is(#controls,#maker,#art,#rows,#mixResults){min-height:0;scroll-padding-bottom:16px;touch-action:pan-y pinch-zoom;padding-bottom:24px}
  #root :is(#controls,#maker) input[type=range]{touch-action:pan-y;height:29px}
  #space #rows button{padding:9px 10px;font-size:14px}
@@ -646,8 +648,8 @@ body.mixing:not(.focus) #space{display:grid;grid-template-columns:minmax(0,1fr) 
 
 /* Workspace. Neutral tools keep even very bright theme colours legible. */
 :root{--signal:#ff916b;--signal-ink:#291209;--head:68px;--gutter:0px;--red:#a03e20}
-:root[data-surface=dark]{--bg:#111215;--panel:#191a1e;--ink:#f7f6f3;--faint:#a5a6b0;--hover:#ffffff0b;--line:#ffffff16;--pop:#323339;--red:#ffa180}
-:root[data-surface=light]{--bg:#f4f3f0;--panel:#fffefa;--ink:#201f22;--line:#201a1620;--faint:#68666b;--red:#a23a14}
+:root[data-surface=dark]{color-scheme:dark;--bg:#111215;--panel:#191a1e;--ink:#f7f6f3;--faint:#a5a6b0;--hover:#ffffff0b;--line:#ffffff16;--pop:#323339;--red:#ffa180}
+:root[data-surface=light]{color-scheme:light;--hover:#ecebe7;--pop:#fff;--bg:#f4f3f0;--panel:#fffefa;--ink:#201f22;--line:#201a1620;--faint:#68666b;--red:#a23a14}
 @media(prefers-color-scheme:dark){:root[data-surface=auto]{--red:#ffa180}}
 body{background:var(--bg);letter-spacing:-.01em}
 header{background:var(--panel);border-bottom:1px solid var(--line);gap:18px;padding:0 22px}
@@ -763,16 +765,18 @@ aside h2 svg{width:17px;height:17px}
 #chooseArt img,#chooseArt .plain{width:57px;height:34px;object-fit:cover;border-radius:6px}
 #chooseArt svg{margin-left:auto}
 #chooseArt:hover{border-color:var(--red)}
-#maker .field.boolean{padding-block:12px;border-top:1px solid var(--line)}
-#maker #animate{height:22px;width:38px}
-#maker #animate:before{width:16px;height:16px}
-#maker #animate:checked:before{transform:translateX(16px)}
+#maker .field.boolean{padding-block:12px;margin:0;border-top:1px solid var(--line)}
+#maker .seg+.field.boolean{margin-top:14px}
+#maker .field.boolean:has(+#surprise){margin-bottom:10px}
 #styles [aria-pressed=true]{background:var(--hover)}
 #stats strong{font-size:12px}
 #depth{border:1px solid var(--line);background:var(--bg)}
 #depth button[aria-pressed=true]{background:var(--pop)}
 #root dialog{border:1px solid var(--line);border-radius:23px;background:var(--panel);max-height:calc(var(--visible,100dvh) - 36px);padding:28px;box-shadow:0 24px 96px #0005}
 #root dialog::backdrop{background:#07091099;backdrop-filter:blur(8px)}
+dialog .seg button{min-height:36px;font-size:13px}
+dialog .field.boolean{font-size:14px;margin-bottom:0}
+@media(max-width:1100px),(pointer:coarse){dialog .seg button{min-height:44px}}
 dialog h1{font:500 34px/1.1 Book,serif;margin:4px 24px 14px 0}
 dialog p{font-size:14px;line-height:1.55}
 dialog #copyLink,dialog #continueProject{width:100%;margin:9px 0;height:42px}
@@ -885,7 +889,7 @@ dialog p b{color:var(--ink);font-weight:550}
  #rows.grid img{max-width:none;width:100%}
  #rows small{font-size:12px}
  #maker .seg button{min-height:40px}
- #root #maker .caption,#root #maker .field,#root #maker .seg button{font-size:14px}
+ #root #maker .caption,#root #maker .field,#root #maker .seg button,#root #controls .field{font-size:14px}
  #root #maker input:not([type=color],[type=checkbox]){font-size:16px}
  #root #maker #seeds button{min-height:44px}
  #root #maker input[type=color]{height:32px;min-width:32px}
@@ -1059,9 +1063,7 @@ dialog p b{color:var(--ink);font-weight:550}
  #toolGrid .swatchBook{display:flex;padding-left:9px}
  #toolGrid .swatchBook i{width:24px;height:24px;margin-left:-9px;border-radius:50%;border:1.5px solid var(--panel);box-shadow:0 0 0 1px var(--line)}
  #root #maker>div>h3:first-child{margin-top:3px;padding-top:0;border-top:0}
- #root #maker .guideType .seg button{min-height:52px;font-size:15px}
- #root #maker .guideLook .seg button{min-height:44px}
- #root #maker .guideColours #seeds button{min-height:44px}
+ #root #maker :is(.guideType,.guideLook) .seg button{min-height:44px}
  #root #maker .guideColours input[type=color]{height:38px;min-width:38px}
  #root #space #maker #hexSeed{width:70px}
  #root #space #gallery #backThemes{display:flex}

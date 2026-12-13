@@ -27,8 +27,8 @@ import {
   contrast,
   parseColor,
   toHex,
-} from '../customize.mjs?v=b605adbd8cfb'
-import { FRAMES, paint, stageDocument } from '../stage.js?v=b605adbd8cfb'
+} from '../customize.mjs?v=115a44bb58d8'
+import { FRAMES, paint, stageDocument } from '../stage.js?v=115a44bb58d8'
 const $ = (s) => document.querySelector(s),
   all = (s) => [...document.querySelectorAll(s)]
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')

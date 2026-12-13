@@ -39,12 +39,12 @@ async function check(browser, [width, height]) {
   async function checkSwitches(scope) {
     const switches = await page.locator(scope + ' input[type=checkbox]:visible').evaluateAll(nodes =>
       nodes.map(el => {
-        const {width, height} = el.getBoundingClientRect();
+        const {offsetWidth: width, offsetHeight: height} = el;
         const thumb = getComputedStyle(el, '::before');
         return {
           name: el.labels[0].textContent.trim(),
           size: [width, height, parseFloat(thumb.width), parseFloat(thumb.height)],
-          row: el.labels[0].getBoundingClientRect().height,
+          row: el.labels[0].offsetHeight,
         };
       }));
     assert.ok(switches.length, 'expected switches in ' + scope);
