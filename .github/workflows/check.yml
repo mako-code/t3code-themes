@@ -37,11 +37,12 @@ jobs:
         run: |
           export T3_THEMES_DIR="$RUNNER_TEMP/previous"
           mkdir -p "$T3_THEMES_DIR"
-          echo '{}' > "$T3_THEMES_DIR/somnus-classic.json"
-          echo '{}' > "$T3_THEMES_DIR/personal.json"
+          sed 's/T3 Themes · /Previous · /g' themes/t3-classic.json > "$T3_THEMES_DIR/previous-classic.json"
+          cp themes/t3-classic.json "$T3_THEMES_DIR/personal-classic.json"
           ./install.sh --update
-          cmp themes/t3-classic.json "$T3_THEMES_DIR/somnus-classic.json"
+          ./install.sh --update
+          cmp themes/t3-classic.json "$T3_THEMES_DIR/previous-classic.json"
           test ! -f "$T3_THEMES_DIR/t3-classic.json"
           ./install.sh --remove-all
-          test ! -f "$T3_THEMES_DIR/somnus-classic.json"
-          test -f "$T3_THEMES_DIR/personal.json"
+          test ! -f "$T3_THEMES_DIR/previous-classic.json"
+          test -f "$T3_THEMES_DIR/personal-classic.json"

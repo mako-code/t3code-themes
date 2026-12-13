@@ -145,6 +145,86 @@ t3-hematite	Mineral	dark	T3 Themes · Hematite	Iron red with a steel cursor.
 t3-sulphur	Mineral	dark	T3 Themes · Sulphur	Yellow earth and slate.
 t3-fluorite	Mineral	dark	T3 Themes · Fluorite	Lilac with mint.
 t3-jasper	Mineral	dark	T3 Themes · Jasper	Red clay, apricot and moss.
+t3-satin-silver	Alloy	light	T3 Themes · Satin Silver	Brushed silver, cobalt actions and an amber cursor.
+t3-space-black	Alloy	dark	T3 Themes · Space Black	A graphite sidebar beside an indigo selection.
+t3-natural-titanium	Alloy	light	T3 Themes · Natural Titanium	Warm titanium and a sky blue caret.
+t3-palladium	Alloy	dark	T3 Themes · Palladium	Silver blue surfaces and peach highlights.
+t3-anodized	Alloy	light	T3 Themes · Anodized	Soft violet actions with a green terminal cursor.
+t3-tool-steel	Alloy	dark	T3 Themes · Tool Steel	Dark steel with slate edges and brass.
+t3-rose-metal	Alloy	light	T3 Themes · Rose Metal	A muted rose finish balanced with cyan.
+t3-space-white	Alloy	dark	T3 Themes · Space White	Bright aluminium with a single cool focus colour.
+t3-airfoil	Lucent	dark	T3 Themes · Airfoil	Clear air blue with a violet insertion point.
+t3-clear-skies	Lucent	light	T3 Themes · Clear Skies	Periwinkle over a blue glass sidebar.
+t3-glacier-bay	Lucent	dark	T3 Themes · Glacier Bay	Light through teal ice with copper details.
+t3-mist-glass	Lucent	light	T3 Themes · Mist Glass	Lavender and warm straw over frosted panels.
+t3-beach-glass	Lucent	dark	T3 Themes · Beach Glass	Pale sea glass with terracotta controls.
+t3-solar-film	Lucent	light	T3 Themes · Solar Film	Amber film over sand with a rose caret.
+t3-smoky-blue	Lucent	dark	T3 Themes · Smoky Blue	Powder blue panels and mulberry.
+t3-waterline	Lucent	light	T3 Themes · Waterline	Lagoon blue on a dark blue base.
+t3-plainspoken	Dialogue	light	T3 Themes · Plainspoken	Neutral conversation with mint reserved for the cursor.
+t3-deep-ink	Dialogue	dark	T3 Themes · Deep Ink	Black ink and a cool blue selection.
+t3-soft-spoken	Dialogue	light	T3 Themes · Soft Spoken	Warm grey controls and an orange cursor.
+t3-positive-space	Dialogue	dark	T3 Themes · Positive Space	White space with eucalyptus highlights.
+t3-counterform	Dialogue	light	T3 Themes · Counterform	Charcoal and a subtle wash of plum.
+t3-quiet-signal	Dialogue	dark	T3 Themes · Quiet Signal	Cool grey with soft cyan actions.
+t3-off-white	Dialogue	light	T3 Themes · Off White	Ivory panels with pale green selections.
+t3-neutral-point	Dialogue	dark	T3 Themes · Neutral Point	Mid grey controls with apricot type accents.
+t3-shell-blue	Keystroke	dark	T3 Themes · Shell Blue	Midnight shell with bright blue and sea foam.
+t3-control-room	Keystroke	light	T3 Themes · Control Room	Green phosphor with a honey cursor.
+t3-hotkey	Keystroke	dark	T3 Themes · Hotkey	Violet commands and a cyan prompt.
+t3-line-feed	Keystroke	light	T3 Themes · Line Feed	Slate with a high visibility lime cursor.
+t3-tab-stop	Keystroke	dark	T3 Themes · Tab Stop	Burnished orange with cool blue input.
+t3-pipe-wire	Keystroke	light	T3 Themes · Pipe Wire	Cyan selections and a coral cursor.
+t3-escape-key	Keystroke	dark	T3 Themes · Escape Key	Berry highlights and violet caret.
+t3-return-code	Keystroke	light	T3 Themes · Return Code	Brass prompt on a matte grey shell.
+t3-copy-desk	Margin	light	T3 Themes · Copy Desk	Bone paper and warm brown headings.
+t3-folio-blue	Margin	dark	T3 Themes · Folio Blue	Blue book cloth with copper details.
+t3-tracing-vellum	Margin	light	T3 Themes · Tracing Vellum	Grey pencil and a pink marker.
+t3-galley-proof	Margin	dark	T3 Themes · Galley Proof	Vermilion and blue grey on warm paper.
+t3-indigo-ribbon	Margin	light	T3 Themes · Indigo Ribbon	Carbon blue with an ochre cursor.
+t3-book-linen	Margin	dark	T3 Themes · Book Linen	Moss green with an orange annotation colour.
+t3-soft-return	Margin	light	T3 Themes · Soft Return	Heather and pale turquoise.
+t3-fine-print	Margin	dark	T3 Themes · Fine Print	Nearly neutral newsprint with gold accents.
+t3-split-view	Duplex	dark	T3 Themes · Split View	Blue selected lines with sienna matches.
+t3-diff-view	Duplex	light	T3 Themes · Diff View	Bottle green and coral for review notes.
+t3-merge-base	Duplex	dark	T3 Themes · Merge Base	Saturated violet on grey plum.
+t3-revision-set	Duplex	light	T3 Themes · Revision Set	Red pencil and cool blue selections.
+t3-two-columns	Duplex	dark	T3 Themes · Two Columns	Green slate with soft gold.
+t3-sidecar	Duplex	light	T3 Themes · Sidecar	Storm blue and rose against steel.
+t3-code-owner	Duplex	dark	T3 Themes · Code Owner	Bronze tools with a blue marker.
+t3-three-way	Duplex	light	T3 Themes · Three Way	Dusty iris actions with a jade cursor.
+t3-daylight-plus	Optical	light	T3 Themes · Daylight Plus	White and black with a single clear blue cue.
+t3-halogen	Optical	dark	T3 Themes · Halogen	Bright amber text accents for low light.
+t3-light-meter	Optical	light	T3 Themes · Light Meter	Azure on deep navy with luminous gold.
+t3-pin-sharp	Optical	dark	T3 Themes · Pin Sharp	Violet against ink with a bright mint cursor.
+t3-dark-glass	Optical	light	T3 Themes · Dark Glass	A dark green aperture with a cream cursor.
+t3-type-gauge	Optical	dark	T3 Themes · Type Gauge	Electric lilac with magenta highlights.
+t3-black-level	Optical	light	T3 Themes · Black Level	Cyan above a graphite black point.
+t3-proof-light	Optical	dark	T3 Themes · Proof Light	Raspberry and sky blue with crisp borders.
+t3-night-mooring	Stillwater	dark	T3 Themes · Night Mooring	Dusk blue and lilac.
+t3-cairn	Stillwater	light	T3 Themes · Cairn	Warm stone and quiet pine.
+t3-low-tide	Stillwater	dark	T3 Themes · Low Tide	Muted teal with a sand accent.
+t3-quiet-platform	Stillwater	light	T3 Themes · Quiet Platform	Smoky violet over a quiet station grey.
+t3-after-rain	Stillwater	dark	T3 Themes · After Rain	Blue grey with fresh green cursor.
+t3-wind-down	Stillwater	light	T3 Themes · Wind Down	Faded clay and pale denim.
+t3-late-shift	Stillwater	dark	T3 Themes · Late Shift	Desaturated indigo with rosewood.
+t3-night-index	Stillwater	light	T3 Themes · Night Index	Eucalyptus and a muted plum marker.
+t3-caliper	Drafting	light	T3 Themes · Caliper	Technical blue with a burnt orange cursor.
+t3-set-square	Drafting	dark	T3 Themes · Set Square	Royal blue and a teal highlight.
+t3-datum	Drafting	light	T3 Themes · Datum	Cyan details on drafting grey.
+t3-graphite-lead	Drafting	dark	T3 Themes · Graphite Lead	Silver pencil with a brass point.
+t3-plotter-ink	Drafting	light	T3 Themes · Plotter Ink	Fern green and steel blue.
+t3-vector-ink	Drafting	dark	T3 Themes · Vector Ink	Mulberry and muted mint.
+t3-scale-rule	Drafting	light	T3 Themes · Scale Rule	Matte brass and pale turquoise.
+t3-protractor	Drafting	dark	T3 Themes · Protractor	Red clay on cream with cool blue markers.
+t3-build-log	Diagnostics	dark	T3 Themes · Build Log	Blue actions and a clean green prompt.
+t3-type-check	Diagnostics	light	T3 Themes · Type Check	Violet panels with an amber insertion point.
+t3-first-pass	Diagnostics	dark	T3 Themes · First Pass	Garden green with distinct blue selection.
+t3-backtrace	Diagnostics	light	T3 Themes · Backtrace	Apricot over a warm grey base.
+t3-task-queue	Diagnostics	dark	T3 Themes · Task Queue	Sky blue with a gold prompt.
+t3-stack-frame	Diagnostics	light	T3 Themes · Stack Frame	Slate violet and a peach cursor.
+t3-watch-mode	Diagnostics	dark	T3 Themes · Watch Mode	Jade and dusty orchid.
+t3-dry-run	Diagnostics	light	T3 Themes · Dry Run	Warm graphite and sky blue.
 t3-alpenglow	Journeys	dark	T3 Themes · Alpenglow	A red cable car glides between snowfields as the last coral light catches the ridges.
 t3-breakwater	Journeys	dark	T3 Themes · Breakwater	A striped lighthouse on the headland sweeps a beam over the waves. A sailboat crosses the bay.
 t3-silk-road	Journeys	light	T3 Themes · Silk Road	A camel caravan follows the dune line past a cluster of palms. Copper, sand and pool blue.

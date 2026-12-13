@@ -1323,6 +1323,726 @@
     "preview": "screenshots/t3-jasper/preview.webp"
   },
   {
+    "id": "t3-satin-silver",
+    "name": "T3 Themes · Satin Silver",
+    "group": "Alloy",
+    "appearance": "light",
+    "about": "Brushed silver, cobalt actions and an amber cursor.",
+    "file": "themes/t3-satin-silver.json",
+    "preview": "screenshots/t3-satin-silver/preview.webp"
+  },
+  {
+    "id": "t3-space-black",
+    "name": "T3 Themes · Space Black",
+    "group": "Alloy",
+    "appearance": "dark",
+    "about": "A graphite sidebar beside an indigo selection.",
+    "file": "themes/t3-space-black.json",
+    "preview": "screenshots/t3-space-black/preview.webp"
+  },
+  {
+    "id": "t3-natural-titanium",
+    "name": "T3 Themes · Natural Titanium",
+    "group": "Alloy",
+    "appearance": "light",
+    "about": "Warm titanium and a sky blue caret.",
+    "file": "themes/t3-natural-titanium.json",
+    "preview": "screenshots/t3-natural-titanium/preview.webp"
+  },
+  {
+    "id": "t3-palladium",
+    "name": "T3 Themes · Palladium",
+    "group": "Alloy",
+    "appearance": "dark",
+    "about": "Silver blue surfaces and peach highlights.",
+    "file": "themes/t3-palladium.json",
+    "preview": "screenshots/t3-palladium/preview.webp"
+  },
+  {
+    "id": "t3-anodized",
+    "name": "T3 Themes · Anodized",
+    "group": "Alloy",
+    "appearance": "light",
+    "about": "Soft violet actions with a green terminal cursor.",
+    "file": "themes/t3-anodized.json",
+    "preview": "screenshots/t3-anodized/preview.webp"
+  },
+  {
+    "id": "t3-tool-steel",
+    "name": "T3 Themes · Tool Steel",
+    "group": "Alloy",
+    "appearance": "dark",
+    "about": "Dark steel with slate edges and brass.",
+    "file": "themes/t3-tool-steel.json",
+    "preview": "screenshots/t3-tool-steel/preview.webp"
+  },
+  {
+    "id": "t3-rose-metal",
+    "name": "T3 Themes · Rose Metal",
+    "group": "Alloy",
+    "appearance": "light",
+    "about": "A muted rose finish balanced with cyan.",
+    "file": "themes/t3-rose-metal.json",
+    "preview": "screenshots/t3-rose-metal/preview.webp"
+  },
+  {
+    "id": "t3-space-white",
+    "name": "T3 Themes · Space White",
+    "group": "Alloy",
+    "appearance": "dark",
+    "about": "Bright aluminium with a single cool focus colour.",
+    "file": "themes/t3-space-white.json",
+    "preview": "screenshots/t3-space-white/preview.webp"
+  },
+  {
+    "id": "t3-airfoil",
+    "name": "T3 Themes · Airfoil",
+    "group": "Lucent",
+    "appearance": "dark",
+    "about": "Clear air blue with a violet insertion point.",
+    "file": "themes/t3-airfoil.json",
+    "preview": "screenshots/t3-airfoil/preview.webp"
+  },
+  {
+    "id": "t3-clear-skies",
+    "name": "T3 Themes · Clear Skies",
+    "group": "Lucent",
+    "appearance": "light",
+    "about": "Periwinkle over a blue glass sidebar.",
+    "file": "themes/t3-clear-skies.json",
+    "preview": "screenshots/t3-clear-skies/preview.webp"
+  },
+  {
+    "id": "t3-glacier-bay",
+    "name": "T3 Themes · Glacier Bay",
+    "group": "Lucent",
+    "appearance": "dark",
+    "about": "Light through teal ice with copper details.",
+    "file": "themes/t3-glacier-bay.json",
+    "preview": "screenshots/t3-glacier-bay/preview.webp"
+  },
+  {
+    "id": "t3-mist-glass",
+    "name": "T3 Themes · Mist Glass",
+    "group": "Lucent",
+    "appearance": "light",
+    "about": "Lavender and warm straw over frosted panels.",
+    "file": "themes/t3-mist-glass.json",
+    "preview": "screenshots/t3-mist-glass/preview.webp"
+  },
+  {
+    "id": "t3-beach-glass",
+    "name": "T3 Themes · Beach Glass",
+    "group": "Lucent",
+    "appearance": "dark",
+    "about": "Pale sea glass with terracotta controls.",
+    "file": "themes/t3-beach-glass.json",
+    "preview": "screenshots/t3-beach-glass/preview.webp"
+  },
+  {
+    "id": "t3-solar-film",
+    "name": "T3 Themes · Solar Film",
+    "group": "Lucent",
+    "appearance": "light",
+    "about": "Amber film over sand with a rose caret.",
+    "file": "themes/t3-solar-film.json",
+    "preview": "screenshots/t3-solar-film/preview.webp"
+  },
+  {
+    "id": "t3-smoky-blue",
+    "name": "T3 Themes · Smoky Blue",
+    "group": "Lucent",
+    "appearance": "dark",
+    "about": "Powder blue panels and mulberry.",
+    "file": "themes/t3-smoky-blue.json",
+    "preview": "screenshots/t3-smoky-blue/preview.webp"
+  },
+  {
+    "id": "t3-waterline",
+    "name": "T3 Themes · Waterline",
+    "group": "Lucent",
+    "appearance": "light",
+    "about": "Lagoon blue on a dark blue base.",
+    "file": "themes/t3-waterline.json",
+    "preview": "screenshots/t3-waterline/preview.webp"
+  },
+  {
+    "id": "t3-plainspoken",
+    "name": "T3 Themes · Plainspoken",
+    "group": "Dialogue",
+    "appearance": "light",
+    "about": "Neutral conversation with mint reserved for the cursor.",
+    "file": "themes/t3-plainspoken.json",
+    "preview": "screenshots/t3-plainspoken/preview.webp"
+  },
+  {
+    "id": "t3-deep-ink",
+    "name": "T3 Themes · Deep Ink",
+    "group": "Dialogue",
+    "appearance": "dark",
+    "about": "Black ink and a cool blue selection.",
+    "file": "themes/t3-deep-ink.json",
+    "preview": "screenshots/t3-deep-ink/preview.webp"
+  },
+  {
+    "id": "t3-soft-spoken",
+    "name": "T3 Themes · Soft Spoken",
+    "group": "Dialogue",
+    "appearance": "light",
+    "about": "Warm grey controls and an orange cursor.",
+    "file": "themes/t3-soft-spoken.json",
+    "preview": "screenshots/t3-soft-spoken/preview.webp"
+  },
+  {
+    "id": "t3-positive-space",
+    "name": "T3 Themes · Positive Space",
+    "group": "Dialogue",
+    "appearance": "dark",
+    "about": "White space with eucalyptus highlights.",
+    "file": "themes/t3-positive-space.json",
+    "preview": "screenshots/t3-positive-space/preview.webp"
+  },
+  {
+    "id": "t3-counterform",
+    "name": "T3 Themes · Counterform",
+    "group": "Dialogue",
+    "appearance": "light",
+    "about": "Charcoal and a subtle wash of plum.",
+    "file": "themes/t3-counterform.json",
+    "preview": "screenshots/t3-counterform/preview.webp"
+  },
+  {
+    "id": "t3-quiet-signal",
+    "name": "T3 Themes · Quiet Signal",
+    "group": "Dialogue",
+    "appearance": "dark",
+    "about": "Cool grey with soft cyan actions.",
+    "file": "themes/t3-quiet-signal.json",
+    "preview": "screenshots/t3-quiet-signal/preview.webp"
+  },
+  {
+    "id": "t3-off-white",
+    "name": "T3 Themes · Off White",
+    "group": "Dialogue",
+    "appearance": "light",
+    "about": "Ivory panels with pale green selections.",
+    "file": "themes/t3-off-white.json",
+    "preview": "screenshots/t3-off-white/preview.webp"
+  },
+  {
+    "id": "t3-neutral-point",
+    "name": "T3 Themes · Neutral Point",
+    "group": "Dialogue",
+    "appearance": "dark",
+    "about": "Mid grey controls with apricot type accents.",
+    "file": "themes/t3-neutral-point.json",
+    "preview": "screenshots/t3-neutral-point/preview.webp"
+  },
+  {
+    "id": "t3-shell-blue",
+    "name": "T3 Themes · Shell Blue",
+    "group": "Keystroke",
+    "appearance": "dark",
+    "about": "Midnight shell with bright blue and sea foam.",
+    "file": "themes/t3-shell-blue.json",
+    "preview": "screenshots/t3-shell-blue/preview.webp"
+  },
+  {
+    "id": "t3-control-room",
+    "name": "T3 Themes · Control Room",
+    "group": "Keystroke",
+    "appearance": "light",
+    "about": "Green phosphor with a honey cursor.",
+    "file": "themes/t3-control-room.json",
+    "preview": "screenshots/t3-control-room/preview.webp"
+  },
+  {
+    "id": "t3-hotkey",
+    "name": "T3 Themes · Hotkey",
+    "group": "Keystroke",
+    "appearance": "dark",
+    "about": "Violet commands and a cyan prompt.",
+    "file": "themes/t3-hotkey.json",
+    "preview": "screenshots/t3-hotkey/preview.webp"
+  },
+  {
+    "id": "t3-line-feed",
+    "name": "T3 Themes · Line Feed",
+    "group": "Keystroke",
+    "appearance": "light",
+    "about": "Slate with a high visibility lime cursor.",
+    "file": "themes/t3-line-feed.json",
+    "preview": "screenshots/t3-line-feed/preview.webp"
+  },
+  {
+    "id": "t3-tab-stop",
+    "name": "T3 Themes · Tab Stop",
+    "group": "Keystroke",
+    "appearance": "dark",
+    "about": "Burnished orange with cool blue input.",
+    "file": "themes/t3-tab-stop.json",
+    "preview": "screenshots/t3-tab-stop/preview.webp"
+  },
+  {
+    "id": "t3-pipe-wire",
+    "name": "T3 Themes · Pipe Wire",
+    "group": "Keystroke",
+    "appearance": "light",
+    "about": "Cyan selections and a coral cursor.",
+    "file": "themes/t3-pipe-wire.json",
+    "preview": "screenshots/t3-pipe-wire/preview.webp"
+  },
+  {
+    "id": "t3-escape-key",
+    "name": "T3 Themes · Escape Key",
+    "group": "Keystroke",
+    "appearance": "dark",
+    "about": "Berry highlights and violet caret.",
+    "file": "themes/t3-escape-key.json",
+    "preview": "screenshots/t3-escape-key/preview.webp"
+  },
+  {
+    "id": "t3-return-code",
+    "name": "T3 Themes · Return Code",
+    "group": "Keystroke",
+    "appearance": "light",
+    "about": "Brass prompt on a matte grey shell.",
+    "file": "themes/t3-return-code.json",
+    "preview": "screenshots/t3-return-code/preview.webp"
+  },
+  {
+    "id": "t3-copy-desk",
+    "name": "T3 Themes · Copy Desk",
+    "group": "Margin",
+    "appearance": "light",
+    "about": "Bone paper and warm brown headings.",
+    "file": "themes/t3-copy-desk.json",
+    "preview": "screenshots/t3-copy-desk/preview.webp"
+  },
+  {
+    "id": "t3-folio-blue",
+    "name": "T3 Themes · Folio Blue",
+    "group": "Margin",
+    "appearance": "dark",
+    "about": "Blue book cloth with copper details.",
+    "file": "themes/t3-folio-blue.json",
+    "preview": "screenshots/t3-folio-blue/preview.webp"
+  },
+  {
+    "id": "t3-tracing-vellum",
+    "name": "T3 Themes · Tracing Vellum",
+    "group": "Margin",
+    "appearance": "light",
+    "about": "Grey pencil and a pink marker.",
+    "file": "themes/t3-tracing-vellum.json",
+    "preview": "screenshots/t3-tracing-vellum/preview.webp"
+  },
+  {
+    "id": "t3-galley-proof",
+    "name": "T3 Themes · Galley Proof",
+    "group": "Margin",
+    "appearance": "dark",
+    "about": "Vermilion and blue grey on warm paper.",
+    "file": "themes/t3-galley-proof.json",
+    "preview": "screenshots/t3-galley-proof/preview.webp"
+  },
+  {
+    "id": "t3-indigo-ribbon",
+    "name": "T3 Themes · Indigo Ribbon",
+    "group": "Margin",
+    "appearance": "light",
+    "about": "Carbon blue with an ochre cursor.",
+    "file": "themes/t3-indigo-ribbon.json",
+    "preview": "screenshots/t3-indigo-ribbon/preview.webp"
+  },
+  {
+    "id": "t3-book-linen",
+    "name": "T3 Themes · Book Linen",
+    "group": "Margin",
+    "appearance": "dark",
+    "about": "Moss green with an orange annotation colour.",
+    "file": "themes/t3-book-linen.json",
+    "preview": "screenshots/t3-book-linen/preview.webp"
+  },
+  {
+    "id": "t3-soft-return",
+    "name": "T3 Themes · Soft Return",
+    "group": "Margin",
+    "appearance": "light",
+    "about": "Heather and pale turquoise.",
+    "file": "themes/t3-soft-return.json",
+    "preview": "screenshots/t3-soft-return/preview.webp"
+  },
+  {
+    "id": "t3-fine-print",
+    "name": "T3 Themes · Fine Print",
+    "group": "Margin",
+    "appearance": "dark",
+    "about": "Nearly neutral newsprint with gold accents.",
+    "file": "themes/t3-fine-print.json",
+    "preview": "screenshots/t3-fine-print/preview.webp"
+  },
+  {
+    "id": "t3-split-view",
+    "name": "T3 Themes · Split View",
+    "group": "Duplex",
+    "appearance": "dark",
+    "about": "Blue selected lines with sienna matches.",
+    "file": "themes/t3-split-view.json",
+    "preview": "screenshots/t3-split-view/preview.webp"
+  },
+  {
+    "id": "t3-diff-view",
+    "name": "T3 Themes · Diff View",
+    "group": "Duplex",
+    "appearance": "light",
+    "about": "Bottle green and coral for review notes.",
+    "file": "themes/t3-diff-view.json",
+    "preview": "screenshots/t3-diff-view/preview.webp"
+  },
+  {
+    "id": "t3-merge-base",
+    "name": "T3 Themes · Merge Base",
+    "group": "Duplex",
+    "appearance": "dark",
+    "about": "Saturated violet on grey plum.",
+    "file": "themes/t3-merge-base.json",
+    "preview": "screenshots/t3-merge-base/preview.webp"
+  },
+  {
+    "id": "t3-revision-set",
+    "name": "T3 Themes · Revision Set",
+    "group": "Duplex",
+    "appearance": "light",
+    "about": "Red pencil and cool blue selections.",
+    "file": "themes/t3-revision-set.json",
+    "preview": "screenshots/t3-revision-set/preview.webp"
+  },
+  {
+    "id": "t3-two-columns",
+    "name": "T3 Themes · Two Columns",
+    "group": "Duplex",
+    "appearance": "dark",
+    "about": "Green slate with soft gold.",
+    "file": "themes/t3-two-columns.json",
+    "preview": "screenshots/t3-two-columns/preview.webp"
+  },
+  {
+    "id": "t3-sidecar",
+    "name": "T3 Themes · Sidecar",
+    "group": "Duplex",
+    "appearance": "light",
+    "about": "Storm blue and rose against steel.",
+    "file": "themes/t3-sidecar.json",
+    "preview": "screenshots/t3-sidecar/preview.webp"
+  },
+  {
+    "id": "t3-code-owner",
+    "name": "T3 Themes · Code Owner",
+    "group": "Duplex",
+    "appearance": "dark",
+    "about": "Bronze tools with a blue marker.",
+    "file": "themes/t3-code-owner.json",
+    "preview": "screenshots/t3-code-owner/preview.webp"
+  },
+  {
+    "id": "t3-three-way",
+    "name": "T3 Themes · Three Way",
+    "group": "Duplex",
+    "appearance": "light",
+    "about": "Dusty iris actions with a jade cursor.",
+    "file": "themes/t3-three-way.json",
+    "preview": "screenshots/t3-three-way/preview.webp"
+  },
+  {
+    "id": "t3-daylight-plus",
+    "name": "T3 Themes · Daylight Plus",
+    "group": "Optical",
+    "appearance": "light",
+    "about": "White and black with a single clear blue cue.",
+    "file": "themes/t3-daylight-plus.json",
+    "preview": "screenshots/t3-daylight-plus/preview.webp"
+  },
+  {
+    "id": "t3-halogen",
+    "name": "T3 Themes · Halogen",
+    "group": "Optical",
+    "appearance": "dark",
+    "about": "Bright amber text accents for low light.",
+    "file": "themes/t3-halogen.json",
+    "preview": "screenshots/t3-halogen/preview.webp"
+  },
+  {
+    "id": "t3-light-meter",
+    "name": "T3 Themes · Light Meter",
+    "group": "Optical",
+    "appearance": "light",
+    "about": "Azure on deep navy with luminous gold.",
+    "file": "themes/t3-light-meter.json",
+    "preview": "screenshots/t3-light-meter/preview.webp"
+  },
+  {
+    "id": "t3-pin-sharp",
+    "name": "T3 Themes · Pin Sharp",
+    "group": "Optical",
+    "appearance": "dark",
+    "about": "Violet against ink with a bright mint cursor.",
+    "file": "themes/t3-pin-sharp.json",
+    "preview": "screenshots/t3-pin-sharp/preview.webp"
+  },
+  {
+    "id": "t3-dark-glass",
+    "name": "T3 Themes · Dark Glass",
+    "group": "Optical",
+    "appearance": "light",
+    "about": "A dark green aperture with a cream cursor.",
+    "file": "themes/t3-dark-glass.json",
+    "preview": "screenshots/t3-dark-glass/preview.webp"
+  },
+  {
+    "id": "t3-type-gauge",
+    "name": "T3 Themes · Type Gauge",
+    "group": "Optical",
+    "appearance": "dark",
+    "about": "Electric lilac with magenta highlights.",
+    "file": "themes/t3-type-gauge.json",
+    "preview": "screenshots/t3-type-gauge/preview.webp"
+  },
+  {
+    "id": "t3-black-level",
+    "name": "T3 Themes · Black Level",
+    "group": "Optical",
+    "appearance": "light",
+    "about": "Cyan above a graphite black point.",
+    "file": "themes/t3-black-level.json",
+    "preview": "screenshots/t3-black-level/preview.webp"
+  },
+  {
+    "id": "t3-proof-light",
+    "name": "T3 Themes · Proof Light",
+    "group": "Optical",
+    "appearance": "dark",
+    "about": "Raspberry and sky blue with crisp borders.",
+    "file": "themes/t3-proof-light.json",
+    "preview": "screenshots/t3-proof-light/preview.webp"
+  },
+  {
+    "id": "t3-night-mooring",
+    "name": "T3 Themes · Night Mooring",
+    "group": "Stillwater",
+    "appearance": "dark",
+    "about": "Dusk blue and lilac.",
+    "file": "themes/t3-night-mooring.json",
+    "preview": "screenshots/t3-night-mooring/preview.webp"
+  },
+  {
+    "id": "t3-cairn",
+    "name": "T3 Themes · Cairn",
+    "group": "Stillwater",
+    "appearance": "light",
+    "about": "Warm stone and quiet pine.",
+    "file": "themes/t3-cairn.json",
+    "preview": "screenshots/t3-cairn/preview.webp"
+  },
+  {
+    "id": "t3-low-tide",
+    "name": "T3 Themes · Low Tide",
+    "group": "Stillwater",
+    "appearance": "dark",
+    "about": "Muted teal with a sand accent.",
+    "file": "themes/t3-low-tide.json",
+    "preview": "screenshots/t3-low-tide/preview.webp"
+  },
+  {
+    "id": "t3-quiet-platform",
+    "name": "T3 Themes · Quiet Platform",
+    "group": "Stillwater",
+    "appearance": "light",
+    "about": "Smoky violet over a quiet station grey.",
+    "file": "themes/t3-quiet-platform.json",
+    "preview": "screenshots/t3-quiet-platform/preview.webp"
+  },
+  {
+    "id": "t3-after-rain",
+    "name": "T3 Themes · After Rain",
+    "group": "Stillwater",
+    "appearance": "dark",
+    "about": "Blue grey with fresh green cursor.",
+    "file": "themes/t3-after-rain.json",
+    "preview": "screenshots/t3-after-rain/preview.webp"
+  },
+  {
+    "id": "t3-wind-down",
+    "name": "T3 Themes · Wind Down",
+    "group": "Stillwater",
+    "appearance": "light",
+    "about": "Faded clay and pale denim.",
+    "file": "themes/t3-wind-down.json",
+    "preview": "screenshots/t3-wind-down/preview.webp"
+  },
+  {
+    "id": "t3-late-shift",
+    "name": "T3 Themes · Late Shift",
+    "group": "Stillwater",
+    "appearance": "dark",
+    "about": "Desaturated indigo with rosewood.",
+    "file": "themes/t3-late-shift.json",
+    "preview": "screenshots/t3-late-shift/preview.webp"
+  },
+  {
+    "id": "t3-night-index",
+    "name": "T3 Themes · Night Index",
+    "group": "Stillwater",
+    "appearance": "light",
+    "about": "Eucalyptus and a muted plum marker.",
+    "file": "themes/t3-night-index.json",
+    "preview": "screenshots/t3-night-index/preview.webp"
+  },
+  {
+    "id": "t3-caliper",
+    "name": "T3 Themes · Caliper",
+    "group": "Drafting",
+    "appearance": "light",
+    "about": "Technical blue with a burnt orange cursor.",
+    "file": "themes/t3-caliper.json",
+    "preview": "screenshots/t3-caliper/preview.webp"
+  },
+  {
+    "id": "t3-set-square",
+    "name": "T3 Themes · Set Square",
+    "group": "Drafting",
+    "appearance": "dark",
+    "about": "Royal blue and a teal highlight.",
+    "file": "themes/t3-set-square.json",
+    "preview": "screenshots/t3-set-square/preview.webp"
+  },
+  {
+    "id": "t3-datum",
+    "name": "T3 Themes · Datum",
+    "group": "Drafting",
+    "appearance": "light",
+    "about": "Cyan details on drafting grey.",
+    "file": "themes/t3-datum.json",
+    "preview": "screenshots/t3-datum/preview.webp"
+  },
+  {
+    "id": "t3-graphite-lead",
+    "name": "T3 Themes · Graphite Lead",
+    "group": "Drafting",
+    "appearance": "dark",
+    "about": "Silver pencil with a brass point.",
+    "file": "themes/t3-graphite-lead.json",
+    "preview": "screenshots/t3-graphite-lead/preview.webp"
+  },
+  {
+    "id": "t3-plotter-ink",
+    "name": "T3 Themes · Plotter Ink",
+    "group": "Drafting",
+    "appearance": "light",
+    "about": "Fern green and steel blue.",
+    "file": "themes/t3-plotter-ink.json",
+    "preview": "screenshots/t3-plotter-ink/preview.webp"
+  },
+  {
+    "id": "t3-vector-ink",
+    "name": "T3 Themes · Vector Ink",
+    "group": "Drafting",
+    "appearance": "dark",
+    "about": "Mulberry and muted mint.",
+    "file": "themes/t3-vector-ink.json",
+    "preview": "screenshots/t3-vector-ink/preview.webp"
+  },
+  {
+    "id": "t3-scale-rule",
+    "name": "T3 Themes · Scale Rule",
+    "group": "Drafting",
+    "appearance": "light",
+    "about": "Matte brass and pale turquoise.",
+    "file": "themes/t3-scale-rule.json",
+    "preview": "screenshots/t3-scale-rule/preview.webp"
+  },
+  {
+    "id": "t3-protractor",
+    "name": "T3 Themes · Protractor",
+    "group": "Drafting",
+    "appearance": "dark",
+    "about": "Red clay on cream with cool blue markers.",
+    "file": "themes/t3-protractor.json",
+    "preview": "screenshots/t3-protractor/preview.webp"
+  },
+  {
+    "id": "t3-build-log",
+    "name": "T3 Themes · Build Log",
+    "group": "Diagnostics",
+    "appearance": "dark",
+    "about": "Blue actions and a clean green prompt.",
+    "file": "themes/t3-build-log.json",
+    "preview": "screenshots/t3-build-log/preview.webp"
+  },
+  {
+    "id": "t3-type-check",
+    "name": "T3 Themes · Type Check",
+    "group": "Diagnostics",
+    "appearance": "light",
+    "about": "Violet panels with an amber insertion point.",
+    "file": "themes/t3-type-check.json",
+    "preview": "screenshots/t3-type-check/preview.webp"
+  },
+  {
+    "id": "t3-first-pass",
+    "name": "T3 Themes · First Pass",
+    "group": "Diagnostics",
+    "appearance": "dark",
+    "about": "Garden green with distinct blue selection.",
+    "file": "themes/t3-first-pass.json",
+    "preview": "screenshots/t3-first-pass/preview.webp"
+  },
+  {
+    "id": "t3-backtrace",
+    "name": "T3 Themes · Backtrace",
+    "group": "Diagnostics",
+    "appearance": "light",
+    "about": "Apricot over a warm grey base.",
+    "file": "themes/t3-backtrace.json",
+    "preview": "screenshots/t3-backtrace/preview.webp"
+  },
+  {
+    "id": "t3-task-queue",
+    "name": "T3 Themes · Task Queue",
+    "group": "Diagnostics",
+    "appearance": "dark",
+    "about": "Sky blue with a gold prompt.",
+    "file": "themes/t3-task-queue.json",
+    "preview": "screenshots/t3-task-queue/preview.webp"
+  },
+  {
+    "id": "t3-stack-frame",
+    "name": "T3 Themes · Stack Frame",
+    "group": "Diagnostics",
+    "appearance": "light",
+    "about": "Slate violet and a peach cursor.",
+    "file": "themes/t3-stack-frame.json",
+    "preview": "screenshots/t3-stack-frame/preview.webp"
+  },
+  {
+    "id": "t3-watch-mode",
+    "name": "T3 Themes · Watch Mode",
+    "group": "Diagnostics",
+    "appearance": "dark",
+    "about": "Jade and dusty orchid.",
+    "file": "themes/t3-watch-mode.json",
+    "preview": "screenshots/t3-watch-mode/preview.webp"
+  },
+  {
+    "id": "t3-dry-run",
+    "name": "T3 Themes · Dry Run",
+    "group": "Diagnostics",
+    "appearance": "light",
+    "about": "Warm graphite and sky blue.",
+    "file": "themes/t3-dry-run.json",
+    "preview": "screenshots/t3-dry-run/preview.webp"
+  },
+  {
     "id": "t3-alpenglow",
     "name": "T3 Themes · Alpenglow",
     "group": "Journeys",

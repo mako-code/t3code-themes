@@ -44,6 +44,20 @@ It needs `curl` and touches only its own theme files.
 
 1. Download the files you want from [`themes/`](../themes) (open a file, then **Download raw file**).
 2. In T3 Code open **Settings → Appearance → Add theme → Choose files** and select them.
+3. Check the filename and click **Add theme** to apply it.
+
+## Make a custom theme
+
+Choose **Presets** in [T3 Theme Studio](https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1) to change individual parts. **Get theme → Download JSON** bundles both appearances and your mix in one file. Use **Add theme** in T3 Code as above.
+
+From a local clone, you can also list the available presets and export a mix without installing it.
+
+```sh
+node studio/customize.mjs --effects-list
+node studio/customize.mjs moon-jelly --effects inlay-high-tide,companion-jelly,rim-northern-arc --print > tide.json
+```
+
+The `--effects` option replaces the theme’s mix. Choose one preset per component or use `--effects none` to remove the mix. Use `--no-motion` for a still version.
 
 ## Windows (PowerShell)
 
@@ -58,6 +72,7 @@ Press <kbd>⌘</kbd><kbd>⌥</kbd><kbd>A</kbd> (<kbd>Ctrl</kbd><kbd>Alt</kbd><kb
 
 ## Trouble
 
+- **The JSON has colours but the CSS is missing.** T3 Code [v0.1.16](https://github.com/pingdotgg/t3code/blob/v0.1.16/packages/contracts/src/server.ts#L1019-L1036) accepts up to 100,000 CSS characters. Older versions can have a lower limit. Check the meter under **Advanced → CSS** and update T3 Code if needed.
 - **A theme is missing from the list.** There are more than 32 files in the themes folder; `./install.sh --list` counts them.
 - **Something looks off after a T3 Code update.** The themes restyle the app with CSS. Please [open an issue](https://github.com/mako-code/t3code-themes/issues/new/choose) with the theme name, your T3 Code version and a screenshot.
 - **The backdrop is too much.** Turn it down in the [Studio](https://mako-code.github.io/t3code-themes/studio/), or switch on *Reduce motion* in your system settings: everything then holds still.

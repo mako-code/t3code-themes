@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { join, extname } from 'node:path';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
-const CSS_LIMIT = 50000;              // T3 Code ignores a theme's CSS beyond this
+const CSS_LIMIT = 100_000;              // T3 Code ignores a theme's CSS beyond this
 const FILE_LIMIT = 6 * CSS_LIMIT + 16 * 1024; // and a theme file beyond this
 const THEME_FILES = 32;               // and reads no more than this many files at a time
 // a colour is a hex colour, or rgb(r g b) with an optional alpha: nothing that could carry anything else
@@ -76,6 +76,14 @@ const install = read('install.sh'), starter = (install.match(/^STARTER="([^"]*)"
 if (!starter.length || starter.length > THEME_FILES) fail('install.sh', 'the starter set is empty, or larger than T3 Code reads');
 for (const s of starter) if (!ids.includes(`t3-${s}`)) fail('install.sh', `the starter set names a theme that is not here: ${s}`);
 if (!new RegExp(`\\b${files.length} themes`).test(read('README.md'))) fail('README.md', `does not say there are ${files.length} themes`);
+
+// A theme can appear in both the starter set and its family.
+const gallery = read('GALLERY.md');
+const links = [...gallery.matchAll(/screenshots\/([^/"]+)\/([a-z-]+)\.webp/g)];
+for (const shot of ['preview', 'dark', 'light']) {
+  const pictured = new Set(links.filter((m) => m[2] === shot).map((m) => m[1]));
+  if ([...pictured].sort().join() !== ids.join()) fail('GALLERY.md', `the ${shot} pictures do not match themes.json`);
+}
 
 // ---- nothing private: no paths of anyone's machine in any text file -----------------------------------------------------
 const TEXT = new Set(['.md', '.json', '.tsv', '.sh', '.mjs', '.js', '.css', '.html', '.yml', '.yaml', '.txt', '']);
