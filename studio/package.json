@@ -1,0 +1,23 @@
+{
+  "name": "t3-theme-studio",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "validate": "node tests/validate.mjs",
+    "test": "node tests/verify.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.3.1",
+    "lucide-react": "1.90.0",
+    "radix-ui": "1.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0"
+  }
+}

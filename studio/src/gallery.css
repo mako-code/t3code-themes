@@ -1,0 +1,384 @@
+.galleryPage .feature {
+  background: var(--panel);
+  touch-action: pan-y pinch-zoom;
+  transition: color 180ms ease;
+}
+.feature .panorama {
+  background-color: var(--sky);
+  opacity: 0;
+  transition: opacity 0s 320ms;
+}
+.feature .panorama[data-active='true'] {
+  opacity: 1;
+  z-index: -1;
+  transition: opacity 320ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.feature .panorama:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    color-mix(in srgb, var(--sky) 94%, transparent),
+    color-mix(in srgb, var(--sky) 68%, transparent) 30%,
+    transparent 66%
+  );
+}
+.storyStack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.storyStack .intro {
+  grid-area: 1 / 1;
+  transition:
+    transform 280ms cubic-bezier(0.2, 0.78, 0.31, 1),
+    opacity 190ms ease 75ms;
+}
+.storyStack .intro[aria-hidden='true'] {
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: opacity 85ms ease;
+}
+.studio .feature .slideControls .icon {
+  min-width: 40px;
+  width: 40px;
+  height: 40px;
+}
+.feature .slideControls {
+  gap: 1px;
+}
+.studio .feature .story .icon {
+  background: #10101554;
+}
+.studio .feature.light .story .icon {
+  background: #ffffff61;
+}
+@media (hover: hover) {
+  .studio .feature .story .icon:hover {
+    background: #10101599;
+  }
+  .studio .feature.light .story .icon:hover {
+    background: #ffffffa6;
+  }
+}
+.feature .slideControls .sn button {
+  width: 36px;
+  height: 40px;
+  padding: 0 !important;
+}
+.feature .slideControls .sn button[aria-current='true'] i {
+  width: 24px !important;
+}
+.galleryPage .shot img {
+  display: block;
+  opacity: 0;
+  transition:
+    opacity 140ms ease-out,
+    transform 320ms cubic-bezier(0.2, 0.75, 0.27, 1);
+}
+.galleryPage .shot img.ready {
+  opacity: 1;
+}
+.galleryPage .caption strong,
+.galleryPage .project strong,
+.galleryPage .project small {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.galleryPage .project strong {
+  padding: 0;
+}
+.galleryPage .project small {
+  margin-right: 36px;
+  min-height: 28px;
+}
+.galleryPage .project .icon {
+  bottom: 8px;
+  right: 6px;
+}
+@media (max-width: 850px) {
+  .feature .panorama:before {
+    background: linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--sky) 88%, transparent),
+      color-mix(in srgb, var(--sky) 72%, transparent) 47%,
+      color-mix(in srgb, var(--sky) 48%, transparent) 72%,
+      transparent
+    );
+  }
+  .feature .slideControls {
+    left: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .galleryPage .projectWall {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .galleryPage .projectWall .newCard {
+    min-height: 60px;
+  }
+}
+
+.feature.light .eyebrow i {
+  background: #087563;
+}
+.feature.dark .eyebrow i {
+  box-shadow: 0 0 9px #5ce1c34d;
+}
+.galleryPage .feature .intro {
+  min-width: 0;
+}
+.feature .intro h1 {
+  white-space: nowrap;
+}
+.feature .story .row > button {
+  height: 44px;
+}
+.feature .story .row .icon {
+  width: 44px;
+}
+.studio .feature .slideControls .icon {
+  border-radius: 12px;
+}
+.feature .slideControls button:focus-visible {
+  outline-offset: -2px;
+}
+.studio .feature.light :focus-visible {
+  outline-color: #13202d;
+}
+.studio .feature.dark :focus-visible {
+  outline-color: #fff;
+}
+.studio .feature .enter:hover {
+  box-shadow: 0 4px 12px #04091924;
+}
+.galleryPage .sectionTitle h1 {
+  letter-spacing: -0.04em;
+}
+.galleryPage .empty {
+  text-align: center;
+  padding: clamp(28px, 6vh, 72px) 0;
+}
+.galleryPage .empty > svg {
+  color: var(--muted);
+}
+.galleryPage .empty h2 {
+  max-width: 27ch;
+  line-height: 1.26;
+}
+.galleryPage .empty .sn-btn {
+  color: var(--selected-text);
+  background: var(--selection);
+  border-color: transparent;
+}
+.galleryPage .project button:first-child {
+  border-radius: 10px;
+}
+.galleryPage .project .icon {
+  min-height: 40px;
+  min-width: 40px;
+}
+.galleryPage .project small {
+  margin-right: 40px;
+  min-height: 30px;
+}
+.galleryPage .project .icon:hover {
+  color: var(--danger);
+}
+.galleryPage .wordmark {
+  min-height: 44px;
+  border-radius: 8px;
+}
+.galleryPage .shot img {
+  object-position: center;
+}
+.galleryPage .cardFamily {
+  padding-left: 3px;
+}
+.galleryPage .caption {
+  align-items: flex-start;
+}
+.galleryPage .caption .dots {
+  margin-top: 3px;
+}
+@media (max-width: 680px) {
+  .mast .frame {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 3px;
+    padding-top: 8px;
+  }
+  .mast .frame .tabs {
+    order: 1;
+    flex: 0 0 100%;
+    margin-top: 4px;
+  }
+  .studio .mast .tabs.line .sn-row {
+    height: 44px;
+    padding-inline: 0 !important;
+  }
+  .studio .mast .tabs.line .sn-row i {
+    width: calc(100% / 3) !important;
+  }
+  .mast .frame .sn-solid {
+    padding-inline: 13px;
+  }
+  .galleryPage .organize .menu {
+    min-height: 44px;
+  }
+  .galleryPage .organize .tabs .sn-row button {
+    min-height: 36px;
+  }
+  .galleryPage .sectionTitle .filter .sn-field {
+    height: 44px;
+  }
+  .galleryPage .caption strong {
+    line-height: 1.28;
+  }
+  .galleryPage .cardFamily {
+    padding-left: 0;
+  }
+  .galleryPage .feature .slideControls {
+    left: 12px;
+    bottom: 5px;
+  }
+  .galleryPage .feature .slideControls .sn button {
+    width: clamp(36px, 10vw, 40px);
+  }
+  .galleryPage footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+@media (max-height: 690px) and (max-width: 680px) {
+  .homeBody {
+    padding-top: 10px;
+  }
+  .galleryPage .feature {
+    padding: 15px 16px 46px;
+  }
+  .galleryPage .feature .intro p {
+    display: none;
+  }
+  .galleryPage .feature h1 {
+    font-size: clamp(32px, 10vw, 40px);
+    margin: 7px 0 0;
+  }
+  .galleryPage .feature .slideControls {
+    left: 9px;
+    bottom: 2px;
+  }
+  .galleryPage .sectionTitle {
+    margin: 14px 0 8px;
+    gap: 8px;
+  }
+  .galleryPage .sectionTitle:has(.filter) h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    overflow-wrap: anywhere;
+    font-size: 1px;
+  }
+  .galleryPage .sectionTitle .grow {
+    display: none;
+  }
+  .galleryPage .sectionTitle .filter {
+    order: -1;
+    flex: 1;
+    min-width: 0;
+  }
+  .galleryPage .organize {
+    margin-bottom: 13px;
+  }
+}
+@media (min-width: 681px) and (max-width: 850px),
+  (min-width: 681px) and (max-width: 1050px) and (max-height: 520px) {
+  .galleryPage .feature {
+    padding: 20px 25px 55px;
+  }
+  .galleryPage .sectionTitle .filter {
+    width: min(38vw, 320px);
+  }
+  .galleryPage .organize {
+    display: flex;
+    gap: 10px;
+  }
+  .galleryPage .organize .menu {
+    max-width: 160px;
+  }
+  .galleryPage .organize .menu:last-child {
+    max-width: 120px;
+  }
+  .galleryPage .organize .tabs {
+    flex: 1;
+  }
+  .galleryPage .organize .grow {
+    display: block;
+    flex: 0.2;
+  }
+  .galleryPage .wall,
+  .galleryPage .projectWall {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .galleryPage .feature .slideControls {
+    left: 17px;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 1050px) {
+  .galleryPage .mast {
+    position: relative;
+  }
+  .galleryPage .feature {
+    padding: 16px 20px;
+  }
+  .galleryPage .feature h1 {
+    margin: 6px 0 0;
+    font-size: 34px;
+  }
+  .galleryPage .feature .story p {
+    display: none;
+  }
+  .galleryPage .feature .slideControls {
+    left: auto;
+    right: 6%;
+    bottom: 16px;
+    background: #0d1117a6;
+    border-radius: 22px;
+    color: white;
+  }
+  .galleryPage .feature .story .row {
+    margin-top: 11px;
+  }
+  .galleryPage .homeBody {
+    padding-top: 10px;
+  }
+  .galleryPage .sectionTitle {
+    margin-block: 14px 10px;
+  }
+  .galleryPage .feature .slideControls .sn button {
+    width: 36px;
+  }
+  .galleryPage .feature .slideControls .icon {
+    min-width: 36px;
+    width: 36px;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 650px) {
+  .galleryPage .feature {
+    padding-bottom: 54px;
+  }
+  .galleryPage .feature .slideControls {
+    bottom: 7px;
+    right: auto;
+    left: 13px;
+    background: none;
+    color: inherit;
+  }
+}

@@ -93,7 +93,7 @@ for (const shot of ['preview', 'dark', 'light']) {
 }
 
 // ---- nothing private: no paths of anyone's machine in any text file -----------------------------------------------------
-const TEXT = new Set(['.md', '.json', '.tsv', '.sh', '.mjs', '.js', '.css', '.html', '.yml', '.yaml', '.txt', '']);
+const TEXT = new Set(['.md', '.json', '.tsv', '.sh', '.mjs', '.js', '.jsx', '.cjs', '.css', '.html', '.yml', '.yaml', '.txt', '']);
 const walk = (dir) => readdirSync(join(ROOT, dir), { withFileTypes: true }).flatMap((e) => (e.name === '.git' || e.name === 'node_modules' ? [] : e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]));
 for (const f of walk('.')) {
   if (!TEXT.has(extname(f)) || statSync(join(ROOT, f)).size > 2e6) continue;

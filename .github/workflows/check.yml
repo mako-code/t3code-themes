@@ -24,6 +24,20 @@ jobs:
         run: node scripts/check.mjs
       - name: Every theme through the customizer
         run: node studio/customize.mjs --check
+      - name: Build and verify the published Studio
+        working-directory: studio
+        run: |
+          npm ci --ignore-scripts --no-fund --no-audit
+          npm run build
+          git diff --exit-code -- .
+          npm run validate
+      - name: Test Studio on phone and desktop layouts
+        working-directory: studio
+        env:
+          STUDIO_ENGINE: chromium
+        run: |
+          npx --no-install playwright-core install --only-shell chromium
+          npm test -- check migration-check loading-check
       - name: The install script
         run: |
           shellcheck -s sh install.sh

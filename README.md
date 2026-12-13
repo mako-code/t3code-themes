@@ -11,16 +11,16 @@
   &nbsp; · &nbsp; <a href="docs/install.md">Installation guide</a>
 </p>
 
-<a href="https://mako-code.github.io/t3code-themes/studio/"><img src="assets/studio.webp" alt="Blue Lagoon in Studio’s Create view, with a jellyfish backdrop, a live T3 Code preview and palette controls" width="100%"></a>
+<a href="https://mako-code.github.io/t3code-themes/studio/"><img src="assets/studio.webp" alt="Daydream in T3 Theme Studio with palette controls and a live preview of a new thread in T3 Code" width="100%"></a>
 
 ## Make your first theme
 
-1. **Choose a starting point.** Open [Studio](https://mako-code.github.io/t3code-themes/studio/) and choose **Create**. Customize the theme on screen, select **Start from scratch** or try **Surprise me**.
-2. **Make it yours.** Name your theme and choose an accent under **Colours** on a phone or **Quick edits** on desktop. Try **New pairing** for a second colour. Open **Backdrop** to preview any of the 194 backdrops. The picker stays open while you compare them.
-3. **Check the preview.** Switch between light and dark, open **Code review** and drag the comparison divider to see how your edits affect the diff.
-4. **Install in T3 Code.** Choose **Export → Download JSON**. If you’re on a phone, transfer the file to your computer. In T3 Code, open **Settings → Appearance → Add theme → Choose files**, select the JSON and click **Add theme**.
+1. **Choose a starting point.** Pick a theme in [Explore](https://mako-code.github.io/t3code-themes/studio/), or choose **New theme** (**New** on a phone) and **Start from scratch**.
+2. **Make it yours.** Name your theme at the top. In **Colour**, pick an accent or try **New pairing**. Open **Art** to audition 194 backdrops without leaving the picker.
+3. **Check the preview.** Switch between light and dark, open **Code review** and drag the **Compare** divider to see your changes beside the original.
+4. **Install in T3 Code.** Choose **Export → Download JSON**. On your computer, open **Settings → Appearance → Add theme → Choose files** in T3 Code, select the JSON and click **Add theme**.
 
-In **Discover**, use **←** and **→** or swipe the preview on a phone to browse all 500 themes. On a phone, tap **Discover** again to search. Searches and filters narrow the selection. **My themes** holds your drafts and favourites.
+Before your first edit, the arrows beside the preview browse all 500 themes. Search or filter in **Explore** to narrow the results. On a phone, drag the handle above the tools to give the preview or controls more room.
 
 Prefer a ready-made theme? [Browse all 500 themes](https://mako-code.github.io/t3code-themes/studio/), [see the screenshot gallery](GALLERY.md) or [install the starter set](docs/install.md#the-install-script-macos-linux).
 
@@ -30,11 +30,11 @@ Prefer a ready-made theme? [Browse all 500 themes](https://mako-code.github.io/t
 <tr>
 <td width="50%" valign="top">
 
-### Mix presets in Effects
+### Mix presets
 
-<a href="https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1"><img src="assets/presets.webp" alt="Moon Jelly with the preset picker open" width="100%"></a>
+<a href="https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1"><img src="assets/presets.webp" alt="Moon Jelly in the Effects panel with its four active presets" width="100%"></a>
 
-[Open Moon Jelly](https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1) and select **Northern arc** in **Your mix**. Set it to **While working** so the composer lights up when a reply starts. The waves and jellyfish stay in place.
+[Open Moon Jelly](https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1) and open **Effects → Your mix**. Select **Northern arc**. Set it to **While working** so the composer lights up when a reply starts. The waves and jellyfish stay in place.
 
 Studio has **302 presets across 18 components**. Change one at a time, from the cursor to the weather.
 
@@ -43,11 +43,11 @@ Studio has **302 presets across 18 components**. Change one at a time, from the 
 
 ### Edit layers
 
-<a href="assets/advanced.webp"><img src="assets/advanced.webp" alt="The Advanced editor showing an Aurora layer over a sea turtle backdrop" width="100%"></a>
+<a href="assets/advanced.webp"><img src="assets/advanced.webp" alt="The Layers panel with an Aurora layer over the Sea Turtle backdrop" width="100%"></a>
 
-In **Advanced → Layers**, add **Aurora** to the conversation. Move the light, change its colours and turn down the opacity until the text reads clearly.
+In **Layers**, add **Aurora** to the conversation. Move the light, change its colours and turn down the opacity until the text reads clearly.
 
-Use **Type** to give code its own font, **Motion** to slow things down or **CSS** to style a specific control.
+Open **More** to set a code font in **Type**, adjust **Motion** or write custom **CSS**.
 
 </td>
 </tr>
@@ -61,9 +61,9 @@ Use **Type** to give code its own font, **Motion** to slow things down or **CSS*
 
 ## Save and share
 
-- The **heart** marks a library favourite. Studio automatically saves your **Create** drafts in this browser. Use **My themes → Save a copy** to keep a separate version.
+- Use the **heart** to keep a favourite in **Saved**. Studio saves your work in **Projects** from the first edit. Use **Save a copy** to keep a separate version. On a phone, find it under **Studio settings**.
 - Choose **Export → Copy Studio link** to share an editable design. Links leave out local images and custom CSS.
-- Choose **My themes → Back up project** to save the full design as a `.t3studio` file. Use **Open file** to keep editing on another device.
+- Choose **Export → Back up project** to keep the full design in a `.t3studio` file. Choose **Import** in the gallery to open a project or theme JSON on another device.
 
 Want your theme in the collection? [Submit your Studio project in a pull request](CONTRIBUTING.md#submit-a-theme).
 
