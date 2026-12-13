@@ -48,7 +48,7 @@ It needs `curl` and touches only its own theme files.
 
 ## Make a custom theme
 
-Choose **Presets** in [T3 Theme Studio](https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1) to change individual parts. **Get theme → Download JSON** bundles both appearances and your mix in one file. Use **Add theme** in T3 Code as above.
+Choose **Effects** in [T3 Theme Studio](https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1) to change individual parts. **Export → Download JSON** bundles both appearances and your mix in one file. Use **Add theme** in T3 Code as above.
 
 From a local clone, you can also list the available presets and export a mix without installing it.
 

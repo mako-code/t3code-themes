@@ -15,12 +15,12 @@
 
 ## Make your first theme
 
-1. **Choose a starting point.** Open [Studio](https://mako-code.github.io/t3code-themes/studio/). On a phone, swipe through the themes and tap **Customize this theme**, or choose **Create → Start from scratch**. On desktop, choose **Create**.
-2. **Make it yours.** Name your theme, choose an accent and try **New pairing** for a second colour. On a phone, open **Colours** for the palette and **Background** for the 194 backdrops. Use **Effects** to mix presets.
+1. **Choose a starting point.** Open [Studio](https://mako-code.github.io/t3code-themes/studio/) and choose **Create**. Customize the theme on screen, select **Start from scratch** or try **Surprise me**.
+2. **Make it yours.** Name your theme and choose an accent under **Colours** on a phone or **Quick edits** on desktop. Try **New pairing** for a second colour. Open **Backdrop** to preview any of the 194 backdrops. The picker stays open while you compare them.
 3. **Check the preview.** Switch between light and dark, open **Code review** and drag the comparison divider to see how your edits affect the diff.
-4. **Install in T3 Code.** Choose **Export** on a phone or **Get theme** on desktop, then **Download JSON**. Transfer the file to your computer. In T3 Code, open **Settings → Appearance → Add theme → Choose files**, select the JSON and click **Add theme**.
+4. **Install in T3 Code.** Choose **Export → Download JSON**. If you’re on a phone, transfer the file to your computer. In T3 Code, open **Settings → Appearance → Add theme → Choose files**, select the JSON and click **Add theme**.
 
-Use **←** and **→** or swipe the preview on a phone to browse all 500 themes. Searches and filters narrow the selection. Tap **Discover** to return to browsing and tap it again to search. **My themes** holds your drafts and favourites.
+In **Discover**, use **←** and **→** or swipe the preview on a phone to browse all 500 themes. On a phone, tap **Discover** again to search. Searches and filters narrow the selection. **My themes** holds your drafts and favourites.
 
 Prefer a ready-made theme? [Browse all 500 themes](https://mako-code.github.io/t3code-themes/studio/), [see the screenshot gallery](GALLERY.md) or [install the starter set](docs/install.md#the-install-script-macos-linux).
 
@@ -30,7 +30,7 @@ Prefer a ready-made theme? [Browse all 500 themes](https://mako-code.github.io/t
 <tr>
 <td width="50%" valign="top">
 
-### Mix presets
+### Mix presets in Effects
 
 <a href="https://mako-code.github.io/t3code-themes/studio/#moon-jelly?presets=1"><img src="assets/presets.webp" alt="Moon Jelly with the preset picker open" width="100%"></a>
 
@@ -61,9 +61,9 @@ Use **Type** to give code its own font, **Motion** to slow things down or **CSS*
 
 ## Save and share
 
-- The **heart** marks a library favourite. On phones, Studio saves drafts automatically in this browser. Use **My themes → Save a copy** to keep a separate version. On desktop, choose **Save**.
-- Choose **Copy Studio link** under **Export** or **Get theme** to share an editable design. Links leave out local images and custom CSS.
-- In **My themes**, choose **Back up project** on a phone or **Export project** on desktop to save the full design as a `.t3studio` file. Use **Open file** to keep editing on another device.
+- The **heart** marks a library favourite. Studio automatically saves your **Create** drafts in this browser. Use **My themes → Save a copy** to keep a separate version.
+- Choose **Export → Copy Studio link** to share an editable design. Links leave out local images and custom CSS.
+- Choose **My themes → Back up project** to save the full design as a `.t3studio` file. Use **Open file** to keep editing on another device.
 
 Want your theme in the collection? [Submit your Studio project in a pull request](CONTRIBUTING.md#submit-a-theme).
 
