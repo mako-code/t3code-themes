@@ -16,6 +16,7 @@ const sizes = [[320, 568], [360, 640], [390, 844], [412, 765], [448, 874], [768,
 async function check(browser, [width, height]) {
   const desktop = width > 1100;
   const tablet = width > 800 && !desktop && height > 500;
+  const phone = !desktop && !tablet;
   const page = await browser.newPage({
     viewport: { width, height }, hasTouch: !desktop, isMobile: !desktop, reducedMotion: width === 360 ? 'reduce' : 'no-preference',
   });
@@ -136,7 +137,7 @@ async function check(browser, [width, height]) {
       await tap('#rows [data-theme=t3-alpenglow]');
       await page.locator('html[data-ready="t3-alpenglow"]').waitFor();
       assert.equal(await page.isVisible('#stage'), true);
-      await tap('#closeLib');
+      assert.ok(await page.isVisible('#customizeTheme'));
     }
     await tap('#heart');
     if (!desktop) await tap('#library');
@@ -164,34 +165,89 @@ async function check(browser, [width, height]) {
     assert.ok(await page.isVisible('#before iframe'));
     await layout('compare');
     await tap('#compare');
-    if (!desktop && !tablet) await tap('#closeLib');
     if (width > 340 && height > 500) {
       await tap('#tones');
       await tap('#copyPalette [data-copy]:first-child');
       assert.match(await page.evaluate(() => window.copied), /^#[a-f0-9]{6}$/i);
       await tap('#close');
     }
-    await tap(desktop || tablet ? '#create' : '#createSmall');
+    if (phone) {
+      await tap('#help');
+      await tap('#close');
+      await tap('#customizeTheme');
+      await page.locator('#toolGrid').waitFor();
+      assert.equal(await page.textContent('#activeTitle'), 'Hanami');
+      assert.equal(await page.locator('#createSmall').getAttribute('aria-pressed'), 'true');
+      await page.fill('#projectName', 'My Hanami');
+      await tap('[data-tool=type]');
+      await tap('[data-set=font][data-pick=serif]');
+      await tap('[data-set=textSize][data-pick="1.2"]');
+      await layout('typography');
+      await tap('#toolBack');
+      await tap('[data-tool=look]');
+      await tap('#frosted');
+      await tap('[data-set=shadows][data-pick="2"]');
+      await layout('appearance');
+      if (width === 390) {
+        await page.waitForFunction(() => document.querySelector('#draftStatus').textContent === 'Saved locally');
+        await page.reload();
+        await page.locator('#toolGrid').waitFor();
+        assert.equal(await page.inputValue('#projectName'), 'My Hanami');
+      }
+      await tap('#library');
+      await page.waitForFunction(() => !location.hash.includes('create=1'));
+      assert.equal(await page.textContent('#activeTitle'), 'Hanami');
+      await tap('#draftsSmall');
+      assert.equal(await page.locator('#favourites button').count(), 1);
+      await tap('[data-load="0"]');
+      await page.waitForFunction(() => location.hash.includes('textSize=1.2') && location.hash.includes('glass=true'));
+      assert.equal(await page.inputValue('#projectName'), 'My Hanami');
+      await tap('#library');
+      await tap('#createSmall');
+      await tap('#newProject');
+      await page.locator('html[data-ready="t3-plain"]').waitFor();
+      await layout('blank theme');
+      assert.equal(await page.locator('#toolGrid button:visible').count(), 6);
+      if (height > 500) {
+        const grid = await page.locator('#toolGrid').boundingBox();
+        const dock = await page.locator('.mobile').boundingBox();
+        assert.ok(grid.y + grid.height <= dock.y + 1, 'all six tools fit above the dock at ' + width);
+      }
+      await tap('#closeBuild');
+      assert.equal(await page.textContent('#createSmall span'), 'Edit theme');
+      await tap(height > 500 ? '#tune' : '#createSmall');
+      await page.locator('#toolGrid').waitFor();
+    } else await tap('#create');
     await page.fill('#projectName', 'Long mobile project name for preview layout');
     await layout('name');
     await page.fill('#projectName', 'On the go');
+    if (phone) {
+      await tap('[data-tool=colours]');
+      await tap('[data-style=t3-plunge]');
+      await page.locator('html[data-ready="t3-plunge"]').waitFor();
+      await layout('colours');
+    }
     await tap('[data-seed="#f18158"]');
     await page.waitForFunction(() => location.hash.includes('f18158'));
     await tap('#undo');
     await page.waitForFunction(() => !location.hash.includes('f18158'));
     await tap('#redo');
     await page.waitForFunction(() => location.hash.includes('f18158'));
+    if (phone) await tap('#showHex');
     await page.fill('#secondHex', '#56b7ed');
     await page.waitForFunction(() => location.hash.includes('56b7ed'));
-    await tap('#chooseArt');
+    if (phone) {
+      await tap('#toolBack');
+      await tap('[data-tool=background]');
+    } else await tap('#chooseArt');
     await page.fill('#findArt', 'Mistral');
     await tap('[data-scene=t3-mistral]');
-    if (!desktop) await tap('#edit');
+    if (tablet) await tap('#edit');
     await tap('#expand');
     assert.equal(await page.isVisible('#maker'), false);
     await tap('#expand');
     assert.equal(await page.isVisible('#maker'), true);
-    await tap('#advanced');
+    await tap(phone ? '[data-tool=advanced]' : '#advanced');
     for (const tab of ['Design', 'Colour', 'Type', 'Motion', 'CSS', 'Layers']) {
       await tap('#tabs button:text-is("' + tab + '")');
       await layout(tab);
@@ -203,14 +259,20 @@ async function check(browser, [width, height]) {
       await tap('#builder .sheetSize');
       assert.equal(await page.isVisible('#stage'), true);
     }
-    await tap(desktop || tablet ? '#presets' : '#presetsSmall');
+    if (phone) await tap('#toolBack');
+    await tap(phone ? '[data-tool=effects]' : '#presets');
     await page.fill('#mixSearch', 'Afterimage');
     await tap('[data-pick=inlay-afterimage]');
     await layout('presets');
     if (!desktop && !tablet) await tap('#adjustMix');
     await layout('mix');
     await tap('#closeMix');
-    await tap('#keep');
+    if (phone) {
+      await tap('#draftsSmall');
+      await layout('projects');
+      assert.equal(await page.locator('#versions [data-load]').count(), 2);
+      await tap('#saveCopy');
+    } else await tap('#keep');
     await tap('#saveForm button.primary');
     await tap(desktop || tablet ? '#drafts' : '#draftsSmall');
     await tap('[data-load="0"]');
@@ -220,8 +282,18 @@ async function check(browser, [width, height]) {
     assert.equal(JSON.parse(readFileSync(projectPath, 'utf8')).state.options.name, 'On the go');
     await page.setInputFiles('#openProject', projectPath);
     await page.locator('dialog').waitFor({ state: 'hidden' });
+    if (width === 390) await page.evaluate(() => {
+      Object.defineProperties(navigator, {
+        canShare: {value: ({files}) => files[0].type === 'application/json'},
+        share: {value: async ({files}) => { window.sent = JSON.parse(await files[0].text()); }},
+      });
+    });
     await tap('#download');
     await layout('download');
+    if (width === 390) {
+      await tap('#sendFile');
+      await page.waitForFunction(() => window.sent?.name === 'On the go');
+    }
     assert.equal(await page.isVisible('#cmd'), false);
     await tap('#copyLink');
     const shared = await page.evaluate(() => window.copied);
@@ -233,6 +305,7 @@ async function check(browser, [width, height]) {
     const [download] = await Promise.all([page.waitForEvent('download'), tap('#save')]);
     const theme = JSON.parse(readFileSync(await download.path(), 'utf8'));
     assert.equal(theme.name, 'On the go');
+    if (width === 390) assert.deepEqual(await page.evaluate(() => window.sent), theme);
     assert.ok(theme.variants[theme.appearance === 'light' ? 'dark' : 'light']);
     await page.goto(site + 'studio/index.html#classic');
     await page.locator('html[data-ready="t3-classic"]').waitFor();
@@ -244,6 +317,19 @@ async function check(browser, [width, height]) {
     const restored = JSON.parse(readFileSync(await reopened.path(), 'utf8'));
     assert.deepEqual(restored.colors, theme.colors);
     assert.ok(restored.css === theme.css, 'shared design should export the same CSS');
+    if (width === 390) {
+      // A full browser store must leave the design open and exportable.
+      await page.evaluate(() => {
+        Storage.prototype.setItem = () => { throw new Error('Storage full'); };
+        window.confirm = () => false;
+      });
+      await tap('#createSmall');
+      await page.fill('#projectName', 'Still here');
+      await page.waitForFunction(() => document.querySelector('#draftStatus').textContent === 'Unsaved');
+      await tap('#library');
+      assert.equal(await page.inputValue('#projectName'), 'Still here');
+      assert.ok(await page.isEnabled('#download'));
+    }
     assert.deepEqual(errors, []);
     console.log(browser.browserType().name(), width, height, 'passed');
   } finally {

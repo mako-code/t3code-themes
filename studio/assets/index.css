@@ -1008,3 +1008,112 @@ dialog p b{color:var(--ink);font-weight:550}
  #title:has(h1[data-long]) #tones{display:none}
  #title h1[data-long]{font-size:25px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 }
+
+/* The phone editor keeps the preview above one focused tool at a time. */
+#customizeTheme,#toolTitle,#toolBack,#draftStatus{display:none}
+#maker :is(.guideHome,.guideColours,.guideType,.guideLook,.guideBackground){display:contents}
+#sendFile{margin-top:9px;width:100%}
+#root dialog .startChoice{width:100%;margin-top:10px;padding:10px;justify-content:start;gap:14px;font-size:15px;white-space:normal;text-align:left;background:var(--hover);border-radius:14px}
+.startChoice img,.startChoice i{width:72px;height:50px;border-radius:9px;object-fit:cover;flex:none}
+.startChoice i{display:grid;place-items:center;background:var(--panel);color:var(--red)}
+.startChoice>svg{margin-left:auto}
+.startChoice span{overflow-wrap:anywhere}
+#favourites{display:flex;overflow:auto;gap:10px;margin:6px 0 16px}
+#favourites button{display:grid;gap:5px;text-align:left;padding:0;flex:0 0 36%;justify-content:stretch}
+#favourites img{width:100%;border-radius:8px;aspect-ratio:1.6;object-fit:cover}
+#favourites span{overflow:hidden;text-overflow:ellipsis}
+#versions:has(>p){margin-top:0}
+#versions small{line-height:1.4}
+#versions button:first-child{min-width:0}
+#root #versions button:first-child .sample{width:48px;flex-shrink:0}
+@media(max-width:800px),(max-width:1000px) and (max-height:500px){
+ #root .mobile{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding-inline:8px}
+ #root .mobile :is(#edit,#presetsSmall),#root header #keep,#root #browseArt,#desktopTitle,#builder #depth{display:none}
+ #root .mobile button{font-size:12px}
+ #root .mobile #createSmall[aria-pressed=true]{color:var(--red)}
+ #root header #help{display:flex}
+ #root header .tools button{min-width:40px}
+ #root #customizeTheme{display:flex;flex:none;margin:0 0 8px;width:100%;height:44px;font-size:14px;border-radius:12px}
+ body:is(.mixing,.focus,.creating,[data-panel]) #root #customizeTheme{display:none}
+ #root #space #toolTitle,#root #space #draftStatus{display:block}
+ #root #space #toolBack:not([hidden]){display:flex;margin-left:-7px}
+ #root #space #draftStatus{margin-left:auto;font:500 11px Inter;white-space:nowrap;letter-spacing:0}
+ #root #builder #reset{display:none}
+ #root #builder #closeBuild{margin-left:0}
+ #root #builder #maker>div{display:none}
+ body[data-tool=home] #root #builder #maker .guideHome,
+ body[data-tool=colours] #root #builder #maker .guideColours,
+ body[data-tool=type] #root #builder #maker .guideType,
+ body[data-tool=look] #root #builder #maker .guideLook{display:block}
+ #root #maker .caption{position:relative;display:flex;align-items:center;gap:14px;font-size:13px}
+ #root #maker #projectName{min-height:44px;flex:1;padding-inline:12px;border-radius:11px}
+ #toolGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:12px}
+ #toolGrid button{flex-direction:column;gap:9px;min-height:clamp(72px,11dvh,108px);font:560 13px Inter;letter-spacing:-.02em;background:color-mix(in srgb,var(--ink) 4%,var(--panel));border-radius:15px;border:1px solid var(--line);padding:9px 0}
+ #toolGrid button:active{background:var(--hover)}
+ #toolGrid button span{display:grid;place-items:center;height:36px;color:var(--red)}
+ #toolGrid button img{width:56px;height:35px;object-fit:cover;border-radius:8px}
+ #toolGrid b{font:500 34px/1.2 Book,serif;letter-spacing:-.05em;color:var(--ink)}
+ #toolGrid svg{width:28px;height:28px}
+ #toolGrid [data-tool=effects] span{color:#b392ef}
+ #toolGrid [data-tool=advanced] span{color:var(--faint)}
+ #toolGrid .swatchBook{display:flex;padding-left:9px}
+ #toolGrid .swatchBook i{width:24px;height:24px;margin-left:-9px;border-radius:50%;border:1.5px solid var(--panel);box-shadow:0 0 0 1px var(--line)}
+ #root #maker>div>h3:first-child{margin-top:3px;padding-top:0;border-top:0}
+ #root #maker .guideType .seg button{min-height:52px;font-size:15px}
+ #root #maker .guideLook .seg button{min-height:44px}
+ #root #maker .guideColours #seeds button{min-height:44px}
+ #root #maker .guideColours input[type=color]{height:38px;min-width:38px}
+ #root #space #maker #hexSeed{width:70px}
+ #root #space #gallery #backThemes{display:flex}
+ #root #space #gallery #closeArt{display:none}
+ #root .projectTools{gap:7px;margin:7px 0}
+ #root .projectTools button{flex:1;font-size:13px}
+ #root dialog #versions>div{padding:5px}
+}
+@media(max-width:800px) and (min-height:501px){
+ body.creating[data-panel=edit]:not(.focus,.expanded) #root #space main{flex-basis:44%}
+ body.creating[data-panel=edit][data-tool=home]:not(.focus,.expanded) #root #space main{flex-basis:49%}
+}
+@media(max-width:365px){
+ #toolGrid{gap:6px}
+ #toolGrid button{font-size:11.5px}
+ #root header .tools button{min-width:36px}
+ #root #space #draftStatus{font-size:10px}
+ #root #space #builder h2{gap:1px}
+}
+@media(max-width:800px),(max-width:1000px) and (max-height:500px){
+ #root #space #builder #closeBuild{color:var(--red);font-size:13px;margin-left:4px}
+ body:not([data-tool=home]) #root #builder #closeBuild{display:none}
+ body[data-tool=advanced] #root #builder #reset{display:flex;margin-left:0}
+ body[data-tool=advanced] #root #builder #draftStatus{font-size:0}
+ #root .pickerRow{display:flex;align-items:center;gap:8px;font-size:13px}
+ #root .pickerRow .hex,#root .pickerRow .field{background:none;border:none;padding:0;gap:7px;margin:0}
+ #root .pickerRow .field{display:flex}
+ #root .pickerRow #pair{margin-left:auto;min-height:44px}
+ #root #maker .pickerRow input[type=color]{height:40px;width:40px}
+ #root #maker .pickerRow :is(#hexSeed,#secondHex){display:none}
+ #root #maker .pickerRow:has(+ #showHex[aria-expanded=true]){display:grid;grid-template-columns:58px 1fr}
+ #root #maker .pickerRow:has(+ #showHex[aria-expanded=true]) :is(#hexSeed,#secondHex){display:block;width:94px;text-align:left}
+ #root #maker .pickerRow:has(+ #showHex[aria-expanded=true]) .field{display:flex;grid-column:span 2;gap:10px}
+ #root #maker .pickerRow:has(+ #showHex[aria-expanded=true]) .field label{width:56px}
+ #root #maker .pickerRow:has(+ #showHex[aria-expanded=true]) #secondHex{order:1}
+ #root #maker .pickerRow:has(+ #showHex[aria-expanded=true]) #pair{grid-column:span 2;margin:0}
+ #root #showHex{font-size:13px;min-height:44px;color:var(--faint);margin:0 auto}
+}
+@media(max-width:365px){
+ #root .pickerRow{gap:5px;font-size:12px}
+ #root .pickerRow #pair{font-size:11px}
+ #root #space #builder #closeBuild{font-size:12px}
+}
+/* Fit all six tools above the dock on shorter phones, including browser chrome. */
+@media(max-width:800px) and (min-height:501px) and (max-height:765px){
+ body.creating[data-panel=edit][data-tool=home]:not(.focus,.expanded) #root #space main{flex-basis:clamp(36%,calc(100% - 256px),47%)}
+ #root #space #builder{padding-top:4px;gap:4px}
+ #root #space #builder #maker{padding-top:0}
+ #root #toolGrid{margin-top:7px;gap:6px}
+ #root #toolGrid button{min-height:60px;gap:5px;padding:5px 0}
+ #root #toolGrid button span{height:28px}
+ #root #toolGrid button img{width:45px;height:28px}
+ #root #toolGrid b{font-size:27px}
+ #root #toolGrid svg{width:24px;height:24px}
+}
