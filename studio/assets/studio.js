@@ -27,8 +27,8 @@ import {
   contrast,
   parseColor,
   toHex,
-} from '../customize.mjs?v=93a011ec9b9a'
-import { FRAMES, paint, stageDocument } from '../stage.js?v=93a011ec9b9a'
+} from '../customize.mjs?v=b605adbd8cfb'
+import { FRAMES, paint, stageDocument } from '../stage.js?v=b605adbd8cfb'
 const $ = (s) => document.querySelector(s),
   all = (s) => [...document.querySelectorAll(s)]
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
@@ -1881,7 +1881,20 @@ function generate(first = false) {
 }
 function showArt() {
   const q = sceneQuery.trim().toLowerCase(),
-    chosen = state.parts.scene || state.id
+    chosen = artFor.get(state.parts.scene || state.id).id,
+    grid = $('#art'),
+    key = state.mode + ':' + q
+  // Keep the same buttons, focus and scroll position while previewing backdrops.
+  if (grid.hasChildNodes() && grid.dataset.view === key) {
+    const previous = grid.querySelector('[aria-pressed=true]')
+    const next = grid.querySelector('[data-scene="' + chosen + '"]')
+    if (previous !== next) {
+      if (previous) pressed(previous, false)
+      if (next) pressed(next, true)
+    }
+    return
+  }
+  grid.dataset.view = key
   const sorted = [...sets.scene].sort(
     (a, b) =>
       (scenes.includes(a.id) ? scenes.indexOf(a.id) : 999) - (scenes.includes(b.id) ? scenes.indexOf(b.id) : 999),
@@ -1892,11 +1905,11 @@ function showArt() {
       .includes(q),
   )
   $('#gallery h2 small').textContent = matches.length
-  $('#art').innerHTML =
+  grid.innerHTML =
     matches
       .map(
         (s) =>
-          `<button data-scene="${s.id}" aria-pressed="${s.all.includes(chosen)}">${s.id === 't3-plain' ? '<div class="plain">∅</div>' : '<img loading="lazy" alt="" src="scenes/' + s.id + '-' + state.mode + '.webp">'}<span>${s.id === 't3-plain' ? 'None' : esc(s.name)}</span></button>`,
+          `<button data-scene="${s.id}" aria-pressed="${s.id === chosen}">${s.id === 't3-plain' ? '<div class="plain">∅</div>' : '<img loading="lazy" alt="" src="scenes/' + s.id + '-' + state.mode + '.webp">'}<span>${s.id === 't3-plain' ? 'None' : esc(s.name)}</span></button>`,
       )
       .join('') || '<p>No backdrops found.</p>'
 }
@@ -1906,20 +1919,21 @@ $('#findArt').oninput = (e) => {
   $('#art').scrollTop = 0
 }
 function setScene(id) {
+  const frame = id === 't3-plain' ? 'program' : 'draft'
+  if (state.parts.scene === id && state.frame === frame) return
   remember()
   state.parts.scene = id
-  state.frame = id === 't3-plain' ? 'program' : 'draft'
-  closePanels()
-  if (phone.matches && making) editorTool()
-  if (phone.matches && !making) {
-    artOpen = false
-    document.body.classList.remove('artOpen')
-  }
+  state.frame = frame
   render()
 }
 $('#art').onclick = (e) => {
   const hit = e.target.closest('[data-scene]')
-  if (hit) setScene(hit.dataset.scene)
+  if (!hit) return
+  if (document.body.classList.contains('expanded')) {
+    setExpanded(false)
+    hit.scrollIntoView({ block: 'nearest' })
+  }
+  setScene(hit.dataset.scene)
 }
 function swatches() {
   const c = roles(out)[state.mode]
