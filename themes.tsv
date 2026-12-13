@@ -1,348 +1,500 @@
-somnus-hanami	Scenes	dark	Somnus · Hanami	Blossom viewing: petals fall past a cherry branch across the moon.
-somnus-rainlight	Scenes	dark	Somnus · Rainlight	A city after rain: drizzle over a skyline of lit windows, magenta beside cyan.
-somnus-evergreen	Scenes	dark	Somnus · Evergreen	A winter wood: snow falling over cut-glass pines.
-somnus-tidewater	Scenes	dark	Somnus · Tidewater	Under the surface: shafts of light swaying through the water, bubbles rising.
-somnus-atoll	Scenes	light	Somnus · Atoll	A reef in clear water: a shoal that turns together over swaying kelp.
-somnus-laserdisc	Scenes	dark	Somnus · Laserdisc	A synth horizon: a grid running towards you from a striped sun.
-somnus-basalt	Scenes	dark	Somnus · Basalt	A volcano at night: lava down its flank, embers rising.
-somnus-ukiyo	Scenes	light	Somnus · Ukiyo	A woodblock print: a great wave swelling in Prussian blue, a red sun over cream paper.
-somnus-lanternlight	Scenes	dark	Somnus · Lanternlight	A festival evening: paper lanterns swaying on a branch, their light breathing.
-somnus-deepfield	Scenes	dark	Somnus · Deepfield	A long exposure: gas clouds drifting across a dense starfield.
-somnus-midsummer	Scenes	light	Somnus · Midsummer	The longest evening: a low sun over swaying meadow grass, and fireflies once it is dark.
-somnus-gilded	Scenes	dark	Somnus · Gilded	An Art Deco foyer: a sunburst in fine gold line, light running across its rays.
-somnus-yuletide	Festive	dark	Somnus · Yuletide	Midwinter: snow falling, and a string of fairy lights that glow in turn. Berry red on dark fir.
-somnus-hallows	Festive	dark	Somnus · Hallows	All Hallows: bats wheeling past an orange moon, a web in the corner.
-somnus-countdown	Festive	dark	Somnus · Countdown	New Year's Eve: fireworks opening one after another over a field of stars. Gold on midnight.
-somnus-lunar	Festive	dark	Somnus · Lunar	Lunar New Year: red lanterns swaying, gold sparks rising.
-somnus-valentine	Festive	light	Somnus · Valentine	Hearts rising slowly, like bubbles. Peony pink on white.
-somnus-diwali	Festive	dark	Somnus · Diwali	The festival of lights: a row of oil lamps along the foot, flames alive, sparks rising.
-somnus-harvest	Festive	light	Somnus · Harvest	Autumn: leaves coming down, turning as they fall, on warm paper.
-somnus-pixel-overworld	Pixel	light	Somnus · Pixel Overworld	Daylight in eight bits: clouds drifting over stepped hills, three hearts over a new thread. After dark, a crescent and square stars.
-somnus-pixel-dungeon	Pixel	dark	Somnus · Pixel Dungeon	Torchlight on stone: brickwork fading down the wall, a torch burning in each corner, a key over a new thread.
-somnus-pixel-cosmos	Pixel	dark	Somnus · Pixel Cosmos	Deep space: a ringed planet among square stars, and a saucer that hangs about.
-somnus-pixel-pocket	Pixel	light	Somnus · Pixel Pocket	A pocket console: the dot matrix showing through, and a small creature that hops and blinks.
-somnus-pixel-campfire	Pixel	dark	Somnus · Pixel Campfire	A fire in the pines: flames flickering, embers going up, stars out.
-somnus-pixel-reef	Pixel	dark	Somnus · Pixel Reef	Square fish gliding past, weed swaying, bubbles going up.
-somnus-pixel-metropolis	Pixel	dark	Somnus · Pixel Metropolis	A city going by at night: three skylines at three speeds, windows going out and coming back on, an airship overhead.
-somnus-pixel-express	Pixel	dark	Somnus · Pixel Express	A night train with its lamps lit, steaming at a halt. The country only goes by while the agent works.
-somnus-pixel-hamlet	Pixel	dark	Somnus · Pixel Hamlet	A village under snow: lit windows, smoke from every chimney, snow coming down.
-somnus-pixel-liftoff	Pixel	dark	Somnus · Pixel Liftoff	A rocket holding station over the curve of a world. While the agent works, the stars stream past.
-somnus-pixel-pentomino	Pixel	dark	Somnus · Pixel Pentomino	The twelve pentominoes packing themselves into their 6 by 10 box: a real solution, found by search.
-somnus-orrery	Lab	dark	Somnus · Orrery	A model solar system: four planets on their rings round a sun, each keeping its own year, one with a moon.
-somnus-automata	Lab	dark	Somnus · Automata	Conway's Game of Life: two gliders crossing the chat a generation at a time, a blinker keeping time.
-somnus-circuit	Lab	dark	Somnus · Circuit	A circuit board: traces fanning out from a chip to their vias, signals running home along them.
-somnus-cascade	Lab	dark	Somnus · Cascade	Columns of hex falling down a green screen, their tails fading.
-somnus-hilbert	Lab	dark	Somnus · Hilbert	A space-filling curve, and two points of light working their way along all 1,023 of its turns.
-somnus-harmonic	Lab	dark	Somnus · Harmonic	A pendulum wave: eleven pendulums, each a little quicker than the last, falling in and out of step every ninety seconds.
-somnus-sorter	Lab	dark	Somnus · Sorter	A bubble sort of twelve bars, every comparison shown: a marker under the pair being compared, the larger one moving right. Then it shuffles and starts again.
-somnus-maze	Lab	dark	Somnus · Maze	A maze cut by a random walk, and the shortest way through it, found breadth first and drawn from the way in to the way out.
-somnus-branches	Lab	dark	Somnus · Branches	A commit graph drawing itself: three branches, two merges, and the heads pulsing where the work is.
-somnus-attractor	Lab	dark	Somnus · Attractor	The Lorenz attractor, integrated from its three equations, with two points going round it that never repeat a lap.
-somnus-epicycles	Lab	dark	Somnus · Epicycles	Four circles turning on one another draw a square wave: the first four terms of its Fourier series.
-somnus-rule-110	Lab	dark	Somnus · Rule 110	The cellular automaton that can compute anything, grown a row at a time from a single cell.
-somnus-mandelbrot	Lab	dark	Somnus · Mandelbrot	The Mandelbrot set by escape time, in square pixels, its outer bands breathing.
-somnus-counter	Lab	dark	Somnus · Counter	Eight lamps counting in binary, each one half as fast as the one to its right, and the same number in hex.
-somnus-crt	Lab	dark	Somnus · CRT	A green phosphor terminal: scan lines and a vignette over the whole window, text that glows, everything in mono.
-somnus-crt-amber	Lab	dark	Somnus · CRT Amber	The amber tube: the same terminal in the warmer phosphor.
-somnus-sundial	Wonders	light	Somnus · Sundial	Scroll back through the day: the sun (the moon, by night) crosses the sky as you scroll the chat, low in the east at the first message and high at the last, and the near hills slide past the far ones.
-somnus-fathom	Wonders	dark	Somnus · Fathom	A dive: the first message is at the surface, light coming down in shafts. Scroll, and the shafts thin out while a gauge in the corner counts the metres down.
-somnus-bonsai	Wonders	light	Somnus · Bonsai	A bonsai that grows only while the agent works: a sapling when you open the app, full grown after a quarter of an hour of work, in blossom a little after that.
-somnus-sidekick	Wonders	dark	Somnus · Sidekick	A cat on the chat bar. It sleeps while nothing happens, sits up and watches while you type, and gets to work when the agent does.
-somnus-folio	Wonders	light	Somnus · Folio	The chat set as a book: a drop capital to open each answer, small capitals for headings, a fleuron where a rule would be, and a page number in roman numerals that follows your place.
-somnus-backplane	Workbench	dark	Somnus · Backplane	Blue-grey steel and soft chalk text. Code sits one step below the conversation.
-somnus-linter	Workbench	light	Somnus · Linter	Muted green-grey surfaces, bottle-green controls and an ochre cursor.
-somnus-localhost	Workbench	dark	Somnus · Localhost	A touch of mauve on a neutral editor. Blue marks the terminal cursor.
-somnus-foundry	Workbench	dark	Somnus · Foundry	Iron, bronze and flax. Warm neutrals carry most of the interface.
-somnus-typeset	Workbench	light	Somnus · Typeset	Navy type on pale blue. A mint cursor stands apart from selected items.
-somnus-workbench-zinc	Workbench	dark	Somnus · Workbench Zinc	Cool zinc panels with a neutral selection and a single copper cursor.
-somnus-lights-out	Nightshift	dark	Somnus · Lights Out	An almost black editor with slate-blue links and silver type.
-somnus-emberwatch	Nightshift	dark	Somnus · Emberwatch	Tobacco, peach and warm stone keep the evening palette low in blue.
-somnus-night-ferry	Nightshift	dark	Somnus · Night Ferry	Petrol blue with mist lettering. Pale copper picks out the insertion point.
-somnus-black-pine	Nightshift	dark	Somnus · Black Pine	A green-black canvas and soft fern actions. Gold stays in the terminal.
-somnus-mulberry	Nightshift	dark	Somnus · Mulberry	Aubergine shadows, powder-violet controls and a pale coral cursor.
-somnus-moonless	Nightshift	dark	Somnus · Moonless	A true black canvas with grey steps for code, controls and selections. Color is reserved for status.
-somnus-oat-paper	Daybook	light	Somnus · Oat Paper	Oatmeal paper with coffee-brown text and a green cursor.
-somnus-daybreak	Daybook	light	Somnus · Daybreak	Apricot in the editor, coral for actions, periwinkle in the terminal.
-somnus-tracing-paper	Daybook	light	Somnus · Tracing Paper	Cloudy blue paper and a darker desk behind the sidebar.
-somnus-sage-desk	Daybook	light	Somnus · Sage Desk	An olive cast keeps the bright surfaces close together.
-somnus-daybook-blush	Daybook	light	Somnus · Daybook Blush	Dusty rose and a plum-black pen. Code sits on pink-white paper.
-somnus-overcast	Daybook	light	Somnus · Overcast	A darker daylight setting. Cool grey text, slate borders and a restrained blue cursor.
-somnus-vt-green	Console	dark	Somnus · VT Green	Bottle glass and green phosphor. A pale lime cursor marks the prompt.
-somnus-warm-boot	Console	dark	Somnus · Warm Boot	An amber console with unbroken operators and honey-colored selections.
-somnus-serial-port	Console	dark	Somnus · Serial Port	Pale cyan on blue-black. The terminal runs a shade darker than the chat.
-somnus-runlevel	Console	dark	Somnus · Runlevel	Violet shell, ice-blue prompt and softly separated command surfaces.
-somnus-line-printer	Console	light	Somnus · Line Printer	Green-bar paper without the stripes. Monospaced prompts and muted ink.
-somnus-shell-pearl	Console	light	Somnus · Shell Pearl	Pearl-grey commands with an oxblood cursor. A near-neutral console in either mode.
-somnus-patch-set	Review	dark	Somnus · Patch Set	Slate and indigo leave mint and coral for changes. Search uses amber.
-somnus-side-by-side	Review	light	Somnus · Side by Side	Blue additions and russet deletions on a cool porcelain code surface.
-somnus-staging	Review	dark	Somnus · Staging	Brass for actions. Deep teal and burnt orange separate the two sides of a change.
-somnus-cherry-pick	Review	light	Somnus · Cherry Pick	Berry controls with evergreen and cranberry change colors.
-somnus-reflog	Review	dark	Somnus · Reflog	Lavender actions, a pale orange selection and cobalt against red for revisions.
-somnus-fast-forward	Review	light	Somnus · Fast Forward	Forest panels with aqua and magenta changes. The search highlight stays warm.
-somnus-page-proof	Reading	light	Somnus · Page Proof	A serif text face on book paper. Clear blue marks the cursor.
-somnus-margin-note	Reading	light	Somnus · Margin Note	Navy headings and sans-serif paragraphs, with cherry for the terminal.
-somnus-fountain-pen	Reading	dark	Somnus · Fountain Pen	Bottle-green pages with a clear serif body and subdued teal links.
-somnus-colophon	Reading	dark	Somnus · Colophon	Plum and lavender. Serif titles separate sections in a long explanation.
-somnus-galley	Reading	light	Somnus · Galley	Grey proof paper with a serif reading face and steel-blue links.
-somnus-errata	Reading	dark	Somnus · Errata	Brick-red marks and warm parchment. The code type stays separate from the body.
-somnus-achrome	Unison	dark	Somnus · Achrome	Greys from charcoal to chalk. Only system states use color.
-somnus-blue-steel	Unison	dark	Somnus · Blue Steel	A single family of blue greys. The composer is just a little lighter.
-somnus-green-screen	Unison	light	Somnus · Green Screen	One shade of green at different depths from editor to terminal.
-somnus-umber	Unison	light	Somnus · Umber	Walnut type, sand panels and a brown cursor on a continuous surface.
-somnus-violet-grey	Unison	dark	Somnus · Violet Grey	Violet kept close to grey, from the drawer to the chat.
-somnus-graphite-blue	Unison	dark	Somnus · Graphite Blue	A petrol undertone in graphite. Quiet surfaces keep attention on the code.
-somnus-keyline	Clarity	dark	Somnus · Keyline	Gold on deep navy in the dark. Cobalt on cool white in the light.
-somnus-halide	Clarity	light	Somnus · Halide	Icy cyan controls and amber search marks with a crisp boundary around code.
-somnus-inkstone	Clarity	dark	Somnus · Inkstone	Nearly black and white. Bold boundaries and an achromatic cursor.
-somnus-carbon-copy	Clarity	light	Somnus · Carbon Copy	A warm high-contrast setting. Dark brown type and teal search matches.
-somnus-focus-mode	Clarity	dark	Somnus · Focus Mode	Light violet and sea glass. A bright ring follows keyboard focus.
-somnus-sharp-mint	Clarity	dark	Somnus · Sharp Mint	A high-contrast green workbench. Peach marks the cursor and the current match.
-somnus-alpenglow	Journeys	dark	Somnus · Alpenglow	A red cable car glides between snowfields as the last coral light catches the ridges.
-somnus-breakwater	Journeys	dark	Somnus · Breakwater	A striped lighthouse on the headland sweeps a beam over the waves. A sailboat crosses the bay.
-somnus-silk-road	Journeys	light	Somnus · Silk Road	A camel caravan follows the dune line past a cluster of palms. Copper, sand and pool blue.
-somnus-mistral	Journeys	light	Somnus · Mistral	Striped balloons float above banks of cloud. By night the baskets carry little pools of fire.
-somnus-cypress	Journeys	light	Somnus · Cypress	A hill town in ochre, long rows of vines and a swallow wheeling above the bell tower.
-somnus-canopy	Journeys	dark	Somnus · Canopy	Banana leaves and split foliage frame the chat. A hummingbird hovers at a heliconia.
-somnus-longplay	Workshop	dark	Somnus · Longplay	A turntable with a moving label, a hinged tonearm and a pair of level meters.
-somnus-escapement	Workshop	dark	Somnus · Escapement	Brass wheels mesh in a skeleton watch. Each turns at the speed set by its tooth count.
-somnus-darkroom	Workshop	dark	Somnus · Darkroom	An iris opens in the safelight above a strip of miniature landscape negatives.
-somnus-interchange	Workshop	light	Somnus · Interchange	Three trains share an interchange on a pocket transit map. Each runs on its own timetable.
-somnus-jacquard	Workshop	light	Somnus · Jacquard	A shuttle carries a thread through rows of woven diamonds. Rose, olive and unbleached linen.
-somnus-plotter	Workshop	dark	Somnus · Plotter	A pair of pen arms trace interlocking curves on a ruled bed.
-somnus-cloud-courier	Arcade	light	Somnus · Cloud Courier	A little red mail plane threads its way through floating islands.
-somnus-moon-pool	Arcade	dark	Somnus · Moon Pool	A yellow submersible explores a drowned city while bubble trails climb toward the light.
-somnus-matcha-run	Arcade	light	Somnus · Matcha Run	A fox crosses the paths of a hillside tea farm, between the rows and a vermilion gate.
-somnus-outrider	Arcade	dark	Somnus · Outrider	An electric blue roadster follows a violet highway into the striped sun.
-somnus-cold-storage	Arcade	dark	Somnus · Cold Storage	Drifting icebergs and a penguin on a tiny floe. Ice blue with a dash of tangerine.
-somnus-star-orchard	Arcade	light	Somnus · Star Orchard	A pollen courier visits an orchard of red apples, backed by an old windmill.
-somnus-dungeon-post	Arcade	dark	Somnus · Dungeon Post	An envelope with wings flits between the torches of a vaulted library.
-somnus-magma-lift	Arcade	dark	Somnus · Magma Lift	A mine cart crosses a trestle over a river of glowing lava.
-somnus-totality	Observatory	dark	Somnus · Totality	Light slips past a black disc. A bead of fire runs around its edge.
-somnus-selenite	Observatory	light	Somnus · Selenite	An almanac of the moon with eight phases and a cratered globe.
-somnus-perseid	Observatory	dark	Somnus · Perseid	Three ice-blue trails cross a rose horizon and a row of dark pines.
-somnus-transit-of-io	Observatory	dark	Somnus · Transit of Io	A striped gas giant, a red storm and the shadow of a passing moon.
-somnus-red-shift	Observatory	dark	Somnus · Red Shift	A spectroscope draws bright emission lines across a bank of red and amber. A reticle tracks the band.
-somnus-meridian	Observatory	light	Somnus · Meridian	A brass armillary sphere turns above an engraved compass rose.
-somnus-binary	Observatory	dark	Somnus · Binary	Twin stars circle a shared centre. Their tidal wakes entwine in cyan and pink.
-somnus-cape-north	Observatory	dark	Somnus · Cape North	A radio telescope listens beneath curtains of green and blue light.
-somnus-maidenhair	Botanica	light	Somnus · Maidenhair	Delicate branching ferns and a fiddlehead, in moss and celadon.
-somnus-ginkgo	Botanica	light	Somnus · Ginkgo	Fan leaves and their fine veins turn to gold. A single leaf drifts down.
-somnus-lavandula	Botanica	light	Somnus · Lavandula	Lavender spires carry violet buds. A tiny bee hovers over the stems.
-somnus-bitter-orange	Botanica	light	Somnus · Bitter Orange	Sliced citrus, white flowers and glossy leaves on unbleached cream.
-somnus-water-garden	Botanica	dark	Somnus · Water Garden	Carp slip under the lily pads. Concentric ripples spread from the open flowers.
-somnus-saffron-cap	Botanica	dark	Somnus · Saffron Cap	A mycologist’s collection of pleated caps, spores and a radial spore print.
-somnus-blue-thistle	Botanica	dark	Somnus · Blue Thistle	Steel-blue flowers, thorny leaves and a small silver moth.
-somnus-corn-poppy	Botanica	light	Somnus · Corn Poppy	Painted vermilion poppies stand among arching stems and dry seed heads.
-somnus-alcazar	Tessera	dark	Somnus · Alcazar	Interlaced eight-pointed stars, cream joints and a brass compass.
-somnus-fanlight	Tessera	dark	Somnus · Fanlight	Scalloped fans repeat in rows of fine brass wire over charcoal.
-somnus-confetti	Tessera	light	Somnus · Confetti	Chips of coral, lapis and jade set in a warm terrazzo floor.
-somnus-clerestory	Tessera	dark	Somnus · Clerestory	Two rose windows in cobalt glass. A small shaft of light crosses the tracery.
-somnus-bend	Tessera	light	Somnus · Bend	Quarter circles turn corners, cross and reconnect like painted wooden tracks.
-somnus-azulejo	Tessera	light	Somnus · Azulejo	Tin glaze and cobalt brushwork in the four corners of a square tile.
-somnus-isometric	Tessera	dark	Somnus · Isometric	Three rhombi fold into a cube. Look again and it becomes a stair.
-somnus-seigaiha	Tessera	light	Somnus · Seigaiha	Overlapping arcs run up a linen shore. A copper fish breaks the surface.
-somnus-sounding	Contour	dark	Somnus · Sounding	Depth lines surround a reef. A survey vessel traces the outer sounding.
-somnus-wire-range	Contour	dark	Somnus · Wire Range	A landscape built from two families of projected lines. Dawn moves over the ridge.
-somnus-lodestone	Contour	light	Somnus · Lodestone	Iron filings map the field between a pair of opposing poles.
-somnus-brocade	Contour	dark	Somnus · Brocade	Two ribbons of curved thread weave past one another in damson and gold.
-somnus-jetstream	Contour	light	Somnus · Jetstream	Wind vectors bend round a quiet eye. Red streamlines trace its edge.
-somnus-caustic	Contour	dark	Somnus · Caustic	Two slotted discs turn at different speeds, casting pools of green interference.
-somnus-delta-study	Contour	light	Somnus · Delta Study	Channels split and rejoin on a field map. Copper dots follow the currents.
-somnus-knot-theory	Contour	dark	Somnus · Knot Theory	A three-lobed knot and its smaller companions turn through one another.
-somnus-phase-scope	Signal	dark	Somnus · Phase Scope	Two traces and a green Lissajous figure on a calibrated grid.
-somnus-b-side	Signal	light	Somnus · B Side	A cassette with a striped label and a pair of white spools.
-somnus-patch-bay	Signal	dark	Somnus · Patch Bay	Loose cables link two banks of colorful jacks. Level lights follow the signal.
-somnus-sixteen-steps	Signal	dark	Somnus · Sixteen Steps	Sixteen pads, a sliding playhead and a four-color kick pattern.
-somnus-shortwave	Signal	light	Somnus · Shortwave	A red tuning needle crosses a cream dial between two walnut speaker grilles.
-somnus-piano-roll	Signal	light	Somnus · Piano Roll	Falling piano notes line up with a full-width keyboard.
-somnus-tape-echo	Signal	dark	Somnus · Tape Echo	Two open reels feed a tape over four guides. Brown oxide against brushed steel.
-somnus-soundcheck	Signal	dark	Somnus · Soundcheck	A mirrored frequency display with floating peak markers and violet shadows.
-somnus-red-crown	Paperfold	light	Somnus · Red Crown	A folded crane crosses a vermilion sun above distant peaks.
-somnus-foxglove	Paperfold	dark	Somnus · Foxglove	A russet fox among spruce trees, with birch leaves riding the wind.
-somnus-paper-whale	Paperfold	dark	Somnus · Paper Whale	A folded blue whale surfaces in a sea cut from layers of blue paper.
-somnus-moon-rabbit	Paperfold	light	Somnus · Moon Rabbit	A paper hare watches the moon rise above pale violet grass.
-somnus-regatta	Paperfold	light	Somnus · Regatta	A flotilla of folded paper boats follows the chop of a blue inlet.
-somnus-window-seat	Paperfold	dark	Somnus · Window Seat	A black cat in a sunlit window and a drifting paper plane.
-somnus-glasswing	Paperfold	light	Somnus · Glasswing	Geometric moths scatter over the edge of a lilac sheet.
-somnus-frost-hart	Paperfold	dark	Somnus · Frost Hart	A stag stands in a cut-paper forest as snow comes through the branches.
-somnus-celadon	Kiln	light	Somnus · Celadon	Pale crackle glaze on a pair of fluted teacups. Steam rises in two strokes.
-somnus-kintsugi	Kiln	dark	Somnus · Kintsugi	Gold follows the joins in blue-black stoneware.
-somnus-sgraffito	Kiln	light	Somnus · Sgraffito	A white slip pattern scratched through to red clay. Two sprigs of rosemary complete the still life.
-somnus-indigo-ware	Kiln	light	Somnus · Indigo Ware	Brush-painted irises on a porcelain vase and a saucer edged in cobalt.
-somnus-raku	Kiln	dark	Somnus · Raku	Smoked copper glaze gives way to bare clay. A little incense burns in the foreground.
-somnus-sandstone	Kiln	light	Somnus · Sandstone	Stacked bowls pick up the colors of the dunes, from pale sand to burnt sienna.
-somnus-tenmoku	Kiln	dark	Somnus · Tenmoku	A deep tea bowl with an oil-spot glaze and a fine iron rim.
-somnus-slipstream	Kiln	dark	Somnus · Slipstream	Bands of colored slip twist around a jug and pitcher. A droplet falls into a puddle of blue.
-somnus-night-owl	Neon	dark	Somnus · Night Owl	A neon cup above a chrome diner. Headlights wash over the wet street.
-somnus-waypoint	Neon	dark	Somnus · Waypoint	A jet banks over a runway lined with pairs of blue lamps.
-somnus-spin-cycle	Neon	light	Somnus · Spin Cycle	Round washer doors, candy-colored socks and rising soap bubbles. A midnight laundromat.
-somnus-high-score	Neon	dark	Somnus · High Score	A chrome pinball glides around a bank of candy-colored bumpers.
-somnus-noodle-bar	Neon	dark	Somnus · Noodle Bar	Scarlet lanterns and a bowl of noodles in a window. Steam curls through the light.
-somnus-last-train	Neon	dark	Somnus · Last Train	An elevated train crosses a band of apricot sky between two towers.
-somnus-blue-note	Neon	dark	Somnus · Blue Note	A glowing clef and two spotlights over a tiny stage.
-somnus-drive-in	Neon	dark	Somnus · Drive In	A roadside cinema with a star marquee and a looping countdown on the screen.
-somnus-apothecary	Bookplate	light	Somnus · Apothecary	A mortar and pestle framed by olive branches, with the fine lines of a botanical engraving.
-somnus-nautilus	Bookplate	light	Somnus · Nautilus	A chambered shell and fan corals, printed in two marine inks.
-somnus-cartographer	Bookplate	dark	Somnus · Cartographer	A brass compass and rhumb lines on the flyleaf of a sea atlas.
-somnus-scriptorium	Bookplate	light	Somnus · Scriptorium	A long feather, an ink pot and the thin returning curves of a pen exercise.
-somnus-lyra	Bookplate	dark	Somnus · Lyra	A small gold lyre under a canopy of stars and ornamental strings.
-somnus-lapidary	Bookplate	dark	Somnus · Lapidary	A gem cutter’s plate of brilliant, cushion and step cuts.
-somnus-noctua	Bookplate	dark	Somnus · Noctua	A watchful little owl in a thicket of oak leaves, violet ink and antique gold.
-somnus-red-letter	Bookplate	light	Somnus · Red Letter	An envelope, a wax seal and the postmark of a faraway city.
-somnus-newton-cradle	Kinetic	dark	Somnus · Newton Cradle	Five steel spheres trade momentum across a desk, with a circular pendulum study overhead.
-somnus-sandglass	Kinetic	light	Somnus · Sandglass	Amber sand flows through a glass neck into the lower bulb.
-somnus-cantilever	Kinetic	light	Somnus · Cantilever	A wire mobile balances painted discs and crescents against a quiet wall.
-somnus-marble-run	Kinetic	dark	Somnus · Marble Run	Glass marbles roll down two wooden tracks and circle back in a lift.
-somnus-pinwheel	Kinetic	light	Somnus · Pinwheel	Three folded pinwheels catch a breeze over a patchwork field.
-somnus-punch-card	Kinetic	light	Somnus · Punch Card	A punched paper tape runs over sprockets and through a brass reader.
-somnus-crankshaft	Kinetic	dark	Somnus · Crankshaft	A flywheel turns a slider crank in a blue engineering drawing.
-somnus-millpond	Kinetic	dark	Somnus · Millpond	Water spills past the paddles of a wooden wheel beside a little mill.
-somnus-insomnia	Insomnia	dark	Somnus · Insomnia	The original: violet dusk over blue-black.
-somnus-insomnia-dune	Insomnia	dark	Somnus · Insomnia Dune	Warm stars over a desert horizon, dusty rose; a sun over the dunes by day.
-somnus-insomnia-ember	Insomnia	dark	Somnus · Insomnia Ember	A campfire night: warm stars and an ember-orange glow.
-somnus-insomnia-deep-sea	Insomnia	dark	Somnus · Insomnia Deep Sea	The sky seen from under water: ocean blue on abyssal blue.
-somnus-insomnia-pine	Insomnia	dark	Somnus · Insomnia Pine	A clearing at night: sage green on dark fir.
-somnus-insomnia-plum	Insomnia	dark	Somnus · Insomnia Plum	Late and purple: violet turning pink.
-somnus-insomnia-aurora	Insomnia	dark	Somnus · Insomnia Aurora	A polar night: bright cyan in the sky.
-somnus-insomnia-sunset	Insomnia	dark	Somnus · Insomnia Sunset	The magenta afterglow, just before the stars.
-somnus-insomnia-amber	Insomnia	dark	Somnus · Insomnia Amber	Lamplight: amber on blue-black.
-somnus-insomnia-lagoon	Insomnia	dark	Somnus · Insomnia Lagoon	Teal water under the stars.
-somnus-insomnia-graphite	Insomnia	dark	Somnus · Insomnia Graphite	No colour at all: starlight on graphite.
-somnus-insomnia-high-contrast	Insomnia	dark	Somnus · Insomnia High Contrast	Insomnia with stronger lines and brighter secondary text.
-somnus-nocturne	Nocturne	dark	Somnus · Nocturne	Cyan and periwinkle curtains over midnight blue.
-somnus-nocturne-cobalt	Nocturne	dark	Somnus · Nocturne Cobalt	A deeper blue aurora, violet at its edge.
-somnus-nocturne-prism	Nocturne	dark	Somnus · Nocturne Prism	Violet curtains turning pink, over plum.
-somnus-nocturne-rose	Nocturne	dark	Somnus · Nocturne Rose	A dusty pink aurora, rare and soft.
-somnus-nocturne-deep-sea	Nocturne	dark	Somnus · Nocturne Deep Sea	Bioluminescence rather than sky.
-somnus-nocturne-holo	Nocturne	dark	Somnus · Nocturne Holo	Periwinkle into orchid, like an oil film.
-somnus-nocturne-sunset	Nocturne	dark	Somnus · Nocturne Sunset	Magenta curtains.
-somnus-nocturne-mint	Nocturne	dark	Somnus · Nocturne Mint	Green curtains, as the aurora mostly is.
-somnus-nocturne-orchid	Nocturne	dark	Somnus · Nocturne Orchid	Orchid curtains.
-somnus-nocturne-neon	Nocturne	dark	Somnus · Nocturne Neon	Electric cyan curtains.
-somnus-nocturne-high-contrast	Nocturne	dark	Somnus · Nocturne High Contrast	Nocturne with stronger lines and brighter secondary text.
-somnus-obsidian	Obsidian	dark	Somnus · Obsidian	Sage-green light on black glass.
-somnus-obsidian-cobalt	Obsidian	dark	Somnus · Obsidian Cobalt	Electric blue edges.
-somnus-obsidian-ember	Obsidian	dark	Somnus · Obsidian Ember	Volcanic glass: ember light in red-black rock.
-somnus-obsidian-slate	Obsidian	dark	Somnus · Obsidian Slate	Cool and quiet, sky blue on slate.
-somnus-obsidian-holo	Obsidian	dark	Somnus · Obsidian Holo	Oil-slick edges: periwinkle into orchid.
-somnus-obsidian-sunset	Obsidian	dark	Somnus · Obsidian Sunset	Magenta edges.
-somnus-obsidian-ruby	Obsidian	dark	Somnus · Obsidian Ruby	Red edges.
-somnus-obsidian-citrine	Obsidian	dark	Somnus · Obsidian Citrine	Yellow edges.
-somnus-obsidian-mint	Obsidian	dark	Somnus · Obsidian Mint	Green edges.
-somnus-obsidian-high-contrast	Obsidian	dark	Somnus · Obsidian High Contrast	Obsidian with stronger lines and brighter secondary text.
-somnus-carbon	Carbon	dark	Somnus · Carbon	Black, white, and nothing else.
-somnus-carbon-cobalt	Carbon	dark	Somnus · Carbon Cobalt	One blue wire.
-somnus-carbon-magenta	Carbon	dark	Somnus · Carbon Magenta	One magenta wire.
-somnus-carbon-sage	Carbon	dark	Somnus · Carbon Sage	One green wire.
-somnus-carbon-phosphor	Carbon	dark	Somnus · Carbon Phosphor	A green-screen terminal.
-somnus-carbon-amber	Carbon	dark	Somnus · Carbon Amber	An amber monitor.
-somnus-carbon-ruby	Carbon	dark	Somnus · Carbon Ruby	One red wire.
-somnus-carbon-high-contrast	Carbon	dark	Somnus · Carbon High Contrast	Carbon with stronger lines and brighter secondary text.
-somnus-vellum	Vellum	light	Somnus · Vellum	Sepia ink on cream paper.
-somnus-vellum-rose	Vellum	light	Somnus · Vellum Rose	Madder rose ink.
-somnus-vellum-sage	Vellum	light	Somnus · Vellum Sage	Green ink on a cooler sheet.
-somnus-vellum-ink	Vellum	light	Somnus · Vellum Ink	Black ink, as written.
-somnus-vellum-dusk	Vellum	light	Somnus · Vellum Dusk	Violet ink on a lilac sheet.
-somnus-vellum-cinnabar	Vellum	light	Somnus · Vellum Cinnabar	Red ink, as for corrections.
-somnus-vellum-indigo	Vellum	light	Somnus · Vellum Indigo	Indigo ink.
-somnus-vellum-umber	Vellum	light	Somnus · Vellum Umber	Brown ink.
-somnus-vellum-high-contrast	Vellum	light	Somnus · Vellum High Contrast	Vellum with stronger lines and brighter secondary text.
-somnus-porcelain	Porcelain	light	Somnus · Porcelain	Cobalt on white, the classic.
-somnus-porcelain-rose	Porcelain	light	Somnus · Porcelain Rose	Famille rose.
-somnus-porcelain-celadon	Porcelain	light	Somnus · Porcelain Celadon	Grey-green celadon glaze.
-somnus-porcelain-bone	Porcelain	light	Somnus · Porcelain Bone	Warm bone china with a sand glaze.
-somnus-porcelain-dusk	Porcelain	light	Somnus · Porcelain Dusk	Lavender glaze.
-somnus-porcelain-kintsugi	Porcelain	light	Somnus · Porcelain Kintsugi	Gold on warm bone china.
-somnus-porcelain-peony	Porcelain	light	Somnus · Porcelain Peony	Peony pink.
-somnus-porcelain-high-contrast	Porcelain	light	Somnus · Porcelain High Contrast	Porcelain with stronger lines and brighter secondary text.
-somnus-classic	Classic	dark	Somnus · Classic	Graphite and stone, as Somnus ships.
-somnus-classic-stone	Classic	dark	Somnus · Classic Stone	Sandstone: warm greys, a sand accent.
-somnus-classic-pine	Classic	dark	Somnus · Classic Pine	A forest survey.
-somnus-classic-plum	Classic	dark	Somnus · Classic Plum	Violet over plum-black.
-somnus-classic-deep-sea	Classic	dark	Somnus · Classic Deep Sea	A sea chart: depth lines in blue.
-somnus-classic-ember	Classic	dark	Somnus · Classic Ember	Cooling lava: ember orange over red-black rock.
-somnus-classic-moss	Classic	dark	Somnus · Classic Moss	Moss green on graphite.
-somnus-classic-clay	Classic	dark	Somnus · Classic Clay	Terracotta on graphite.
-somnus-classic-high-contrast	Classic	dark	Somnus · Classic High Contrast	Classic with stronger lines and brighter secondary text.
-somnus-luminous	Luminous	dark	Somnus · Luminous	Neutral grey, sky-blue light.
-somnus-luminous-prism	Luminous	dark	Somnus · Luminous Prism	Violet into pink.
-somnus-luminous-sunset	Luminous	dark	Somnus · Luminous Sunset	Magenta into coral.
-somnus-luminous-aurora	Luminous	dark	Somnus · Luminous Aurora	Cyan into periwinkle.
-somnus-luminous-sol	Luminous	dark	Somnus · Luminous Sol	Gold light.
-somnus-luminous-candy	Luminous	dark	Somnus · Luminous Candy	Hot pink light.
-somnus-luminous-glacier	Luminous	dark	Somnus · Luminous Glacier	Ice light.
-somnus-luminous-high-contrast	Luminous	dark	Somnus · Luminous High Contrast	Luminous with stronger lines and brighter secondary text.
-somnus-pebble	Pebble	light	Somnus · Pebble	Sage green, the look as designed.
-somnus-pebble-rose	Pebble	light	Somnus · Pebble Rose	Rose quartz.
-somnus-pebble-sky	Pebble	light	Somnus · Pebble Sky	River stone under blue water.
-somnus-pebble-sand	Pebble	light	Somnus · Pebble Sand	A warm beach pebble.
-somnus-pebble-fern	Pebble	light	Somnus · Pebble Fern	Fern green.
-somnus-pebble-clay	Pebble	light	Somnus · Pebble Clay	A terracotta pebble.
-somnus-pebble-tide	Pebble	light	Somnus · Pebble Tide	Tide-pool blue.
-somnus-pebble-high-contrast	Pebble	light	Somnus · Pebble High Contrast	Pebble with stronger lines and brighter secondary text.
-somnus-candor	Candor	light	Somnus · Candor	Clear blue on white.
-somnus-candor-forest	Candor	light	Somnus · Candor Forest	Clear green.
-somnus-candor-ink	Candor	light	Somnus · Candor Ink	Black on white, and that is all.
-somnus-candor-ruby	Candor	light	Somnus · Candor Ruby	Clear red.
-somnus-candor-high-contrast	Candor	light	Somnus · Candor High Contrast	Candor with stronger lines and brighter secondary text.
-somnus-orchard	Orchard	light	Somnus · Orchard	Orchard blue, the look as designed.
-somnus-orchard-rose	Orchard	light	Somnus · Orchard Rose	Blossom pink.
-somnus-orchard-sage	Orchard	light	Somnus · Orchard Sage	Leaf green.
-somnus-orchard-prism	Orchard	light	Somnus · Orchard Prism	Violet.
-somnus-orchard-sunset	Orchard	light	Somnus · Orchard Sunset	Magenta.
-somnus-orchard-apricot	Orchard	light	Somnus · Orchard Apricot	Orange.
-somnus-orchard-mint	Orchard	light	Somnus · Orchard Mint	Mint green.
-somnus-orchard-cherry	Orchard	light	Somnus · Orchard Cherry	Red.
-somnus-orchard-high-contrast	Orchard	light	Somnus · Orchard High Contrast	Orchard with stronger lines and brighter secondary text.
-somnus-strata	Strata	dark	Somnus · Strata	Azure layers, the look as designed.
-somnus-strata-forest	Strata	dark	Somnus · Strata Forest	Moss and slate.
-somnus-strata-dusk	Strata	dark	Somnus · Strata Dusk	Lavender layers.
-somnus-strata-sand	Strata	dark	Somnus · Strata Sand	Sandstone layers.
-somnus-strata-harbor	Strata	dark	Somnus · Strata Harbor	Harbour blue layers.
-somnus-strata-heather	Strata	dark	Somnus · Strata Heather	Heather layers.
-somnus-strata-red-rock	Strata	dark	Somnus · Strata Red Rock	Red rock layers.
-somnus-strata-high-contrast	Strata	dark	Somnus · Strata High Contrast	Strata with stronger lines and brighter secondary text.
-somnus-jubilee	Jubilee	light	Somnus · Jubilee	Jubilee as designed.
-somnus-jubilee-sunset	Jubilee	light	Somnus · Jubilee Sunset	Magenta and coral.
-somnus-jubilee-aurora	Jubilee	light	Somnus · Jubilee Aurora	Cyan and blue.
-somnus-jubilee-rose	Jubilee	light	Somnus · Jubilee Rose	Pink on pink.
-somnus-jubilee-sky	Jubilee	light	Somnus · Jubilee Sky	Blue on blue.
-somnus-jubilee-candy	Jubilee	light	Somnus · Jubilee Candy	Hot pink.
-somnus-jubilee-citrine	Jubilee	light	Somnus · Jubilee Citrine	Yellow.
-somnus-jubilee-mint	Jubilee	light	Somnus · Jubilee Mint	Mint green.
-somnus-jubilee-high-contrast	Jubilee	light	Somnus · Jubilee High Contrast	Jubilee with stronger lines and brighter secondary text.
-somnus-sticker	Sticker	light	Somnus · Sticker	Hot pink, the look as designed.
-somnus-sticker-cobalt	Sticker	light	Somnus · Sticker Cobalt	Blue pop.
-somnus-sticker-aurora	Sticker	light	Somnus · Sticker Aurora	Cyan pop.
-somnus-sticker-prism	Sticker	light	Somnus · Sticker Prism	Violet pop.
-somnus-sticker-sage	Sticker	light	Somnus · Sticker Sage	Green pop.
-somnus-sticker-holo	Sticker	light	Somnus · Sticker Holo	Periwinkle, like a holographic sticker.
-somnus-sticker-neon	Sticker	light	Somnus · Sticker Neon	Electric cyan pop.
-somnus-sticker-saffron	Sticker	light	Somnus · Sticker Saffron	Amber pop.
-somnus-sticker-cinnabar	Sticker	light	Somnus · Sticker Cinnabar	Red pop.
-somnus-sticker-high-contrast	Sticker	light	Somnus · Sticker High Contrast	Sticker with stronger lines and brighter secondary text.
-somnus-atelier	Atelier	dark	Somnus · Atelier	Selection blue.
-somnus-atelier-sunset	Atelier	dark	Somnus · Atelier Sunset	Magenta guides.
-somnus-atelier-forest	Atelier	dark	Somnus · Atelier Forest	Green guides.
-somnus-atelier-ink	Atelier	dark	Somnus · Atelier Ink	Neutral, nothing but grey.
-somnus-atelier-apricot	Atelier	dark	Somnus · Atelier Apricot	Orange guides.
-somnus-atelier-mint	Atelier	dark	Somnus · Atelier Mint	Green guides.
-somnus-atelier-high-contrast	Atelier	dark	Somnus · Atelier High Contrast	Atelier with stronger lines and brighter secondary text.
-somnus-plain	Plain	dark	Somnus · Plain	Neutral greys, a slate accent.
-somnus-plain-graphite	Plain	dark	Somnus · Plain Graphite	No colour at all.
-somnus-plain-slate	Plain	dark	Somnus · Plain Slate	Cool greys, sky blue.
-somnus-plain-pine	Plain	dark	Somnus · Plain Pine	Dark fir, sage green.
-somnus-plain-plum	Plain	dark	Somnus · Plain Plum	Plum, violet.
-somnus-plain-ember	Plain	dark	Somnus · Plain Ember	Red-black, ember orange.
-somnus-plain-deep-sea	Plain	dark	Somnus · Plain Deep Sea	Abyssal blue, ocean blue.
-somnus-plain-dune	Plain	dark	Somnus · Plain Dune	Warm greys, sand.
-somnus-plain-high-contrast	Plain	dark	Somnus · Plain High Contrast	Plain with stronger lines and brighter secondary text.
-somnus-quiet	Quiet	light	Somnus · Quiet	Soft white, a slate accent.
-somnus-quiet-rose	Quiet	light	Somnus · Quiet Rose	A dusty pink accent.
-somnus-quiet-sage	Quiet	light	Somnus · Quiet Sage	Green-grey paper, sage.
-somnus-quiet-sky	Quiet	light	Somnus · Quiet Sky	A sky blue accent.
-somnus-quiet-sand	Quiet	light	Somnus · Quiet Sand	Warm paper, sand.
-somnus-quiet-iris	Quiet	light	Somnus · Quiet Iris	An iris accent.
-somnus-quiet-clay	Quiet	light	Somnus · Quiet Clay	A clay accent.
-somnus-quiet-ink	Quiet	light	Somnus · Quiet Ink	Black on soft white.
-somnus-quiet-high-contrast	Quiet	light	Somnus · Quiet High Contrast	Quiet with stronger lines and brighter secondary text.
+t3-hanami	Scenes	dark	T3 Themes · Hanami	Blossom viewing: petals fall past a cherry branch across the moon.
+t3-rainlight	Scenes	dark	T3 Themes · Rainlight	A city after rain: drizzle over a skyline of lit windows, magenta beside cyan.
+t3-evergreen	Scenes	dark	T3 Themes · Evergreen	A winter wood: snow falling over cut-glass pines.
+t3-tidewater	Scenes	dark	T3 Themes · Tidewater	Under the surface: shafts of light swaying through the water, bubbles rising.
+t3-atoll	Scenes	light	T3 Themes · Atoll	A reef in clear water: a shoal that turns together over swaying kelp.
+t3-laserdisc	Scenes	dark	T3 Themes · Laserdisc	A synth horizon: a grid running towards you from a striped sun.
+t3-basalt	Scenes	dark	T3 Themes · Basalt	A volcano at night: lava down its flank, embers rising.
+t3-ukiyo	Scenes	light	T3 Themes · Ukiyo	A woodblock print: a great wave swelling in Prussian blue, a red sun over cream paper.
+t3-lanternlight	Scenes	dark	T3 Themes · Lanternlight	A festival evening: paper lanterns swaying on a branch, their light breathing.
+t3-deepfield	Scenes	dark	T3 Themes · Deepfield	A long exposure: gas clouds drifting across a dense starfield.
+t3-midsummer	Scenes	light	T3 Themes · Midsummer	The longest evening: a low sun over swaying meadow grass, and fireflies once it is dark.
+t3-gilded	Scenes	dark	T3 Themes · Gilded	An Art Deco foyer: a sunburst in fine gold line, light running across its rays.
+t3-yuletide	Festive	dark	T3 Themes · Yuletide	Midwinter: snow falling, and a string of fairy lights that glow in turn. Berry red on dark fir.
+t3-hallows	Festive	dark	T3 Themes · Hallows	All Hallows: bats wheeling past an orange moon, a web in the corner.
+t3-countdown	Festive	dark	T3 Themes · Countdown	New Year's Eve: fireworks opening one after another over a field of stars. Gold on midnight.
+t3-lunar	Festive	dark	T3 Themes · Lunar	Lunar New Year: red lanterns swaying, gold sparks rising.
+t3-valentine	Festive	light	T3 Themes · Valentine	Hearts rising slowly, like bubbles. Peony pink on white.
+t3-diwali	Festive	dark	T3 Themes · Diwali	The festival of lights: a row of oil lamps along the foot, flames alive, sparks rising.
+t3-harvest	Festive	light	T3 Themes · Harvest	Autumn: leaves coming down, turning as they fall, on warm paper.
+t3-pixel-overworld	Pixel	light	T3 Themes · Pixel Overworld	Daylight in eight bits: clouds drifting over stepped hills, three hearts over a new thread. After dark, a crescent and square stars.
+t3-pixel-dungeon	Pixel	dark	T3 Themes · Pixel Dungeon	Torchlight on stone: brickwork fading down the wall, a torch burning in each corner, a key over a new thread.
+t3-pixel-cosmos	Pixel	dark	T3 Themes · Pixel Cosmos	Deep space: a ringed planet among square stars, and a saucer that hangs about.
+t3-pixel-pocket	Pixel	light	T3 Themes · Pixel Pocket	A pocket console: the dot matrix showing through, and a small creature that hops and blinks.
+t3-pixel-campfire	Pixel	dark	T3 Themes · Pixel Campfire	A fire in the pines: flames flickering, embers going up, stars out.
+t3-pixel-reef	Pixel	dark	T3 Themes · Pixel Reef	Square fish gliding past, weed swaying, bubbles going up.
+t3-pixel-metropolis	Pixel	dark	T3 Themes · Pixel Metropolis	A city going by at night: three skylines at three speeds, windows going out and coming back on, an airship overhead.
+t3-pixel-express	Pixel	dark	T3 Themes · Pixel Express	A night train with its lamps lit, steaming at a halt. The country only goes by while the agent works.
+t3-pixel-hamlet	Pixel	dark	T3 Themes · Pixel Hamlet	A village under snow: lit windows, smoke from every chimney, snow coming down.
+t3-pixel-liftoff	Pixel	dark	T3 Themes · Pixel Liftoff	A rocket holding station over the curve of a world. While the agent works, the stars stream past.
+t3-pixel-pentomino	Pixel	dark	T3 Themes · Pixel Pentomino	The twelve pentominoes packing themselves into their 6 by 10 box: a real solution, found by search.
+t3-orrery	Lab	dark	T3 Themes · Orrery	A model solar system: four planets on their rings round a sun, each keeping its own year, one with a moon.
+t3-automata	Lab	dark	T3 Themes · Automata	Conway's Game of Life: two gliders crossing the chat a generation at a time, a blinker keeping time.
+t3-circuit	Lab	dark	T3 Themes · Circuit	A circuit board: traces fanning out from a chip to their vias, signals running home along them.
+t3-cascade	Lab	dark	T3 Themes · Cascade	Columns of hex falling down a green screen, their tails fading.
+t3-hilbert	Lab	dark	T3 Themes · Hilbert	A space-filling curve, and two points of light working their way along all 1,023 of its turns.
+t3-harmonic	Lab	dark	T3 Themes · Harmonic	A pendulum wave: eleven pendulums, each a little quicker than the last, falling in and out of step every ninety seconds.
+t3-sorter	Lab	dark	T3 Themes · Sorter	A bubble sort of twelve bars, every comparison shown: a marker under the pair being compared, the larger one moving right. Then it shuffles and starts again.
+t3-maze	Lab	dark	T3 Themes · Maze	A maze cut by a random walk, and the shortest way through it, found breadth first and drawn from the way in to the way out.
+t3-branches	Lab	dark	T3 Themes · Branches	A commit graph drawing itself: three branches, two merges, and the heads pulsing where the work is.
+t3-attractor	Lab	dark	T3 Themes · Attractor	The Lorenz attractor, integrated from its three equations, with two points going round it that never repeat a lap.
+t3-epicycles	Lab	dark	T3 Themes · Epicycles	Four circles turning on one another draw a square wave: the first four terms of its Fourier series.
+t3-rule-110	Lab	dark	T3 Themes · Rule 110	The cellular automaton that can compute anything, grown a row at a time from a single cell.
+t3-mandelbrot	Lab	dark	T3 Themes · Mandelbrot	The Mandelbrot set by escape time, in square pixels, its outer bands breathing.
+t3-counter	Lab	dark	T3 Themes · Counter	Eight lamps counting in binary, each one half as fast as the one to its right, and the same number in hex.
+t3-crt	Lab	dark	T3 Themes · CRT	A green phosphor terminal: scan lines and a vignette over the whole window, text that glows, everything in mono.
+t3-crt-amber	Lab	dark	T3 Themes · CRT Amber	The amber tube: the same terminal in the warmer phosphor.
+t3-sundial	Wonders	light	T3 Themes · Sundial	Scroll back through the day: the sun (the moon, by night) crosses the sky as you scroll the chat, low in the east at the first message and high at the last, and the near hills slide past the far ones.
+t3-fathom	Wonders	dark	T3 Themes · Fathom	A dive: the first message is at the surface, light coming down in shafts. Scroll, and the shafts thin out while a gauge in the corner counts the metres down.
+t3-bonsai	Wonders	light	T3 Themes · Bonsai	A bonsai that grows only while the agent works: a sapling when you open the app, full grown after a quarter of an hour of work, in blossom a little after that.
+t3-sidekick	Wonders	dark	T3 Themes · Sidekick	A cat on the chat bar. It sleeps while nothing happens, sits up and watches while you type, and gets to work when the agent does.
+t3-folio	Wonders	light	T3 Themes · Folio	The chat set as a book: a drop capital to open each answer, small capitals for headings, a fleuron where a rule would be, and a page number in roman numerals that follows your place.
+t3-backplane	Workbench	dark	T3 Themes · Backplane	Blue-grey steel and soft chalk text. Code sits one step below the conversation.
+t3-linter	Workbench	light	T3 Themes · Linter	Muted green-grey surfaces, bottle-green controls and an ochre cursor.
+t3-localhost	Workbench	dark	T3 Themes · Localhost	A touch of mauve on a neutral editor. Blue marks the terminal cursor.
+t3-foundry	Workbench	dark	T3 Themes · Foundry	Iron, bronze and flax. Warm neutrals carry most of the interface.
+t3-typeset	Workbench	light	T3 Themes · Typeset	Navy type on pale blue. A mint cursor stands apart from selected items.
+t3-workbench-zinc	Workbench	dark	T3 Themes · Workbench Zinc	Cool zinc panels with a neutral selection and a single copper cursor.
+t3-lights-out	Nightshift	dark	T3 Themes · Lights Out	An almost black editor with slate-blue links and silver type.
+t3-emberwatch	Nightshift	dark	T3 Themes · Emberwatch	Tobacco, peach and warm stone keep the evening palette low in blue.
+t3-night-ferry	Nightshift	dark	T3 Themes · Night Ferry	Petrol blue with mist lettering. Pale copper picks out the insertion point.
+t3-black-pine	Nightshift	dark	T3 Themes · Black Pine	A green-black canvas and soft fern actions. Gold stays in the terminal.
+t3-mulberry	Nightshift	dark	T3 Themes · Mulberry	Aubergine shadows, powder-violet controls and a pale coral cursor.
+t3-moonless	Nightshift	dark	T3 Themes · Moonless	A true black canvas with grey steps for code, controls and selections. Color is reserved for status.
+t3-oat-paper	Daybook	light	T3 Themes · Oat Paper	Oatmeal paper with coffee-brown text and a green cursor.
+t3-daybreak	Daybook	light	T3 Themes · Daybreak	Apricot in the editor, coral for actions, periwinkle in the terminal.
+t3-tracing-paper	Daybook	light	T3 Themes · Tracing Paper	Cloudy blue paper and a darker desk behind the sidebar.
+t3-sage-desk	Daybook	light	T3 Themes · Sage Desk	An olive cast keeps the bright surfaces close together.
+t3-daybook-blush	Daybook	light	T3 Themes · Daybook Blush	Dusty rose and a plum-black pen. Code sits on pink-white paper.
+t3-overcast	Daybook	light	T3 Themes · Overcast	A darker daylight setting. Cool grey text, slate borders and a restrained blue cursor.
+t3-vt-green	Console	dark	T3 Themes · VT Green	Bottle glass and green phosphor. A pale lime cursor marks the prompt.
+t3-warm-boot	Console	dark	T3 Themes · Warm Boot	An amber console with unbroken operators and honey-colored selections.
+t3-serial-port	Console	dark	T3 Themes · Serial Port	Pale cyan on blue-black. The terminal runs a shade darker than the chat.
+t3-runlevel	Console	dark	T3 Themes · Runlevel	Violet shell, ice-blue prompt and softly separated command surfaces.
+t3-line-printer	Console	light	T3 Themes · Line Printer	Green-bar paper without the stripes. Monospaced prompts and muted ink.
+t3-shell-pearl	Console	light	T3 Themes · Shell Pearl	Pearl-grey commands with an oxblood cursor. A near-neutral console in either mode.
+t3-patch-set	Review	dark	T3 Themes · Patch Set	Slate and indigo leave mint and coral for changes. Search uses amber.
+t3-side-by-side	Review	light	T3 Themes · Side by Side	Blue additions and russet deletions on a cool porcelain code surface.
+t3-staging	Review	dark	T3 Themes · Staging	Brass for actions. Deep teal and burnt orange separate the two sides of a change.
+t3-cherry-pick	Review	light	T3 Themes · Cherry Pick	Berry controls with evergreen and cranberry change colors.
+t3-reflog	Review	dark	T3 Themes · Reflog	Lavender actions, a pale orange selection and cobalt against red for revisions.
+t3-fast-forward	Review	light	T3 Themes · Fast Forward	Forest panels with aqua and magenta changes. The search highlight stays warm.
+t3-page-proof	Reading	light	T3 Themes · Page Proof	A serif text face on book paper. Clear blue marks the cursor.
+t3-margin-note	Reading	light	T3 Themes · Margin Note	Navy headings and sans-serif paragraphs, with cherry for the terminal.
+t3-fountain-pen	Reading	dark	T3 Themes · Fountain Pen	Bottle-green pages with a clear serif body and subdued teal links.
+t3-colophon	Reading	dark	T3 Themes · Colophon	Plum and lavender. Serif titles separate sections in a long explanation.
+t3-galley	Reading	light	T3 Themes · Galley	Grey proof paper with a serif reading face and steel-blue links.
+t3-errata	Reading	dark	T3 Themes · Errata	Brick-red marks and warm parchment. The code type stays separate from the body.
+t3-achrome	Unison	dark	T3 Themes · Achrome	Greys from charcoal to chalk. Only system states use color.
+t3-blue-steel	Unison	dark	T3 Themes · Blue Steel	A single family of blue greys. The composer is just a little lighter.
+t3-green-screen	Unison	light	T3 Themes · Green Screen	One shade of green at different depths from editor to terminal.
+t3-umber	Unison	light	T3 Themes · Umber	Walnut type, sand panels and a brown cursor on a continuous surface.
+t3-violet-grey	Unison	dark	T3 Themes · Violet Grey	Violet kept close to grey, from the drawer to the chat.
+t3-graphite-blue	Unison	dark	T3 Themes · Graphite Blue	A petrol undertone in graphite. Quiet surfaces keep attention on the code.
+t3-keyline	Clarity	dark	T3 Themes · Keyline	Gold on deep navy in the dark. Cobalt on cool white in the light.
+t3-halide	Clarity	light	T3 Themes · Halide	Icy cyan controls and amber search marks with a crisp boundary around code.
+t3-inkstone	Clarity	dark	T3 Themes · Inkstone	Nearly black and white. Bold boundaries and an achromatic cursor.
+t3-carbon-copy	Clarity	light	T3 Themes · Carbon Copy	A warm high-contrast setting. Dark brown type and teal search matches.
+t3-focus-mode	Clarity	dark	T3 Themes · Focus Mode	Light violet and sea glass. A bright ring follows keyboard focus.
+t3-sharp-mint	Clarity	dark	T3 Themes · Sharp Mint	A high-contrast green workbench. Peach marks the cursor and the current match.
+t3-coal-dust	Lowlight	dark	T3 Themes · Coal Dust	Soft grey text on charcoal with a copper cursor.
+t3-bay-leaf	Lowlight	dark	T3 Themes · Bay Leaf	Cool pine with dry sage actions.
+t3-ultramarine	Lowlight	dark	T3 Themes · Ultramarine	Deep blue with a peach cursor.
+t3-radio-silence	Lowlight	dark	T3 Themes · Radio Silence	Heather and pale blue.
+t3-tea-light	Lowlight	dark	T3 Themes · Tea Light	Warm amber with soft blue selections.
+t3-plunge	Lowlight	dark	T3 Themes · Plunge	A dark tidal pool with copper highlights.
+t3-quarto	Manuscript	light	T3 Themes · Quarto	Cream pages and raw sienna.
+t3-carbon-paper	Manuscript	light	T3 Themes · Carbon Paper	Blue impressions on a cool stock.
+t3-cotton-rag	Manuscript	light	T3 Themes · Cotton Rag	A hint of green on cotton white.
+t3-rosewood	Manuscript	light	T3 Themes · Rosewood	Red ink with a brass point.
+t3-papyrus	Manuscript	light	T3 Themes · Papyrus	Olive and straw with terracotta.
+t3-first-edition	Manuscript	light	T3 Themes · First Edition	Amethyst and soft grey linen.
+t3-din-rail	Switchboard	dark	T3 Themes · DIN Rail	Graphite with signal yellow.
+t3-relay	Switchboard	dark	T3 Themes · Relay	Sea green with an orange cursor.
+t3-copper-wire	Switchboard	dark	T3 Themes · Copper Wire	Copper on dark bakelite.
+t3-logic-probe	Switchboard	dark	T3 Themes · Logic Probe	Violet solder mask and a lime probe.
+t3-rack-mount	Switchboard	dark	T3 Themes · Rack Mount	Pale blue with raspberry.
+t3-dumb-terminal	Switchboard	dark	T3 Themes · Dumb Terminal	Grass green with a yellow prompt.
+t3-blue-pencil	Changeset	light	T3 Themes · Blue Pencil	Blue pencil with an amber selection.
+t3-proof-sheet	Changeset	light	T3 Themes · Proof Sheet	Muted lilac and warm gold.
+t3-index-card	Changeset	light	T3 Themes · Index Card	Buff paper and blue ink.
+t3-rebase	Changeset	light	T3 Themes · Rebase	Patinated copper and apricot.
+t3-checkpoint	Changeset	light	T3 Themes · Checkpoint	Cherry on a cool grey panel.
+t3-bisect	Changeset	light	T3 Themes · Bisect	Iris with a clear gold cursor.
+t3-silver-halide	Monotype	dark	T3 Themes · Silver Halide	Silver with one warm highlight.
+t3-fog-bank	Monotype	dark	T3 Themes · Fog Bank	Mist grey with a rose cursor.
+t3-smoked-glass	Monotype	dark	T3 Themes · Smoked Glass	Soft green smoke.
+t3-wolfram	Monotype	dark	T3 Themes · Wolfram	A whisper of lilac.
+t3-newsprint	Monotype	dark	T3 Themes · Newsprint	Warm grey and faded red.
+t3-ash-fall	Monotype	dark	T3 Themes · Ash Fall	Powder grey with pale sky blue.
+t3-apricot-jam	Sunroom	light	T3 Themes · Apricot Jam	Stone fruit and pistachio.
+t3-spearmint	Sunroom	light	T3 Themes · Spearmint	Fresh green and coral.
+t3-skywriting	Sunroom	light	T3 Themes · Skywriting	Pool blue with a sunny cursor.
+t3-honeycomb	Sunroom	light	T3 Themes · Honeycomb	Pale yellow with indigo.
+t3-lilac-mist	Sunroom	light	T3 Themes · Lilac Mist	Orchid and eucalyptus.
+t3-watermelon	Sunroom	light	T3 Themes · Watermelon	Ripe pink and garden green.
+t3-runway	Beacon	dark	T3 Themes · Runway	Ice blue on blue black.
+t3-cinder	Beacon	dark	T3 Themes · Cinder	Flame orange on charcoal.
+t3-quartzite	Beacon	dark	T3 Themes · Quartzite	Chalk with an orchid cursor.
+t3-prism-green	Beacon	dark	T3 Themes · Prism Green	Clear fern and yellow.
+t3-fireweed	Beacon	dark	T3 Themes · Fireweed	Bright fuchsia and aqua.
+t3-arc-light	Beacon	dark	T3 Themes · Arc Light	Bright violet and lemon.
+t3-malachite	Mineral	dark	T3 Themes · Malachite	Banded green with sandstone.
+t3-azurite	Mineral	dark	T3 Themes · Azurite	Blue crystal and rust.
+t3-hematite	Mineral	dark	T3 Themes · Hematite	Iron red with a steel cursor.
+t3-sulphur	Mineral	dark	T3 Themes · Sulphur	Yellow earth and slate.
+t3-fluorite	Mineral	dark	T3 Themes · Fluorite	Lilac with mint.
+t3-jasper	Mineral	dark	T3 Themes · Jasper	Red clay, apricot and moss.
+t3-satin-silver	Alloy	light	T3 Themes · Satin Silver	Brushed silver, cobalt actions and an amber cursor.
+t3-space-black	Alloy	dark	T3 Themes · Space Black	A graphite sidebar beside an indigo selection.
+t3-natural-titanium	Alloy	light	T3 Themes · Natural Titanium	Warm titanium and a sky blue caret.
+t3-palladium	Alloy	dark	T3 Themes · Palladium	Silver blue surfaces and peach highlights.
+t3-anodized	Alloy	light	T3 Themes · Anodized	Soft violet actions with a green terminal cursor.
+t3-tool-steel	Alloy	dark	T3 Themes · Tool Steel	Dark steel with slate edges and brass.
+t3-rose-metal	Alloy	light	T3 Themes · Rose Metal	A muted rose finish balanced with cyan.
+t3-space-white	Alloy	dark	T3 Themes · Space White	Bright aluminium with a single cool focus colour.
+t3-airfoil	Lucent	dark	T3 Themes · Airfoil	Clear air blue with a violet insertion point.
+t3-clear-skies	Lucent	light	T3 Themes · Clear Skies	Periwinkle over a blue glass sidebar.
+t3-glacier-bay	Lucent	dark	T3 Themes · Glacier Bay	Light through teal ice with copper details.
+t3-mist-glass	Lucent	light	T3 Themes · Mist Glass	Lavender and warm straw over frosted panels.
+t3-beach-glass	Lucent	dark	T3 Themes · Beach Glass	Pale sea glass with terracotta controls.
+t3-solar-film	Lucent	light	T3 Themes · Solar Film	Amber film over sand with a rose caret.
+t3-smoky-blue	Lucent	dark	T3 Themes · Smoky Blue	Powder blue panels and mulberry.
+t3-waterline	Lucent	light	T3 Themes · Waterline	Lagoon blue on a dark blue base.
+t3-plainspoken	Dialogue	light	T3 Themes · Plainspoken	Neutral conversation with mint reserved for the cursor.
+t3-deep-ink	Dialogue	dark	T3 Themes · Deep Ink	Black ink and a cool blue selection.
+t3-soft-spoken	Dialogue	light	T3 Themes · Soft Spoken	Warm grey controls and an orange cursor.
+t3-positive-space	Dialogue	dark	T3 Themes · Positive Space	White space with eucalyptus highlights.
+t3-counterform	Dialogue	light	T3 Themes · Counterform	Charcoal and a subtle wash of plum.
+t3-quiet-signal	Dialogue	dark	T3 Themes · Quiet Signal	Cool grey with soft cyan actions.
+t3-off-white	Dialogue	light	T3 Themes · Off White	Ivory panels with pale green selections.
+t3-neutral-point	Dialogue	dark	T3 Themes · Neutral Point	Mid grey controls with apricot type accents.
+t3-shell-blue	Keystroke	dark	T3 Themes · Shell Blue	Midnight shell with bright blue and sea foam.
+t3-control-room	Keystroke	light	T3 Themes · Control Room	Green phosphor with a honey cursor.
+t3-hotkey	Keystroke	dark	T3 Themes · Hotkey	Violet commands and a cyan prompt.
+t3-line-feed	Keystroke	light	T3 Themes · Line Feed	Slate with a high visibility lime cursor.
+t3-tab-stop	Keystroke	dark	T3 Themes · Tab Stop	Burnished orange with cool blue input.
+t3-pipe-wire	Keystroke	light	T3 Themes · Pipe Wire	Cyan selections and a coral cursor.
+t3-escape-key	Keystroke	dark	T3 Themes · Escape Key	Berry highlights and violet caret.
+t3-return-code	Keystroke	light	T3 Themes · Return Code	Brass prompt on a matte grey shell.
+t3-copy-desk	Margin	light	T3 Themes · Copy Desk	Bone paper and warm brown headings.
+t3-folio-blue	Margin	dark	T3 Themes · Folio Blue	Blue book cloth with copper details.
+t3-tracing-vellum	Margin	light	T3 Themes · Tracing Vellum	Grey pencil and a pink marker.
+t3-galley-proof	Margin	dark	T3 Themes · Galley Proof	Vermilion and blue grey on warm paper.
+t3-indigo-ribbon	Margin	light	T3 Themes · Indigo Ribbon	Carbon blue with an ochre cursor.
+t3-book-linen	Margin	dark	T3 Themes · Book Linen	Moss green with an orange annotation colour.
+t3-soft-return	Margin	light	T3 Themes · Soft Return	Heather and pale turquoise.
+t3-fine-print	Margin	dark	T3 Themes · Fine Print	Nearly neutral newsprint with gold accents.
+t3-split-view	Duplex	dark	T3 Themes · Split View	Blue selected lines with sienna matches.
+t3-diff-view	Duplex	light	T3 Themes · Diff View	Bottle green and coral for review notes.
+t3-merge-base	Duplex	dark	T3 Themes · Merge Base	Saturated violet on grey plum.
+t3-revision-set	Duplex	light	T3 Themes · Revision Set	Red pencil and cool blue selections.
+t3-two-columns	Duplex	dark	T3 Themes · Two Columns	Green slate with soft gold.
+t3-sidecar	Duplex	light	T3 Themes · Sidecar	Storm blue and rose against steel.
+t3-code-owner	Duplex	dark	T3 Themes · Code Owner	Bronze tools with a blue marker.
+t3-three-way	Duplex	light	T3 Themes · Three Way	Dusty iris actions with a jade cursor.
+t3-daylight-plus	Optical	light	T3 Themes · Daylight Plus	White and black with a single clear blue cue.
+t3-halogen	Optical	dark	T3 Themes · Halogen	Bright amber text accents for low light.
+t3-light-meter	Optical	light	T3 Themes · Light Meter	Azure on deep navy with luminous gold.
+t3-pin-sharp	Optical	dark	T3 Themes · Pin Sharp	Violet against ink with a bright mint cursor.
+t3-dark-glass	Optical	light	T3 Themes · Dark Glass	A dark green aperture with a cream cursor.
+t3-type-gauge	Optical	dark	T3 Themes · Type Gauge	Electric lilac with magenta highlights.
+t3-black-level	Optical	light	T3 Themes · Black Level	Cyan above a graphite black point.
+t3-proof-light	Optical	dark	T3 Themes · Proof Light	Raspberry and sky blue with crisp borders.
+t3-night-mooring	Stillwater	dark	T3 Themes · Night Mooring	Dusk blue and lilac.
+t3-cairn	Stillwater	light	T3 Themes · Cairn	Warm stone and quiet pine.
+t3-low-tide	Stillwater	dark	T3 Themes · Low Tide	Muted teal with a sand accent.
+t3-quiet-platform	Stillwater	light	T3 Themes · Quiet Platform	Smoky violet over a quiet station grey.
+t3-after-rain	Stillwater	dark	T3 Themes · After Rain	Blue grey with fresh green cursor.
+t3-wind-down	Stillwater	light	T3 Themes · Wind Down	Faded clay and pale denim.
+t3-late-shift	Stillwater	dark	T3 Themes · Late Shift	Desaturated indigo with rosewood.
+t3-night-index	Stillwater	light	T3 Themes · Night Index	Eucalyptus and a muted plum marker.
+t3-caliper	Drafting	light	T3 Themes · Caliper	Technical blue with a burnt orange cursor.
+t3-set-square	Drafting	dark	T3 Themes · Set Square	Royal blue and a teal highlight.
+t3-datum	Drafting	light	T3 Themes · Datum	Cyan details on drafting grey.
+t3-graphite-lead	Drafting	dark	T3 Themes · Graphite Lead	Silver pencil with a brass point.
+t3-plotter-ink	Drafting	light	T3 Themes · Plotter Ink	Fern green and steel blue.
+t3-vector-ink	Drafting	dark	T3 Themes · Vector Ink	Mulberry and muted mint.
+t3-scale-rule	Drafting	light	T3 Themes · Scale Rule	Matte brass and pale turquoise.
+t3-protractor	Drafting	dark	T3 Themes · Protractor	Red clay on cream with cool blue markers.
+t3-build-log	Diagnostics	dark	T3 Themes · Build Log	Blue actions and a clean green prompt.
+t3-type-check	Diagnostics	light	T3 Themes · Type Check	Violet panels with an amber insertion point.
+t3-first-pass	Diagnostics	dark	T3 Themes · First Pass	Garden green with distinct blue selection.
+t3-backtrace	Diagnostics	light	T3 Themes · Backtrace	Apricot over a warm grey base.
+t3-task-queue	Diagnostics	dark	T3 Themes · Task Queue	Sky blue with a gold prompt.
+t3-stack-frame	Diagnostics	light	T3 Themes · Stack Frame	Slate violet and a peach cursor.
+t3-watch-mode	Diagnostics	dark	T3 Themes · Watch Mode	Jade and dusty orchid.
+t3-dry-run	Diagnostics	light	T3 Themes · Dry Run	Warm graphite and sky blue.
+t3-alpenglow	Journeys	dark	T3 Themes · Alpenglow	A red cable car glides between snowfields as the last coral light catches the ridges.
+t3-breakwater	Journeys	dark	T3 Themes · Breakwater	A striped lighthouse on the headland sweeps a beam over the waves. A sailboat crosses the bay.
+t3-silk-road	Journeys	light	T3 Themes · Silk Road	A camel caravan follows the dune line past a cluster of palms. Copper, sand and pool blue.
+t3-mistral	Journeys	light	T3 Themes · Mistral	Striped balloons float above banks of cloud. By night the baskets carry little pools of fire.
+t3-cypress	Journeys	light	T3 Themes · Cypress	A hill town in ochre, long rows of vines and a swallow wheeling above the bell tower.
+t3-canopy	Journeys	dark	T3 Themes · Canopy	Banana leaves and split foliage frame the chat. A hummingbird hovers at a heliconia.
+t3-longplay	Workshop	dark	T3 Themes · Longplay	A turntable with a moving label, a hinged tonearm and a pair of level meters.
+t3-escapement	Workshop	dark	T3 Themes · Escapement	Brass wheels mesh in a skeleton watch. Each turns at the speed set by its tooth count.
+t3-darkroom	Workshop	dark	T3 Themes · Darkroom	An iris opens in the safelight above a strip of miniature landscape negatives.
+t3-interchange	Workshop	light	T3 Themes · Interchange	Three trains share an interchange on a pocket transit map. Each runs on its own timetable.
+t3-jacquard	Workshop	light	T3 Themes · Jacquard	A shuttle carries a thread through rows of woven diamonds. Rose, olive and unbleached linen.
+t3-plotter	Workshop	dark	T3 Themes · Plotter	A pair of pen arms trace interlocking curves on a ruled bed.
+t3-cloud-courier	Arcade	light	T3 Themes · Cloud Courier	A little red mail plane threads its way through floating islands.
+t3-moon-pool	Arcade	dark	T3 Themes · Moon Pool	A yellow submersible explores a drowned city while bubble trails climb toward the light.
+t3-matcha-run	Arcade	light	T3 Themes · Matcha Run	A fox crosses the paths of a hillside tea farm, between the rows and a vermilion gate.
+t3-outrider	Arcade	dark	T3 Themes · Outrider	An electric blue roadster follows a violet highway into the striped sun.
+t3-cold-storage	Arcade	dark	T3 Themes · Cold Storage	Drifting icebergs and a penguin on a tiny floe. Ice blue with a dash of tangerine.
+t3-star-orchard	Arcade	light	T3 Themes · Star Orchard	A pollen courier visits an orchard of red apples, backed by an old windmill.
+t3-dungeon-post	Arcade	dark	T3 Themes · Dungeon Post	An envelope with wings flits between the torches of a vaulted library.
+t3-magma-lift	Arcade	dark	T3 Themes · Magma Lift	A mine cart crosses a trestle over a river of glowing lava.
+t3-totality	Observatory	dark	T3 Themes · Totality	Light slips past a black disc. A bead of fire runs around its edge.
+t3-selenite	Observatory	light	T3 Themes · Selenite	An almanac of the moon with eight phases and a cratered globe.
+t3-perseid	Observatory	dark	T3 Themes · Perseid	Three ice-blue trails cross a rose horizon and a row of dark pines.
+t3-transit-of-io	Observatory	dark	T3 Themes · Transit of Io	A striped gas giant, a red storm and the shadow of a passing moon.
+t3-red-shift	Observatory	dark	T3 Themes · Red Shift	A spectroscope draws bright emission lines across a bank of red and amber. A reticle tracks the band.
+t3-meridian	Observatory	light	T3 Themes · Meridian	A brass armillary sphere turns above an engraved compass rose.
+t3-binary	Observatory	dark	T3 Themes · Binary	Twin stars circle a shared centre. Their tidal wakes entwine in cyan and pink.
+t3-cape-north	Observatory	dark	T3 Themes · Cape North	A radio telescope listens beneath curtains of green and blue light.
+t3-maidenhair	Botanica	light	T3 Themes · Maidenhair	Delicate branching ferns and a fiddlehead, in moss and celadon.
+t3-ginkgo	Botanica	light	T3 Themes · Ginkgo	Fan leaves and their fine veins turn to gold. A single leaf drifts down.
+t3-lavandula	Botanica	light	T3 Themes · Lavandula	Lavender spires carry violet buds. A tiny bee hovers over the stems.
+t3-bitter-orange	Botanica	light	T3 Themes · Bitter Orange	Sliced citrus, white flowers and glossy leaves on unbleached cream.
+t3-water-garden	Botanica	dark	T3 Themes · Water Garden	Carp slip under the lily pads. Concentric ripples spread from the open flowers.
+t3-saffron-cap	Botanica	dark	T3 Themes · Saffron Cap	A mycologist’s collection of pleated caps, spores and a radial spore print.
+t3-blue-thistle	Botanica	dark	T3 Themes · Blue Thistle	Steel-blue flowers, thorny leaves and a small silver moth.
+t3-corn-poppy	Botanica	light	T3 Themes · Corn Poppy	Painted vermilion poppies stand among arching stems and dry seed heads.
+t3-alcazar	Tessera	dark	T3 Themes · Alcazar	Interlaced eight-pointed stars, cream joints and a brass compass.
+t3-fanlight	Tessera	dark	T3 Themes · Fanlight	Scalloped fans repeat in rows of fine brass wire over charcoal.
+t3-confetti	Tessera	light	T3 Themes · Confetti	Chips of coral, lapis and jade set in a warm terrazzo floor.
+t3-clerestory	Tessera	dark	T3 Themes · Clerestory	Two rose windows in cobalt glass. A small shaft of light crosses the tracery.
+t3-bend	Tessera	light	T3 Themes · Bend	Quarter circles turn corners, cross and reconnect like painted wooden tracks.
+t3-azulejo	Tessera	light	T3 Themes · Azulejo	Tin glaze and cobalt brushwork in the four corners of a square tile.
+t3-isometric	Tessera	dark	T3 Themes · Isometric	Three rhombi fold into a cube. Look again and it becomes a stair.
+t3-seigaiha	Tessera	light	T3 Themes · Seigaiha	Overlapping arcs run up a linen shore. A copper fish breaks the surface.
+t3-sounding	Contour	dark	T3 Themes · Sounding	Depth lines surround a reef. A survey vessel traces the outer sounding.
+t3-wire-range	Contour	dark	T3 Themes · Wire Range	A landscape built from two families of projected lines. Dawn moves over the ridge.
+t3-lodestone	Contour	light	T3 Themes · Lodestone	Iron filings map the field between a pair of opposing poles.
+t3-brocade	Contour	dark	T3 Themes · Brocade	Two ribbons of curved thread weave past one another in damson and gold.
+t3-jetstream	Contour	light	T3 Themes · Jetstream	Wind vectors bend round a quiet eye. Red streamlines trace its edge.
+t3-caustic	Contour	dark	T3 Themes · Caustic	Two slotted discs turn at different speeds, casting pools of green interference.
+t3-delta-study	Contour	light	T3 Themes · Delta Study	Channels split and rejoin on a field map. Copper dots follow the currents.
+t3-knot-theory	Contour	dark	T3 Themes · Knot Theory	A three-lobed knot and its smaller companions turn through one another.
+t3-phase-scope	Signal	dark	T3 Themes · Phase Scope	Two traces and a green Lissajous figure on a calibrated grid.
+t3-b-side	Signal	light	T3 Themes · B Side	A cassette with a striped label and a pair of white spools.
+t3-patch-bay	Signal	dark	T3 Themes · Patch Bay	Loose cables link two banks of colorful jacks. Level lights follow the signal.
+t3-sixteen-steps	Signal	dark	T3 Themes · Sixteen Steps	Sixteen pads, a sliding playhead and a four-color kick pattern.
+t3-shortwave	Signal	light	T3 Themes · Shortwave	A red tuning needle crosses a cream dial between two walnut speaker grilles.
+t3-piano-roll	Signal	light	T3 Themes · Piano Roll	Falling piano notes line up with a full-width keyboard.
+t3-tape-echo	Signal	dark	T3 Themes · Tape Echo	Two open reels feed a tape over four guides. Brown oxide against brushed steel.
+t3-soundcheck	Signal	dark	T3 Themes · Soundcheck	A mirrored frequency display with floating peak markers and violet shadows.
+t3-red-crown	Paperfold	light	T3 Themes · Red Crown	A folded crane crosses a vermilion sun above distant peaks.
+t3-foxglove	Paperfold	dark	T3 Themes · Foxglove	A russet fox among spruce trees, with birch leaves riding the wind.
+t3-paper-whale	Paperfold	dark	T3 Themes · Paper Whale	A folded blue whale surfaces in a sea cut from layers of blue paper.
+t3-moon-rabbit	Paperfold	light	T3 Themes · Moon Rabbit	A paper hare watches the moon rise above pale violet grass.
+t3-regatta	Paperfold	light	T3 Themes · Regatta	A flotilla of folded paper boats follows the chop of a blue inlet.
+t3-window-seat	Paperfold	dark	T3 Themes · Window Seat	A black cat in a sunlit window and a drifting paper plane.
+t3-glasswing	Paperfold	light	T3 Themes · Glasswing	Geometric moths scatter over the edge of a lilac sheet.
+t3-frost-hart	Paperfold	dark	T3 Themes · Frost Hart	A stag stands in a cut-paper forest as snow comes through the branches.
+t3-celadon	Kiln	light	T3 Themes · Celadon	Pale crackle glaze on a pair of fluted teacups. Steam rises in two strokes.
+t3-kintsugi	Kiln	dark	T3 Themes · Kintsugi	Gold follows the joins in blue-black stoneware.
+t3-sgraffito	Kiln	light	T3 Themes · Sgraffito	A white slip pattern scratched through to red clay. Two sprigs of rosemary complete the still life.
+t3-indigo-ware	Kiln	light	T3 Themes · Indigo Ware	Brush-painted irises on a porcelain vase and a saucer edged in cobalt.
+t3-raku	Kiln	dark	T3 Themes · Raku	Smoked copper glaze gives way to bare clay. A little incense burns in the foreground.
+t3-sandstone	Kiln	light	T3 Themes · Sandstone	Stacked bowls pick up the colors of the dunes, from pale sand to burnt sienna.
+t3-tenmoku	Kiln	dark	T3 Themes · Tenmoku	A deep tea bowl with an oil-spot glaze and a fine iron rim.
+t3-slipstream	Kiln	dark	T3 Themes · Slipstream	Bands of colored slip twist around a jug and pitcher. A droplet falls into a puddle of blue.
+t3-night-owl	Neon	dark	T3 Themes · Night Owl	A neon cup above a chrome diner. Headlights wash over the wet street.
+t3-waypoint	Neon	dark	T3 Themes · Waypoint	A jet banks over a runway lined with pairs of blue lamps.
+t3-spin-cycle	Neon	light	T3 Themes · Spin Cycle	Round washer doors, candy-colored socks and rising soap bubbles. A midnight laundromat.
+t3-high-score	Neon	dark	T3 Themes · High Score	A chrome pinball glides around a bank of candy-colored bumpers.
+t3-noodle-bar	Neon	dark	T3 Themes · Noodle Bar	Scarlet lanterns and a bowl of noodles in a window. Steam curls through the light.
+t3-last-train	Neon	dark	T3 Themes · Last Train	An elevated train crosses a band of apricot sky between two towers.
+t3-blue-note	Neon	dark	T3 Themes · Blue Note	A glowing clef and two spotlights over a tiny stage.
+t3-drive-in	Neon	dark	T3 Themes · Drive In	A roadside cinema with a star marquee and a looping countdown on the screen.
+t3-apothecary	Bookplate	light	T3 Themes · Apothecary	A mortar and pestle framed by olive branches, with the fine lines of a botanical engraving.
+t3-nautilus	Bookplate	light	T3 Themes · Nautilus	A chambered shell and fan corals, printed in two marine inks.
+t3-cartographer	Bookplate	dark	T3 Themes · Cartographer	A brass compass and rhumb lines on the flyleaf of a sea atlas.
+t3-scriptorium	Bookplate	light	T3 Themes · Scriptorium	A long feather, an ink pot and the thin returning curves of a pen exercise.
+t3-lyra	Bookplate	dark	T3 Themes · Lyra	A small gold lyre under a canopy of stars and ornamental strings.
+t3-lapidary	Bookplate	dark	T3 Themes · Lapidary	A gem cutter’s plate of brilliant, cushion and step cuts.
+t3-noctua	Bookplate	dark	T3 Themes · Noctua	A watchful little owl in a thicket of oak leaves, violet ink and antique gold.
+t3-red-letter	Bookplate	light	T3 Themes · Red Letter	An envelope, a wax seal and the postmark of a faraway city.
+t3-newton-cradle	Kinetic	dark	T3 Themes · Newton Cradle	Five steel spheres trade momentum across a desk, with a circular pendulum study overhead.
+t3-sandglass	Kinetic	light	T3 Themes · Sandglass	Amber sand flows through a glass neck into the lower bulb.
+t3-cantilever	Kinetic	light	T3 Themes · Cantilever	A wire mobile balances painted discs and crescents against a quiet wall.
+t3-marble-run	Kinetic	dark	T3 Themes · Marble Run	Glass marbles roll down two wooden tracks and circle back in a lift.
+t3-pinwheel	Kinetic	light	T3 Themes · Pinwheel	Three folded pinwheels catch a breeze over a patchwork field.
+t3-punch-card	Kinetic	light	T3 Themes · Punch Card	A punched paper tape runs over sprockets and through a brass reader.
+t3-crankshaft	Kinetic	dark	T3 Themes · Crankshaft	A flywheel turns a slider crank in a blue engineering drawing.
+t3-millpond	Kinetic	dark	T3 Themes · Millpond	Water spills past the paddles of a wooden wheel beside a little mill.
+t3-torii	Postcards	dark	T3 Themes · Torii	Vermilion gate above a mountain lake.
+t3-high-desert	Postcards	light	T3 Themes · High Desert	A saguaro beneath the sandstone mesas.
+t3-north-star	Postcards	dark	T3 Themes · North Star	A cabin in a snow valley.
+t3-bell-tower	Postcards	dark	T3 Themes · Bell Tower	An Italian campanile among ochre ridgelines.
+t3-tea-terraces	Postcards	light	T3 Themes · Tea Terraces	A hilltop pavilion over green terraces.
+t3-salt-flats	Postcards	dark	T3 Themes · Salt Flats	Three white sails in a high blue basin.
+t3-wind-country	Postcards	dark	T3 Themes · Wind Country	A windmill turns above the fields.
+t3-red-planet	Postcards	light	T3 Themes · Red Planet	A listening station on a distant ridge.
+t3-moon-jelly	Pelagic	dark	T3 Themes · Moon Jelly	A lilac jellyfish with silk tentacles.
+t3-manta	Pelagic	light	T3 Themes · Manta	A pale ray gliding on broad wings.
+t3-nautical-mile	Pelagic	dark	T3 Themes · Nautical Mile	A shoal of golden reef fish.
+t3-sea-turtle	Pelagic	dark	T3 Themes · Sea Turtle	A green turtle in a garden of kelp.
+t3-lionfish	Pelagic	light	T3 Themes · Lionfish	Striped fins and coral spines.
+t3-sea-star	Pelagic	dark	T3 Themes · Sea Star	A five armed star patterned with pearls.
+t3-blue-whale	Pelagic	dark	T3 Themes · Blue Whale	A blue whale and its calf.
+t3-sea-dragon	Pelagic	light	T3 Themes · Sea Dragon	A curled seahorse among ribbons of eelgrass.
+t3-parallax	Optics	dark	T3 Themes · Parallax	Overlapping rings drift in and out of phase.
+t3-diffraction	Optics	light	T3 Themes · Diffraction	Rays of light through an offset aperture.
+t3-ripple-tank	Optics	dark	T3 Themes · Ripple Tank	Two sources send waves across a pool.
+t3-vortex	Optics	dark	T3 Themes · Vortex	A spiral of folded squares.
+t3-chromatic	Optics	light	T3 Themes · Chromatic	Three transparent filters overlap.
+t3-sun-dial	Optics	dark	T3 Themes · Sun Dial	A striped disc against horizontal shadows.
+t3-fresnel	Optics	dark	T3 Themes · Fresnel	A stepped lens focuses on a single point.
+t3-strobe-print	Optics	light	T3 Themes · Strobe Print	A slow twist in a stack of coloured bars.
+t3-insomnia	Insomnia	dark	T3 Themes · Insomnia	The original: violet dusk over blue-black.
+t3-insomnia-dune	Insomnia	dark	T3 Themes · Insomnia Dune	Warm stars over a desert horizon, dusty rose; a sun over the dunes by day.
+t3-insomnia-ember	Insomnia	dark	T3 Themes · Insomnia Ember	A campfire night: warm stars and an ember-orange glow.
+t3-insomnia-deep-sea	Insomnia	dark	T3 Themes · Insomnia Deep Sea	The sky seen from under water: ocean blue on abyssal blue.
+t3-insomnia-pine	Insomnia	dark	T3 Themes · Insomnia Pine	A clearing at night: sage green on dark fir.
+t3-insomnia-plum	Insomnia	dark	T3 Themes · Insomnia Plum	Late and purple: violet turning pink.
+t3-insomnia-aurora	Insomnia	dark	T3 Themes · Insomnia Aurora	A polar night: bright cyan in the sky.
+t3-insomnia-sunset	Insomnia	dark	T3 Themes · Insomnia Sunset	The magenta afterglow, just before the stars.
+t3-insomnia-amber	Insomnia	dark	T3 Themes · Insomnia Amber	Lamplight: amber on blue-black.
+t3-insomnia-lagoon	Insomnia	dark	T3 Themes · Insomnia Lagoon	Teal water under the stars.
+t3-insomnia-graphite	Insomnia	dark	T3 Themes · Insomnia Graphite	No colour at all: starlight on graphite.
+t3-insomnia-high-contrast	Insomnia	dark	T3 Themes · Insomnia High Contrast	Insomnia with stronger lines and brighter secondary text.
+t3-nocturne	Nocturne	dark	T3 Themes · Nocturne	Cyan and periwinkle curtains over midnight blue.
+t3-nocturne-cobalt	Nocturne	dark	T3 Themes · Nocturne Cobalt	A deeper blue aurora, violet at its edge.
+t3-nocturne-prism	Nocturne	dark	T3 Themes · Nocturne Prism	Violet curtains turning pink, over plum.
+t3-nocturne-rose	Nocturne	dark	T3 Themes · Nocturne Rose	A dusty pink aurora, rare and soft.
+t3-nocturne-deep-sea	Nocturne	dark	T3 Themes · Nocturne Deep Sea	Bioluminescence rather than sky.
+t3-nocturne-holo	Nocturne	dark	T3 Themes · Nocturne Holo	Periwinkle into orchid, like an oil film.
+t3-nocturne-sunset	Nocturne	dark	T3 Themes · Nocturne Sunset	Magenta curtains.
+t3-nocturne-mint	Nocturne	dark	T3 Themes · Nocturne Mint	Green curtains, as the aurora mostly is.
+t3-nocturne-orchid	Nocturne	dark	T3 Themes · Nocturne Orchid	Orchid curtains.
+t3-nocturne-neon	Nocturne	dark	T3 Themes · Nocturne Neon	Electric cyan curtains.
+t3-nocturne-high-contrast	Nocturne	dark	T3 Themes · Nocturne High Contrast	Nocturne with stronger lines and brighter secondary text.
+t3-obsidian	Obsidian	dark	T3 Themes · Obsidian	Sage-green light on black glass.
+t3-obsidian-cobalt	Obsidian	dark	T3 Themes · Obsidian Cobalt	Electric blue edges.
+t3-obsidian-ember	Obsidian	dark	T3 Themes · Obsidian Ember	Volcanic glass: ember light in red-black rock.
+t3-obsidian-slate	Obsidian	dark	T3 Themes · Obsidian Slate	Cool and quiet, sky blue on slate.
+t3-obsidian-holo	Obsidian	dark	T3 Themes · Obsidian Holo	Oil-slick edges: periwinkle into orchid.
+t3-obsidian-sunset	Obsidian	dark	T3 Themes · Obsidian Sunset	Magenta edges.
+t3-obsidian-ruby	Obsidian	dark	T3 Themes · Obsidian Ruby	Red edges.
+t3-obsidian-citrine	Obsidian	dark	T3 Themes · Obsidian Citrine	Yellow edges.
+t3-obsidian-mint	Obsidian	dark	T3 Themes · Obsidian Mint	Green edges.
+t3-obsidian-high-contrast	Obsidian	dark	T3 Themes · Obsidian High Contrast	Obsidian with stronger lines and brighter secondary text.
+t3-carbon	Carbon	dark	T3 Themes · Carbon	Black, white, and nothing else.
+t3-carbon-cobalt	Carbon	dark	T3 Themes · Carbon Cobalt	One blue wire.
+t3-carbon-magenta	Carbon	dark	T3 Themes · Carbon Magenta	One magenta wire.
+t3-carbon-sage	Carbon	dark	T3 Themes · Carbon Sage	One green wire.
+t3-carbon-phosphor	Carbon	dark	T3 Themes · Carbon Phosphor	A green-screen terminal.
+t3-carbon-amber	Carbon	dark	T3 Themes · Carbon Amber	An amber monitor.
+t3-carbon-ruby	Carbon	dark	T3 Themes · Carbon Ruby	One red wire.
+t3-carbon-high-contrast	Carbon	dark	T3 Themes · Carbon High Contrast	Carbon with stronger lines and brighter secondary text.
+t3-vellum	Vellum	light	T3 Themes · Vellum	Sepia ink on cream paper.
+t3-vellum-rose	Vellum	light	T3 Themes · Vellum Rose	Madder rose ink.
+t3-vellum-sage	Vellum	light	T3 Themes · Vellum Sage	Green ink on a cooler sheet.
+t3-vellum-ink	Vellum	light	T3 Themes · Vellum Ink	Black ink, as written.
+t3-vellum-dusk	Vellum	light	T3 Themes · Vellum Dusk	Violet ink on a lilac sheet.
+t3-vellum-cinnabar	Vellum	light	T3 Themes · Vellum Cinnabar	Red ink, as for corrections.
+t3-vellum-indigo	Vellum	light	T3 Themes · Vellum Indigo	Indigo ink.
+t3-vellum-umber	Vellum	light	T3 Themes · Vellum Umber	Brown ink.
+t3-vellum-high-contrast	Vellum	light	T3 Themes · Vellum High Contrast	Vellum with stronger lines and brighter secondary text.
+t3-porcelain	Porcelain	light	T3 Themes · Porcelain	Cobalt on white, the classic.
+t3-porcelain-rose	Porcelain	light	T3 Themes · Porcelain Rose	Famille rose.
+t3-porcelain-celadon	Porcelain	light	T3 Themes · Porcelain Celadon	Grey-green celadon glaze.
+t3-porcelain-bone	Porcelain	light	T3 Themes · Porcelain Bone	Warm bone china with a sand glaze.
+t3-porcelain-dusk	Porcelain	light	T3 Themes · Porcelain Dusk	Lavender glaze.
+t3-porcelain-kintsugi	Porcelain	light	T3 Themes · Porcelain Kintsugi	Gold on warm bone china.
+t3-porcelain-peony	Porcelain	light	T3 Themes · Porcelain Peony	Peony pink.
+t3-porcelain-high-contrast	Porcelain	light	T3 Themes · Porcelain High Contrast	Porcelain with stronger lines and brighter secondary text.
+t3-classic	Classic	dark	T3 Themes · Classic	Graphite and stone with fine contour lines.
+t3-classic-stone	Classic	dark	T3 Themes · Classic Stone	Sandstone: warm greys, a sand accent.
+t3-classic-pine	Classic	dark	T3 Themes · Classic Pine	A forest survey.
+t3-classic-plum	Classic	dark	T3 Themes · Classic Plum	Violet over plum-black.
+t3-classic-deep-sea	Classic	dark	T3 Themes · Classic Deep Sea	A sea chart: depth lines in blue.
+t3-classic-ember	Classic	dark	T3 Themes · Classic Ember	Cooling lava: ember orange over red-black rock.
+t3-classic-moss	Classic	dark	T3 Themes · Classic Moss	Moss green on graphite.
+t3-classic-clay	Classic	dark	T3 Themes · Classic Clay	Terracotta on graphite.
+t3-classic-high-contrast	Classic	dark	T3 Themes · Classic High Contrast	Classic with stronger lines and brighter secondary text.
+t3-luminous	Luminous	dark	T3 Themes · Luminous	Neutral grey, sky-blue light.
+t3-luminous-prism	Luminous	dark	T3 Themes · Luminous Prism	Violet into pink.
+t3-luminous-sunset	Luminous	dark	T3 Themes · Luminous Sunset	Magenta into coral.
+t3-luminous-aurora	Luminous	dark	T3 Themes · Luminous Aurora	Cyan into periwinkle.
+t3-luminous-sol	Luminous	dark	T3 Themes · Luminous Sol	Gold light.
+t3-luminous-candy	Luminous	dark	T3 Themes · Luminous Candy	Hot pink light.
+t3-luminous-glacier	Luminous	dark	T3 Themes · Luminous Glacier	Ice light.
+t3-luminous-high-contrast	Luminous	dark	T3 Themes · Luminous High Contrast	Luminous with stronger lines and brighter secondary text.
+t3-pebble	Pebble	light	T3 Themes · Pebble	Sage green, the look as designed.
+t3-pebble-rose	Pebble	light	T3 Themes · Pebble Rose	Rose quartz.
+t3-pebble-sky	Pebble	light	T3 Themes · Pebble Sky	River stone under blue water.
+t3-pebble-sand	Pebble	light	T3 Themes · Pebble Sand	A warm beach pebble.
+t3-pebble-fern	Pebble	light	T3 Themes · Pebble Fern	Fern green.
+t3-pebble-clay	Pebble	light	T3 Themes · Pebble Clay	A terracotta pebble.
+t3-pebble-tide	Pebble	light	T3 Themes · Pebble Tide	Tide-pool blue.
+t3-pebble-high-contrast	Pebble	light	T3 Themes · Pebble High Contrast	Pebble with stronger lines and brighter secondary text.
+t3-candor	Candor	light	T3 Themes · Candor	Clear blue on white.
+t3-candor-forest	Candor	light	T3 Themes · Candor Forest	Clear green.
+t3-candor-ink	Candor	light	T3 Themes · Candor Ink	Black on white, and that is all.
+t3-candor-ruby	Candor	light	T3 Themes · Candor Ruby	Clear red.
+t3-candor-high-contrast	Candor	light	T3 Themes · Candor High Contrast	Candor with stronger lines and brighter secondary text.
+t3-orchard	Orchard	light	T3 Themes · Orchard	Orchard blue, the look as designed.
+t3-orchard-rose	Orchard	light	T3 Themes · Orchard Rose	Blossom pink.
+t3-orchard-sage	Orchard	light	T3 Themes · Orchard Sage	Leaf green.
+t3-orchard-prism	Orchard	light	T3 Themes · Orchard Prism	Violet.
+t3-orchard-sunset	Orchard	light	T3 Themes · Orchard Sunset	Magenta.
+t3-orchard-apricot	Orchard	light	T3 Themes · Orchard Apricot	Orange.
+t3-orchard-mint	Orchard	light	T3 Themes · Orchard Mint	Mint green.
+t3-orchard-cherry	Orchard	light	T3 Themes · Orchard Cherry	Red.
+t3-orchard-high-contrast	Orchard	light	T3 Themes · Orchard High Contrast	Orchard with stronger lines and brighter secondary text.
+t3-strata	Strata	dark	T3 Themes · Strata	Azure layers, the look as designed.
+t3-strata-forest	Strata	dark	T3 Themes · Strata Forest	Moss and slate.
+t3-strata-dusk	Strata	dark	T3 Themes · Strata Dusk	Lavender layers.
+t3-strata-sand	Strata	dark	T3 Themes · Strata Sand	Sandstone layers.
+t3-strata-harbor	Strata	dark	T3 Themes · Strata Harbor	Harbour blue layers.
+t3-strata-heather	Strata	dark	T3 Themes · Strata Heather	Heather layers.
+t3-strata-red-rock	Strata	dark	T3 Themes · Strata Red Rock	Red rock layers.
+t3-strata-high-contrast	Strata	dark	T3 Themes · Strata High Contrast	Strata with stronger lines and brighter secondary text.
+t3-jubilee	Jubilee	light	T3 Themes · Jubilee	Jubilee as designed.
+t3-jubilee-sunset	Jubilee	light	T3 Themes · Jubilee Sunset	Magenta and coral.
+t3-jubilee-aurora	Jubilee	light	T3 Themes · Jubilee Aurora	Cyan and blue.
+t3-jubilee-rose	Jubilee	light	T3 Themes · Jubilee Rose	Pink on pink.
+t3-jubilee-sky	Jubilee	light	T3 Themes · Jubilee Sky	Blue on blue.
+t3-jubilee-candy	Jubilee	light	T3 Themes · Jubilee Candy	Hot pink.
+t3-jubilee-citrine	Jubilee	light	T3 Themes · Jubilee Citrine	Yellow.
+t3-jubilee-mint	Jubilee	light	T3 Themes · Jubilee Mint	Mint green.
+t3-jubilee-high-contrast	Jubilee	light	T3 Themes · Jubilee High Contrast	Jubilee with stronger lines and brighter secondary text.
+t3-sticker	Sticker	light	T3 Themes · Sticker	Hot pink, the look as designed.
+t3-sticker-cobalt	Sticker	light	T3 Themes · Sticker Cobalt	Blue pop.
+t3-sticker-aurora	Sticker	light	T3 Themes · Sticker Aurora	Cyan pop.
+t3-sticker-prism	Sticker	light	T3 Themes · Sticker Prism	Violet pop.
+t3-sticker-sage	Sticker	light	T3 Themes · Sticker Sage	Green pop.
+t3-sticker-holo	Sticker	light	T3 Themes · Sticker Holo	Periwinkle, like a holographic sticker.
+t3-sticker-neon	Sticker	light	T3 Themes · Sticker Neon	Electric cyan pop.
+t3-sticker-saffron	Sticker	light	T3 Themes · Sticker Saffron	Amber pop.
+t3-sticker-cinnabar	Sticker	light	T3 Themes · Sticker Cinnabar	Red pop.
+t3-sticker-high-contrast	Sticker	light	T3 Themes · Sticker High Contrast	Sticker with stronger lines and brighter secondary text.
+t3-atelier	Atelier	dark	T3 Themes · Atelier	Selection blue.
+t3-atelier-sunset	Atelier	dark	T3 Themes · Atelier Sunset	Magenta guides.
+t3-atelier-forest	Atelier	dark	T3 Themes · Atelier Forest	Green guides.
+t3-atelier-ink	Atelier	dark	T3 Themes · Atelier Ink	Neutral, nothing but grey.
+t3-atelier-apricot	Atelier	dark	T3 Themes · Atelier Apricot	Orange guides.
+t3-atelier-mint	Atelier	dark	T3 Themes · Atelier Mint	Green guides.
+t3-atelier-high-contrast	Atelier	dark	T3 Themes · Atelier High Contrast	Atelier with stronger lines and brighter secondary text.
+t3-plain	Plain	dark	T3 Themes · Plain	Neutral greys, a slate accent.
+t3-plain-graphite	Plain	dark	T3 Themes · Plain Graphite	No colour at all.
+t3-plain-slate	Plain	dark	T3 Themes · Plain Slate	Cool greys, sky blue.
+t3-plain-pine	Plain	dark	T3 Themes · Plain Pine	Dark fir, sage green.
+t3-plain-plum	Plain	dark	T3 Themes · Plain Plum	Plum, violet.
+t3-plain-ember	Plain	dark	T3 Themes · Plain Ember	Red-black, ember orange.
+t3-plain-deep-sea	Plain	dark	T3 Themes · Plain Deep Sea	Abyssal blue, ocean blue.
+t3-plain-dune	Plain	dark	T3 Themes · Plain Dune	Warm greys, sand.
+t3-plain-high-contrast	Plain	dark	T3 Themes · Plain High Contrast	Plain with stronger lines and brighter secondary text.
+t3-quiet	Quiet	light	T3 Themes · Quiet	Soft white, a slate accent.
+t3-quiet-rose	Quiet	light	T3 Themes · Quiet Rose	A dusty pink accent.
+t3-quiet-sage	Quiet	light	T3 Themes · Quiet Sage	Green-grey paper, sage.
+t3-quiet-sky	Quiet	light	T3 Themes · Quiet Sky	A sky blue accent.
+t3-quiet-sand	Quiet	light	T3 Themes · Quiet Sand	Warm paper, sand.
+t3-quiet-iris	Quiet	light	T3 Themes · Quiet Iris	An iris accent.
+t3-quiet-clay	Quiet	light	T3 Themes · Quiet Clay	A clay accent.
+t3-quiet-ink	Quiet	light	T3 Themes · Quiet Ink	Black on soft white.
+t3-quiet-high-contrast	Quiet	light	T3 Themes · Quiet High Contrast	Quiet with stronger lines and brighter secondary text.

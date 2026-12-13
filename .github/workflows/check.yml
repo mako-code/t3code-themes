@@ -33,3 +33,16 @@ jobs:
           test "$(find "$T3_THEMES_DIR" -name '*.json' | wc -l)" -le 32
           ./install.sh --remove-all
           test "$(find "$T3_THEMES_DIR" -name '*.json' | wc -l)" -eq 0
+      - name: Update an earlier installation in place
+        run: |
+          export T3_THEMES_DIR="$RUNNER_TEMP/previous"
+          mkdir -p "$T3_THEMES_DIR"
+          sed 's/T3 Themes · /Previous · /g' themes/t3-classic.json > "$T3_THEMES_DIR/previous-classic.json"
+          cp themes/t3-classic.json "$T3_THEMES_DIR/personal-classic.json"
+          ./install.sh --update
+          ./install.sh --update
+          cmp themes/t3-classic.json "$T3_THEMES_DIR/previous-classic.json"
+          test ! -f "$T3_THEMES_DIR/t3-classic.json"
+          ./install.sh --remove-all
+          test ! -f "$T3_THEMES_DIR/previous-classic.json"
+          test -f "$T3_THEMES_DIR/personal-classic.json"

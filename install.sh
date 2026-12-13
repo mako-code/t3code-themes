@@ -1,5 +1,5 @@
 #!/bin/sh
-# Somnus themes for T3 Code: install, list, update and remove themes.
+# T3 Themes for T3 Code: install, list, update and remove themes.
 # Unofficial: a community project, not affiliated with T3 Code. https://github.com/mako-code/t3code-themes
 #
 #   ./install.sh                      a starter set: twelve themes from across the families
@@ -28,7 +28,7 @@ TAB=$(printf '\t')
 die() { printf 'install.sh: %s\n' "$*" >&2; exit 1; }
 usage() {
   cat <<'USAGE'
-Somnus themes for T3 Code (unofficial)
+T3 Themes for T3 Code (unofficial)
 
   install.sh                      a starter set: twelve themes from across the families
   install.sh hanami tidewater     the themes you name
@@ -71,8 +71,58 @@ fetch() { # fetch <path in the repository> <file to write>
 index="$tmp/themes.tsv" # id, family, dark|light, name, description: one theme a line, tab-separated
 fetch themes.tsv "$index" 2>/dev/null || die "could not read the list of themes from $BASE. Check your connection, or clone the repository and run ./install.sh from it."
 
-id_of() { n=${1%.json}; case "$n" in somnus-*) printf '%s' "$n" ;; *) printf 'somnus-%s' "$n" ;; esac; }
 known() { awk -F"$TAB" -v id="$1" '$1 == id { ok = 1 } END { exit !ok }' "$index"; }
+id_of() {
+  n=${1%.json}
+  case "$n" in
+    t3-*) printf '%s' "$n" ;;
+    *-*) if grep -Fqx -e "$n" "$tmp/previous-ids"; then printf 't3-%s' "${n#*-}"; else printf 't3-%s' "$n"; fi ;;
+    *) printf 't3-%s' "$n" ;;
+  esac
+}
+
+# Preserve the selected ID on upgrade. Only match an earlier filename when
+# its namespace, original display name and generated CSS all agree.
+# Only upgrades need a record. A renamed copy of a current theme is personal.
+upgrades="$dest/.t3-themes-upgrades"
+prior="$tmp/previous.tsv"
+: > "$prior"
+for file in "$dest"/*-*.json; do
+  [ -f "$file" ] || continue
+  stem=${file##*/}
+  stem=${stem%.json}
+  case "$stem" in t3-*|*[!a-z0-9-]*) continue ;; esac
+  migrated=0
+  if [ -f "$upgrades" ] && grep -Fqx -e "$stem" "$upgrades"; then migrated=1; fi
+  awk -F "$TAB" -v old="$stem" -v migrated="$migrated" '
+    NR == FNR { names[$1] = $4; next }
+    /"name": / {
+      prefix = old; sub(/-.*/, "", prefix)
+      id = old; sub(/^[^-]+-/, "t3-", id)
+      title = names[id]; sub(/^T3 Themes · /, "", title)
+      if (!title) exit
+      split($0, parts, "\"")
+      split(parts[4], label, " · ")
+      if (parts[4] == names[id]) {
+        if (!migrated) exit
+      } else if (tolower(label[1]) != prefix || parts[4] != label[1] " · " title) exit
+      matched = 1
+    }
+    matched && /"css": / && index($0, "github.com/mako-code/t3code-themes") {
+      print id "\t" old
+      exit
+    }
+  ' "$index" "$file" >> "$prior"
+done
+cut -f2 "$prior" > "$tmp/previous-ids"
+earlier_id() { awk -F "$TAB" -v id="$1" '$1 == id { print $2; exit }' "$prior"; }
+installed_id() {
+  if [ ! -f "$dest/$1.json" ]; then
+    old=$(earlier_id "$1")
+    if [ -n "$old" ]; then printf '%s' "$old"; return; fi
+  fi
+  printf '%s' "$1"
+}
 count() { set -- "$dest"/*.json; [ -e "$1" ] && printf '%s' "$#" || printf 0; }
 
 # ---- list --------------------------------------------------------------------------------------------------------
@@ -80,8 +130,8 @@ if [ "$action" = list ]; then
   last=""
   while IFS="$TAB" read -r id family _mode _name about; do
     [ "$family" = "$last" ] || { printf '\n%s\n' "$family"; last="$family"; }
-    if [ -f "$dest/$id.json" ]; then mark='*'; else mark=' '; fi
-    printf ' %s %-28s %s\n' "$mark" "${id#somnus-}" "$about"
+    if [ -f "$dest/$(installed_id "$id").json" ]; then mark='*'; else mark=' '; fi
+    printf ' %s %-28s %s\n' "$mark" "${id#t3-}" "$about"
   done < "$index"
   printf '\n* installed in %s (%s of the %s theme files T3 Code reads)\n' "$dest" "$(count)" "$LIMIT"
   exit 0
@@ -93,9 +143,26 @@ if [ "$action" = remove ] || [ "$action" = remove-all ]; then
   n=0
   for name in $names; do
     id=$(id_of "$name")
-    if [ -f "$dest/$id.json" ]; then rm -f "$dest/$id.json"; n=$((n + 1)); [ "$action" = remove-all ] || printf 'Removed %s\n' "$id"
-    elif [ "$action" = remove ]; then printf 'Not installed: %s\n' "$id"; fi
+    known "$id" || die "unknown theme: $name"
+    found=0
+    for target in "$id" "$(earlier_id "$id")"; do
+      [ -n "$target" ] || continue
+      if [ -f "$dest/$target.json" ]; then
+        rm -f "$dest/$target.json"
+        found=1
+        n=$((n + 1))
+        [ "$action" = remove-all ] || printf 'Removed %s\n' "$target"
+      fi
+    done
+    if [ "$found" = 0 ] && [ "$action" = remove ]; then printf 'Not installed: %s\n' "$id"; fi
   done
+  if [ -f "$upgrades" ]; then
+    : > "$tmp/remaining"
+    while IFS= read -r entry; do
+      if [ -f "$dest/$entry.json" ]; then printf '%s\n' "$entry" >> "$tmp/remaining"; fi
+    done < "$upgrades"
+    if [ -s "$tmp/remaining" ]; then cp "$tmp/remaining" "$upgrades"; else rm -f "$upgrades"; fi
+  fi
   printf 'Removed %s theme(s) from %s\n' "$n" "$dest"
   exit 0
 fi
@@ -103,7 +170,8 @@ fi
 # ---- which themes --------------------------------------------------------------------------------------------------
 want=""
 if [ "$action" = update ]; then
-  for f in "$dest"/somnus-*.json; do [ -e "$f" ] || continue; id=$(basename "$f" .json); if known "$id"; then want="$want $id"; fi; done
+  want=$(cut -f1 "$prior" | tr '\n' ' ')
+  for f in "$dest"/t3-*.json; do [ -e "$f" ] || continue; id=$(id_of "$(basename "$f" .json)"); if known "$id"; then want="$want $id"; fi; done
   [ -n "$want" ] || { printf 'No themes from this repository are installed in %s\n' "$dest"; exit 0; }
 else
   for group in $groups; do
@@ -114,15 +182,22 @@ else
   if [ -z "$names" ] && [ -z "$groups" ]; then names="$STARTER"; fi
   for name in $names; do
     id=$(id_of "$name")
-    known "$id" || die "no theme called \"$name\". See them all with --list, or at https://github.com/$REPO#the-themes"
+    known "$id" || die "no theme called \"$name\". See them all with --list, or at https://mako-code.github.io/t3code-themes/studio/"
     want="$want $id"
   done
 fi
 
 # ---- room for them? T3 Code reads only the first $LIMIT files ------------------------------------------------------------
 mkdir -p "$dest"
+unique=""; targets=""
+for id in $want; do
+  case " $unique " in *" $id "*) continue ;; esac
+  unique="$unique $id"
+  targets="$targets $(installed_id "$id")"
+done
+want=$unique
 others=0; new=0
-for f in "$dest"/*.json; do [ -e "$f" ] || continue; case " $want " in *" $(basename "$f" .json) "*) ;; *) others=$((others + 1)) ;; esac; done
+for f in "$dest"/*.json; do [ -e "$f" ] || continue; case " $targets " in *" $(basename "$f" .json) "*) ;; *) others=$((others + 1)) ;; esac; done
 for id in $want; do new=$((new + 1)); done
 if [ $((others + new)) -gt "$LIMIT" ]; then
   printf 'T3 Code reads at most %s theme files and ignores the rest.\n' "$LIMIT" >&2
@@ -137,12 +212,19 @@ for id in $want; do
   part="$dest/.$id.part$$"
   fetch "themes/$id.json" "$part" 2>/dev/null || { rm -f "$part"; die "could not fetch $id"; }
   grep -q '"colors"' "$part" || { rm -f "$part"; die "$id did not arrive as a theme file; nothing was installed for it"; }
+  target=$(installed_id "$id")
+  if [ "$target" != "$id" ]; then
+    if [ ! -f "$upgrades" ] || ! grep -Fqx -e "$target" "$upgrades"; then
+      printf '%s\n' "$target" >> "$upgrades"
+    fi
+    id=$target
+  fi
   mv -f "$part" "$dest/$id.json"
   n=$((n + 1))
   printf 'Installed %s\n' "$id"
 done
 printf '\n%s theme(s) in %s (%s of the %s theme files T3 Code reads).\n' "$n" "$dest" "$(count)" "$LIMIT"
-first=$(printf '%s' "$want" | awk '{ print $1 }')
+first=$(printf '%s' "$targets" | awk '{ print $1 }')
 printf 'Pick one in T3 Code: Settings > Appearance, or Cmd+Option+A (Ctrl+Alt+A).\n'
 printf 'Or from a terminal:  t3 theme set %s\n' "$first"
 printf 'Make one yours:      https://mako-code.github.io/t3code-themes/\n'

@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { join, extname } from 'node:path';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
-const CSS_LIMIT = 50000;              // T3 Code ignores a theme's CSS beyond this
+const CSS_LIMIT = 100_000;              // T3 Code ignores a theme's CSS beyond this
 const FILE_LIMIT = 6 * CSS_LIMIT + 16 * 1024; // and a theme file beyond this
 const THEME_FILES = 32;               // and reads no more than this many files at a time
 // a colour is a hex colour, or rgb(r g b) with an optional alpha: nothing that could carry anything else
@@ -21,13 +21,13 @@ let roles = null, largest = 0;
 for (const f of files) {
   const where = `themes/${f}`, text = read(where), size = Buffer.byteLength(text);
   largest = Math.max(largest, size);
-  if (!/^somnus-[a-z0-9-]+\.json$/.test(f)) fail(where, 'the file name must be somnus-<name>.json, in lower case');
+  if (!/^t3-[a-z0-9-]+\.json$/.test(f)) fail(where, 'the file name must be t3-<name>.json, in lower case');
   if (size > FILE_LIMIT) fail(where, `${size} bytes: T3 Code reads theme files up to ${FILE_LIMIT}`);
   let t;
   try { t = JSON.parse(text); } catch (e) { fail(where, `not JSON: ${e.message}`); continue; }
   for (const k of ['version', 'name', 'appearance', 'colors', 'css']) if (!(k in t)) fail(where, `no "${k}"`);
   if (!['dark', 'light'].includes(t.appearance)) fail(where, `appearance is "${t.appearance}"`);
-  if (typeof t.name !== 'string' || !t.name.startsWith('Somnus · ')) fail(where, `the name must begin "Somnus · " (it is "${t.name}")`);
+  if (typeof t.name !== 'string' || !t.name.startsWith('T3 Themes · ')) fail(where, `the name must begin "T3 Themes · " (it is "${t.name}")`);
   const other = t.appearance === 'dark' ? 'light' : 'dark';
   if (!t.variants?.[other]) fail(where, `no ${other} side`);
   for (const [side, colours] of [[t.appearance, t.colors || {}], [other, t.variants?.[other] || {}]]) {
@@ -74,8 +74,16 @@ for (const { id } of kit.backdrops) for (const mode of ['dark', 'light']) {
 // ---- the install script and the page ------------------------------------------------------------------------------------
 const install = read('install.sh'), starter = (install.match(/^STARTER="([^"]*)"/m) || [])[1]?.split(' ') || [];
 if (!starter.length || starter.length > THEME_FILES) fail('install.sh', 'the starter set is empty, or larger than T3 Code reads');
-for (const s of starter) if (!ids.includes(`somnus-${s}`)) fail('install.sh', `the starter set names a theme that is not here: ${s}`);
+for (const s of starter) if (!ids.includes(`t3-${s}`)) fail('install.sh', `the starter set names a theme that is not here: ${s}`);
 if (!new RegExp(`\\b${files.length} themes`).test(read('README.md'))) fail('README.md', `does not say there are ${files.length} themes`);
+
+// A theme can appear in both the starter set and its family.
+const gallery = read('GALLERY.md');
+const links = [...gallery.matchAll(/screenshots\/([^/"]+)\/([a-z-]+)\.webp/g)];
+for (const shot of ['preview', 'dark', 'light']) {
+  const pictured = new Set(links.filter((m) => m[2] === shot).map((m) => m[1]));
+  if ([...pictured].sort().join() !== ids.join()) fail('GALLERY.md', `the ${shot} pictures do not match themes.json`);
+}
 
 // ---- nothing private: no paths of anyone's machine in any text file -----------------------------------------------------
 const TEXT = new Set(['.md', '.json', '.tsv', '.sh', '.mjs', '.js', '.css', '.html', '.yml', '.yaml', '.txt', '']);

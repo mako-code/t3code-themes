@@ -12,10 +12,15 @@ Problems with the app belong with [its own repository](https://github.com/pingdo
 
 [Open an issue](https://github.com/mako-code/t3code-themes/issues/new/choose) for any of these.
 
-## Pull requests
+## Submit a theme
 
-**Please do not edit the theme files.** The next build would overwrite hand edits to `themes/` and `screenshots/`.
-The generator is private. Open an issue describing what you would change and why so it can be fixed at the source.
+1. In [Studio](https://mako-code.github.io/t3code-themes/studio/), check your theme in light and dark. Try a conversation and a code review.
+2. Choose **My themes → Export project** and add the resulting file to your branch as `submissions/your-theme.t3studio`. The [Daydream project](film/kinetic/daydream.t3studio) is an example.
+3. Open a pull request with the theme name, a short description and a preview. Include only artwork you have permission to share. Check the project for private images and custom CSS before publishing it.
+
+The maintainer imports accepted projects into the collection and generates the theme files and screenshots. Leave `themes/`, `screenshots/` and the generated lists unchanged. For fixes to an existing theme, [open an issue](https://github.com/mako-code/t3code-themes/issues/new/choose) so the change can be made in the private generator.
+
+## Other pull requests
 
 Pull requests are welcome for everything written by hand:
 

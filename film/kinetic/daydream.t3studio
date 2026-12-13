@@ -1,0 +1,24 @@
+{
+  "format": "t3studio",
+  "version": 1,
+  "depth": "advanced",
+  "state": {
+    "id": "t3-apricot-jam",
+    "mode": "dark",
+    "frame": "draft",
+    "parts": {
+      "scene": "t3-mistral"
+    },
+    "own": false,
+    "options": {
+      "name": "Daydream",
+      "corners": 1,
+      "font": "serif",
+      "accent": "#f18158",
+      "accent2": "#db4796",
+      "tint": "#f18158",
+      "effects": "rim-cold-front:72:70:fba586:fdadd0:working,row-frost:100:64:::all,inlay-afterimage:169:100:::all",
+      "layers": "[{\"kind\":\"Aurora\",\"target\":\"Conversation\",\"mode\":\"both\",\"blend\":\"normal\",\"a\":\"#fdb297\",\"b\":\"#db4796\",\"x\":22,\"y\":24,\"angle\":140,\"opacity\":34,\"size\":82}]"
+    }
+  }
+}
