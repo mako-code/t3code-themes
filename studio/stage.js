@@ -1,4 +1,4 @@
-/*! The Studio · Copyright (c) 2026 mako (https://github.com/mako-code) · PolyForm Noncommercial 1.0.0 (studio/LICENSE.md) */
+/*! T3 Theme Studio · Copyright (c) 2026 mako (https://github.com/mako-code) · SPDX-License-Identifier: MIT */
 // The stand-in window the Studio previews themes in: a small mock of T3 Code's screen with the same hooks
 // (data attributes, slots) the themes style, and made-up content. It is not T3 Code itself, so small details differ.
 // Generated together with the themes; edit the Studio around it, not this file.

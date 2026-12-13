@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/*! The Studio · Copyright (c) 2026 mako (https://github.com/mako-code) · PolyForm Noncommercial 1.0.0 (studio/LICENSE.md) · themes made with it are yours */
+/*! T3 Theme Studio · Copyright (c) 2026 mako (https://github.com/mako-code) · SPDX-License-Identifier: MIT */
 // Make any theme in this collection your own: recolour it, turn its glow, backdrop and motion up or down,
 // change its corners, add CSS of your own. One file, no dependencies. The Studio's page runs this same
 // code in the browser; in a terminal:
