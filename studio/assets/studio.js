@@ -1,5 +1,84 @@
 /*! T3 Theme Studio · Copyright (c) 2026 mako (https://github.com/mako-code) · SPDX-License-Identifier: MIT */
-import{TARGET_VIEWS as $e,EFFECTS as Fe,EFFECT_SLOTS as re,readEffects as Be,writeEffects as it,effectCSS as ma,defaultEffects as fa,CSS_LIMIT as nt,BLENDS as ha,TARGETS as st,FILLS as ba,parseLayers as Ht,layerFill as rt,compose as Rt,customize as lt,describe as ga,OPTIONS as le,FONTS as va,PRESETS as Nt,customId as ct,mixId as ya,command as xa,changed as dt,roles as O,contrast as ut,parseColor as Ce}from"../customize.mjs?v=92f988397630";import{FRAMES as ce,paint as wa,stageDocument as ka}from"../stage.js?v=92f988397630";const a=e=>document.querySelector(e),N=e=>[...document.querySelectorAll(e)],S=e=>String(e).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll('"',"&quot;"),Sa={search:"M20 20L15 15M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0",heart:"M12 21L3 12C-3 3 8-1 12 7C16-1 27 3 21 12Z",undo:"M8 4L3 9 8 14M3 9H15a5 5 0 0 1 0 10h-4",redo:"M16 4L21 9 16 14M21 9H9a5 5 0 0 0 0 10h4",share:"M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2",download:"M12 3V16M7 11L12 16 17 11M4 16V21H20V16",sun:"M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6 6M18 18L19 19M5 19L6 18M18 6L19 5",moon:"M20.5 14A9 9 0 0 1 10 3 9.2 9.2 0 1 0 20.5 14Z",left:"M15 5L8 12 15 19",right:"M9 5L16 12 9 19",close:"M5 5L19 19M5 19L19 5",compare:"M3 5H21V19H3ZM12 2V22M7 9V15",expand:"M4 10V4H10M14 4H20V10M20 14V20H14M10 20H4V14",shuffle:"M3 6H5C12 6 12 18 18 18H21M18 15L21 18 18 21M3 18H5Q8 18 10 14M14 9Q16 6 18 6H21M18 3L21 6 18 9",edit:"M3 7H8M13 7H21M3 17H13M18 17H21M13 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M18 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0",library:"M4 4H8V20H4ZM12 4V20M15 5L20 20",help:"M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 5 2Q12 12 12 14M12 17v.1"},$=e=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${Sa[e]}"/></svg>`,x=(e,t,o=e,n="")=>`<button id="${e}" title="${t}" aria-label="${t}">${$(o)}${n?"<span>"+n+"</span>":""}</button>`,h=(e,t,o)=>`<option value="${S(e)}" ${o===e?"selected":""}>${S(t)}</option>`,$a='<svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><g transform="rotate(90 9 31)"><rect x="2" y="2" width="14" height="36" rx="3.5" fill="#42698c"/><path d="M2 5.5Q2 2 5.5 2h7Q16 2 16 5.5V14H2Z" fill="#81b6cb"/></g><g transform="rotate(45 9 31)"><rect x="2" y="2" width="14" height="36" rx="3.5" fill="#dd943e"/><path d="M2 5.5Q2 2 5.5 2h7Q16 2 16 5.5V14H2Z" fill="#ffca71"/></g><g transform="rotate(0 9 31)"><rect x="2" y="2" width="14" height="36" rx="3.5" fill="#be492d"/><path d="M2 5.5Q2 2 5.5 2h7Q16 2 16 5.5V14H2Z" fill="#f77752"/></g><circle cx="9" cy="31" r="2.35" fill="#fff5df"/></svg>';for(const e of Object.values(ce))e.html=e.html.replace("<b>",'<span data-slot="project-monogram" style="background:var(--accentSurface);color:var(--accentSurfaceForeground);border-radius:5px;font:600 11px/21px system-ui;min-width:21px;text-align:center">W</span><b>');ce.controls={label:"Controls",html:`<style>
+import {
+  TARGET_VIEWS as targetsByView,
+  EFFECTS,
+  EFFECT_SLOTS,
+  readEffects,
+  writeEffects,
+  effectCSS,
+  defaultEffects,
+  CSS_LIMIT,
+  BLENDS,
+  TARGETS,
+  FILLS,
+  parseLayers,
+  layerFill,
+  compose,
+  customize,
+  describe,
+  OPTIONS,
+  FONTS,
+  PRESETS,
+  customId,
+  mixId,
+  command,
+  changed,
+  roles,
+  contrast,
+  parseColor,
+  toHex,
+} from '../customize.mjs?v=c0e51964fa33'
+import { FRAMES, paint, stageDocument } from '../stage.js?v=c0e51964fa33'
+const $ = (s) => document.querySelector(s),
+  all = (s) => [...document.querySelectorAll(s)]
+const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
+const paths = {
+  grid: 'M4 4H10V10H4ZM14 4H20V10H14ZM4 14H10V20H4ZM14 14H20V20H14Z',
+  list: 'M3 5H5V7H3ZM3 11H5V13H3ZM3 17H5V19H3ZM9 6H21M9 12H21M9 18H21',
+  up: 'M6 14L12 8L18 14',
+  down: 'M6 10L12 16L18 10',
+  folder: 'M3 6Q3 4 5 4H10L13 7H19Q21 7 21 9V18Q21 20 19 20H5Q3 20 3 18ZM3 10H21',
+  plus: 'M12 5V19M5 12H19',
+  layers: 'M3 8L12 3L21 8L12 13ZM3 12L12 17L21 12M3 16L12 21L21 16',
+  save: 'M6 4Q6 3 7 3H17Q18 3 18 4V21L12 17L6 21Z',
+  reset: 'M4 4V10H10M4 10A8.3 8.3 0 1 1 5 17',
+  check: 'M4 13L9 18L20 6',
+  target:
+    'M12 2V6M12 18V22M2 12H6M18 12H22M20 12A8 8 0 1 1 4 12A8 8 0 1 1 20 12M14 12A2 2 0 1 1 10 12A2 2 0 1 1 14 12',
+
+  search: 'M20 20L15 15M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0',
+  heart: 'M12 21L3 12C-3 3 8-1 12 7C16-1 27 3 21 12Z',
+  undo: 'M8 4L3 9 8 14M3 9H15a5 5 0 0 1 0 10h-4',
+  redo: 'M16 4L21 9 16 14M21 9H9a5 5 0 0 0 0 10h4',
+  share: 'M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2',
+  download: 'M12 3V16M7 11L12 16 17 11M4 16V21H20V16',
+  sun: 'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6 6M18 18L19 19M5 19L6 18M18 6L19 5',
+  moon: 'M20.5 14A9 9 0 0 1 10 3 9.2 9.2 0 1 0 20.5 14Z',
+  left: 'M15 5L8 12 15 19',
+  right: 'M9 5L16 12 9 19',
+  close: 'M5 5L19 19M5 19L19 5',
+  compare: 'M3 5H21V19H3ZM12 2V22M7 9V15',
+  expand: 'M4 10V4H10M14 4H20V10M20 14V20H14M10 20H4V14',
+  shuffle: 'M3 6H5C12 6 12 18 18 18H21M18 15L21 18 18 21M3 18H5Q8 18 10 14M14 9Q16 6 18 6H21M18 3L21 6 18 9',
+  edit: 'M3 7H8M13 7H21M3 17H13M18 17H21M13 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0M18 17a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0',
+  library: 'M4 4H8V20H4ZM12 4V20M15 5L20 20',
+  help: 'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 5 2Q12 12 12 14M12 17v.1',
+}
+const icon = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[k]}"/></svg>`
+const btn = (id, label, k = id, txt = '') =>
+  `<button id="${id}" title="${label}" aria-label="${label}">${icon(k)}${txt ? '<span>' + txt + '</span>' : ''}</button>`
+const opt = (v, s, sel) => `<option value="${esc(v)}" ${sel === v ? 'selected' : ''}>${esc(s)}</option>`
+const logo = `<svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><g transform="rotate(90 9 31)"><rect x="2" y="2" width="14" height="36" rx="3.5" fill="#42698c"/><path d="M2 5.5Q2 2 5.5 2h7Q16 2 16 5.5V14H2Z" fill="#81b6cb"/></g><g transform="rotate(45 9 31)"><rect x="2" y="2" width="14" height="36" rx="3.5" fill="#dd943e"/><path d="M2 5.5Q2 2 5.5 2h7Q16 2 16 5.5V14H2Z" fill="#ffca71"/></g><g transform="rotate(0 9 31)"><rect x="2" y="2" width="14" height="36" rx="3.5" fill="#be492d"/><path d="M2 5.5Q2 2 5.5 2h7Q16 2 16 5.5V14H2Z" fill="#f77752"/></g><circle cx="9" cy="31" r="2.35" fill="#fff5df"/></svg>`
+// A settings fixture for selectors that are not present in the conversation.
+for (const f of Object.values(FRAMES)) {
+  f.html = f.html.replace(
+    '<b>',
+    '<span data-slot="project-monogram" style="background:var(--accentSurface);color:var(--accentSurfaceForeground);border-radius:5px;font:600 11px/21px system-ui;min-width:21px;text-align:center">W</span><b>',
+  )
+}
+FRAMES.controls = {
+  label: 'Controls',
+  html: `<style>
 body{background:var(--canvas);color:var(--text);font:16px/1.5 system-ui}
 .showroom{display:grid;grid-template-columns:1.55fr 1fr;width:min(910px,94vw);margin:0 auto;height:100vh;gap:26px;align-content:center}
 .showroom section{display:grid;align-content:center;gap:23px}
@@ -15,107 +94,2671 @@ body{background:var(--canvas);color:var(--text);font:16px/1.5 system-ui}
 .showroom [data-slot=scroll-area-scrollbar]{position:absolute;inset:30px 6px 30px auto;width:7px;background:var(--surface)}
 .showroom [data-slot=scroll-area-thumb]{height:38%;background:var(--border)}
 </style><main class="showroom" data-settings-page-scroll>
-<section><article data-slot="dialog-popup"><h2>Appearance</h2><label>Theme <button data-slot="select-trigger">Custom \u2304</button></label>
+<section><article data-slot="dialog-popup"><h2>Appearance</h2><label>Theme <button data-slot="select-trigger">Custom ⌄</button></label>
 <label>Name <input data-slot="input" value="My theme"></label><label>Follow system <button data-slot="switch"><span data-slot="switch-thumb"></span></button></label>
 <p><small>Light and dark</small><button data-slot="button">Save changes</button></p><div data-slot="scroll-area-scrollbar"><div data-slot="scroll-area-thumb"></div></div></article></section>
-<section><article data-slot="menu-popup"><b>Workspace</b><p>New thread <small>\u2318 N</small></p><p>Search <small>\u2318 K</small></p><p>Settings <small>\u2318 ,</small></p></article>
-<article data-slot="popover-popup">Theme saved<br><small>Available in Appearance</small></article><div data-slot="tooltip-popup">Show shortcuts</div></section></main>`},a("#root").innerHTML=`<header><div class="brand">${$a}T3 Theme Studio</div><div class="tools">${x("undo","Undo")+x("redo","Redo")}<i></i>${x("help","Shortcuts and help")+x("share","Copy link")+x("download","Get theme","download","Get theme")}</div></header>
-<div id="space"><aside id="collection"><h2>Library <small id="count"></small>${x("closeLib","Close library","close")}</h2>
-<label class="search">${$("search")}<input type="search" placeholder="Search themes" aria-label="Search themes" id="query"><kbd>/</kbd></label>
-<div class="seg" id="filters">${["All","New","Code","Saved"].map(e=>"<button>"+e+"</button>").join("")}</div>
-<select id="family" aria-label="Filter by family"></select><div id="rows"></div></aside>
-<main><div class="mobile">${x("library","Library","library","Library")+x("edit","Edit","edit","Edit")}</div>
-<section id="title"><div><h1></h1></div><div class="tools">${x("heart","Save theme")+x("shuffle","Random theme")}</div></section>
+<section><article data-slot="menu-popup"><b>Workspace</b><p>New thread <small>⌘ N</small></p><p>Search <small>⌘ K</small></p><p>Settings <small>⌘ ,</small></p></article>
+<article data-slot="popover-popup">Theme saved<br><small>Available in Appearance</small></article><div data-slot="tooltip-popup">Show shortcuts</div></section></main>`,
+}
+
+$('#root').innerHTML =
+  `<header><div class="brand">${logo}<span>T3 Theme Studio</span><strong id="activeTitle"></strong></div><div class="tools">${btn('undo', 'Undo') + btn('redo', 'Redo')}<i></i>${btn('help', 'Shortcuts and help') + btn('share', 'Copy link') + btn('keep', 'Save project', 'save', 'Save') + btn('download', 'Get theme', 'download', 'Get theme')}</div></header>
+<div id="space"><aside id="collection"><h2>Library <small id="count" aria-live="polite"></small>${btn('locate', 'Show current theme', 'target') + btn('layout', 'Show grid', 'grid') + btn('closeLib', 'Close library', 'close')}</h2>
+<label class="search">${icon('search')}<input type="search" placeholder="Search themes" aria-label="Search themes" id="query"><kbd>/</kbd></label>
+<div class="libraryTools"><select id="family" aria-label="Filter by family"></select>
+<div id="filters" role="group" aria-label="Filter themes">${['All', 'New', 'Code', 'Favourites'].map((x) => '<button data-filter="' + x + '" aria-label="' + x + '" title="' + x + '">' + (x === 'Favourites' ? icon('heart') : x) + '</button>').join('')}</div></div><div id="rows"></div></aside>
+<main><div class="mobile">${btn('library', 'Library', 'library', 'Library') + btn('edit', 'Edit', 'edit', 'Edit')}</div>
+<section id="title"><div><h1></h1><button id="tones" aria-label="View and copy palette" title="View and copy palette"></button></div><div class="tools">${btn('heart', 'Favourite base theme') + btn('shuffle', 'Random theme')}</div></section>
 <p id="about"></p>
 <div id="stage"><div id="screen"><div id="after"></div><div id="before"></div><input id="divider" aria-label="Compare original on left with edit on right" type="range" min="0" max="100" value="50"><b id="orig">Original</b><b id="mine">Yours</b></div></div>
-<div class="bar"><select id="frame" aria-label="Preview content">${["draft","working","resting","program","controls"].map(e=>h(e,ce[e].label)).join("")}</select><div class="seg">${x("dark","Dark","moon")+x("light","Light","sun")}</div><div class="tools">${x("compare","Compare with original","compare","Compare")+x("expand","Focus preview")}</div></div>
-<section id="paletteBar"><h2>Generated palette <small id="legible"></small></h2><div id="colourLine"></div><button id="tune">Advanced controls ${$("right")}</button></section><section id="related"><h2><span id="near"></span><small id="pos"></small>${x("left","Previous theme")+x("right","Next theme")}</h2><div id="strip"></div></section></main>
-<aside id="panel"><h2>Inspector <button id="reset">Reset</button>${x("closePanel","Close inspector","close")}</h2>
+<div class="bar"><select id="frame" aria-label="Preview content">${['draft', 'working', 'resting', 'program', 'controls'].map((k) => opt(k, FRAMES[k].label)).join('')}</select><div class="seg">${btn('dark', 'Dark', 'moon') + btn('light', 'Light', 'sun')}</div><div class="tools">${btn('compare', 'Compare with original', 'compare', 'Compare') + btn('expand', 'Focus preview')}</div></div>
+<section id="paletteBar"><h2>Generated palette <small id="legible"></small></h2><div id="colourLine"></div><button id="tune">Advanced controls ${icon('right')}</button></section><section id="related"><h2><span id="near"></span><small id="pos"></small><button id="allThemes"><span></span>${icon('right')}</button>${btn('left', 'Previous theme') + btn('right', 'Next theme')}</h2><div id="strip"></div></section></main>
+<aside id="panel"><h2>Customize <button id="reset">${icon('reset')}Reset</button>${btn('closePanel', 'Close editor', 'close')}</h2>
 <div class="seg" id="tabs"><button>Design</button><button>Colour</button><button>Layers</button><button>Type</button><button>Motion</button><button>CSS</button></div><div id="controls"></div><div id="stats"></div></aside></div>
-<dialog><div class="tools">${x("close","Close")}</div><div id="dialogBody"></div></dialog><div role="status" id="toast"></div>`;const Ca=new URL(import.meta.url).search,pt=async e=>{const t=await fetch(e+Ca);if(!t.ok)throw Error("Could not load "+e);return t.json()},[De,Me]=await Promise.all([pt("../themes.json"),pt("parts.json")]).catch(e=>{throw a("main").textContent="The library could not load. Check your connection and reload.",e}),K=Object.fromEntries(De.map(e=>[e.id,e])),J=Object.fromEntries(Me.palettes.map(e=>[e.id,e])),mt=new Set("Alloy Lucent Dialogue Keystroke Margin Duplex Optical Stillwater Drafting Diagnostics".split(" ")),de=new Set("Workbench Nightshift Daybook Console Review Reading Unison Clarity Lowlight Manuscript Switchboard Changeset Monotype Sunroom Beacon Mineral".split(" "));for(const e of mt)de.add(e);const Ma=mt,A=e=>J[e].name,Ft=e=>e.slice(3),ft=e=>[e,"t3-"+e,e?.replace(/^[^-]+-/,"t3-")].find(t=>Object.hasOwn(K,t))||null,Ie=new Map;function Ve(e){return Ie.has(e)||Ie.set(e,pt("../"+K[e].file).catch(t=>{throw Ie.delete(e),t})),Ie.get(e)}let ht=new URLSearchParams(location.hash.split("?")[1]).has("mode"),ue="All",D="Design",pe=[],I=[],s,E,b,bt,me=0,Bt,_=[],Le=[],T="",j=!1;try{I=JSON.parse(localStorage.t3ThemesSaved||"[]").filter(e=>K[e])}catch{}const P=e=>{clearTimeout(Bt),a("#toast").textContent=e,Bt=setTimeout(()=>a("#toast").textContent="",2900)},z=["scene","form","feel"];function La(){const[e,t]=location.hash.slice(1).split("?"),o=ft(e)||"t3-alpenglow",n=new URLSearchParams(t),i={},r={};for(let[l,c]of n){if(z.includes(l)&&ft(c)&&(r[l]=ft(c)),l==="effects"){try{Be(c),i.effects=c}catch{}continue}if(l==="layers"){try{const u=Jt(Ht(c));u!=="[]"&&(i.layers=u)}catch{}continue}const d=Object.hasOwn(le,l)&&le[l];d&&l!=="css"&&(d.kind!=="color"||/^#[0-9a-f]{6}$/i.test(c))&&(i[l]=d.kind==="boolean"?c!=="false"&&c!=="0":d.kind==="number"?Math.max(d.min,Math.min(d.max,+c||0)):c)}return{id:o,parts:r,options:i,own:n.get("own")==="1",mode:["dark","light"].includes(n.get("mode"))?n.get("mode"):J[o].appearance,frame:Object.hasOwn(ce,n.get("frame"))?n.get("frame"):de.has(J[o].group)?"program":"draft"}}function ja(){const{id:e,parts:t,own:o,mode:n,frame:i,options:r}=s,l=new URLSearchParams({mode:n,frame:i});for(let c of z)t[c]&&l.set(c,Ft(t[c]));g&&l.set("create","1"),k&&l.set("presets","1"),V==="advanced"?l.set("advanced","1"):l.set("simple","1"),o&&l.set("own","1");for(let[c,d]of Object.entries(dt(r)))if(c==="layers"){const u=Jt(te());u!=="[]"&&l.set(c,u)}else c!=="css"&&l.set(c,d);return"#"+Ft(e)+"?"+l}function w(e=""){(!e||e!==T)&&(_.push(structuredClone(s)),_.length>80&&_.shift()),T=e,Le=[]}function Dt(e,t){e.length&&(T="",t.push(s),s=e.pop(),M())}const m=(e,t)=>e.setAttribute("aria-pressed",String(t)),gt=(e,t)=>J[e][t].map(o=>`<i style="background:${o}"></i>`).join(""),vt=new IntersectionObserver(e=>{for(const{target:t,isIntersecting:o}of e)o&&t.isConnected&&(t.src=t.dataset.thumb,vt.unobserve(t))},{rootMargin:"120px"});function ee(e=!1){const t=a("#query").value.toLowerCase().trim().split(/\s+/),o=a("#family").value,n=De.filter(c=>(ue==="All"||(ue==="Code"?de.has(c.group):ue==="New"?Ma.has(c.group):I.includes(c.id)))&&t.every(d=>(c.id+" "+c.name+" "+c.group+" "+c.about+(mt.has(c.group)?" professional developer":"")).toLowerCase().includes(d))),i=[...new Set(n.map(c=>c.group))].sort();if(a("#family").innerHTML=h("","All families")+i.map(c=>h(c,c,o)).join(""),pe=n.filter(c=>!a("#family").value||c.group===a("#family").value),a("#count").textContent=pe.length,N("#filters button").forEach(c=>m(c,c.textContent===ue)),vt.disconnect(),C.matches&&(document.body.dataset.panel!=="library"||g)){It();return}const r=(c,d)=>C.matches?`<img alt="" data-thumb="../screenshots/${c}/${de.has(d)||["Quiet","Plain"].includes(d)?s.mode:"new-thread"}.webp">`:`<span class="sample">${gt(c,s.mode)}</span>`;a("#rows").innerHTML=pe.map(({id:c,group:d})=>`<button data-theme="${c}" aria-pressed="${c===s.id}">${r(c,d)}<span>${A(c)}<small>${d}</small></span>${I.includes(c)?$("heart"):""}</button>`).join("")||"<p>"+(ue==="Saved"&&!I.length?"Use the heart beside a theme to save it here.":"No matches. Try a different family or search.")+"</p>";for(const c of N("#rows [data-thumb]"))vt.observe(c);const l=a("#rows [aria-pressed=true]");e&&l&&(a("#rows").scrollTop=l.offsetTop-a("#rows").clientHeight/3),It()}function It(){const e=J[s.id].group,t=De.filter(i=>i.group===e),o=t.findIndex(i=>i.id===s.id);a("#near").textContent=e,a("#pos").textContent=o+1+" / "+t.length,a("#strip").innerHTML=t.map(({id:i})=>`<button data-theme="${i}" aria-pressed="${i===s.id}"><img alt="" src="../screenshots/${i}/${de.has(e)||["Plain","Quiet"].includes(e)?s.mode:"new-thread"}.webp"><span>${A(i)}</span></button>`).join("");const n=a("#strip [aria-pressed=true]");a("#strip").scrollLeft=n.offsetLeft-a("#strip").clientWidth/2+n.offsetWidth/2}const U=a("dialog"),C=matchMedia("(max-width:800px), (max-width:1000px) and (max-height:500px)");function F(){delete document.body.dataset.panel,Ne(!1),m(a("#library"),!1),m(a("#edit"),!1)}function qe(e){const t=C.matches&&document.body.dataset.panel===e;k&&C.matches&&se(!1),F(),!t&&(document.body.dataset.panel=e,m(a("#library"),e==="library"),m(a("#edit"),e==="edit"),e==="library"&&(g?$t():ee(!0)))}function Je(e){F(),e!==s.id&&(w(),s.id=e,s.options.name&&(s.options={}),ht||(s.mode=J[e].appearance),s.parts={},s.own=!1,s.frame=de.has(J[e].group)?"program":s.frame==="program"?"draft":s.frame,M())}function ze(e){if(g){const o=G.indexOf(s.parts.scene);ea(G[(o+e+G.length)%G.length]);return}const t=De.filter(o=>o.group===J[s.id].group);Je(t[(t.findIndex(o=>o.id===s.id)+e+t.length)%t.length].id)}function Ue(){const e=a("#screen"),t=e.clientWidth,o=e.clientHeight;if(!t||!o||!s)return;const n=C.matches&&s.frame!=="controls"?Math.min(1,t/428,Math.max(t/800,o/(s.frame==="draft"?440:565))):Math.min(1.42,t/(t<490?580:1100),o/(s.frame==="program"?746:680));for(let i of N("iframe"))Object.assign(i.style,{width:Math.ceil(t/n)+"px",height:Math.ceil(o/n)+"px",transform:"scale("+n+")"})}new ResizeObserver(Ue).observe(a("#screen"));function yt(e,t){oo(e);let o=a(e+" iframe");if(!o||o.dataset.key!==s.frame){o=document.createElement("iframe"),o.title="T3 Code preview",o.tabIndex=-1,o.dataset.key=s.frame,o.setAttribute("sandbox","allow-same-origin"),a(e).replaceChildren(o);const i=o.contentDocument;i.open(),i.write(ka(s.frame).replace("<head>",`<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; font-src data:">`)),i.close()}const n=k&&e==="#after"&&we().some(i=>i.trigger==="focus"&&i.id===R);wa(o.contentDocument,n?{...t,css:t.css.replaceAll(':root:has([data-slot="composer-host"]:focus-within) ',":root ")}:t,s.mode),Ue()}function H(){try{b=lt(E,s.options),yt("#after",b),a("#screen").classList.contains("compare")&&yt("#before",bt);const e=O(b)[s.mode];ao(e);const t=(o,n)=>ut(Ce(e[o]),Ce(e[n])).toFixed(1);a("#stats").innerHTML=[["Text","text","canvas"],["Code","codeForeground","codeBackground"],["Terminal","terminalForeground","terminalBackground"]].map(([o,n,i])=>`<span>${o}<strong class="${t(n,i)<4.5?"low":""}">${t(n,i)}:1</strong></span>`).join(""),Qe(),Ya(),a("#budget")&&(a("#budget").textContent=b.css.length.toLocaleString()+" / "+nt.toLocaleString()+" CSS characters",a("#sizeMeter").value=b.css.length),a("#viewFile")&&(a("#viewFile").disabled=!1),history.replaceState(null,"",ja()),j=!0}catch(e){j=!1,a("#stats").textContent=e.message,a("#viewFile")&&(a("#viewFile").disabled=!0),a("#budget")&&(a("#budget").textContent=e.message)}a("#keep").disabled=a("#download").disabled=a("#share").disabled=!j,a("#undo").disabled=!_.length,a("#redo").disabled=!Le.length,sa(!a("#mixSlot").childElementCount)}async function M(){const e=++me,{id:t,parts:o,own:n}=s;j=!1,a("#keep").disabled=a("#download").disabled=a("#share").disabled=!0,a("#maker").inert=a("#controls").inert=!0;try{const[i,...r]=await Promise.all([Ve(t),...z.map(c=>o[c]?Ve(o[c]):null)]);if(e!==me)return;bt=i,E=Rt(i,Object.fromEntries(z.map((c,d)=>[c,r[d]||void 0])),{own:n});const l=K[t];a("h1").textContent=s.options.name||A(t),a("#about").textContent=s.parts.scene?A(t)+" colours with the "+A(s.parts.scene)+" backdrop. "+K[s.parts.scene].about:l.about,document.title=(s.options.name||A(t))+" \xB7 T3 Theme Studio",m(a("#heart"),I.includes(t)),a("#frame").value=s.frame;for(let c of["dark","light"])m(a("#"+c),s.mode===c);ee(!0),be(),et(),H(),Te(),document.documentElement.dataset.ready=t}catch(i){e===me&&(a("#stats").textContent=i.message,P(i.message))}finally{e===me&&(a("#maker").inert=a("#controls").inert=!1)}}const Ta={Design:[["Surfaces","corners glass glaze outline pills"],["Geometry","cardCorners controlCorners buttonCorners shadows lines"],["Components","composerCorners rowCorners messageWidth messagePad"]],Colour:[["Palette","accent accent2 tint hue saturation"],["Lighting","wash glow trail"],["Linked overrides","colors"]],Type:[["Typefaces","font readingFont headingFont codeFont"],["Reading","textSize leading tracking weight"],["Code","codeSize ligatures"]],Motion:[["Backdrop","motion backdrop speed emblem"],["Interface","pace bounce"]]};function Vt(e,t){const o=le[e],n=s.options[e]??t[e]??o.default??o.min,i='data-option="'+e+'" title="'+S(o.help)+'"',r="<span>"+o.label+"</span>";let l;return o.kind==="number"?l=`<output>${n}${o.unit}</output><input type="range" ${i} min="${o.min}" max="${o.max}" step="${o.step}" value="${n}">`:o.kind==="boolean"?l=`<input type="checkbox" ${i} ${n?"checked":""}>`:o.kind==="color"?l=`<code>${n}</code><input type="color" ${i} value="${n}">`:o.kind==="font"?l=`<input list="fonts" ${i} placeholder="Default" value="${S(n||"")}">`:l=`<textarea ${i} placeholder="${e==="css"?".chat-markdown { \u2026 }":"dark.canvas=#111318"}">${S(n||"")}</textarea>`,`<div class="setting"><label class="field ${o.kind}">${r}${l}</label><button data-unset="${e}" title="Reset ${o.label}" aria-label="Reset ${o.label}" ${Object.hasOwn(s.options,e)?"":"disabled"}>\u21BA</button></div>`}const je={scene:Me.backdrops,form:Me.shapes,feel:Me.feels};let V="advanced",L=0,Ge="",fe="All",he=!1;const Oa=["All","Interface","Sidebar","Messages","Code","Terminal","Feedback","Edited"],Aa=e=>/^sidebar/.test(e)?"Sidebar":/^terminal/.test(e)?"Terminal":/^message/.test(e)?"Messages":/^(code|search)/.test(e)?"Code":/^(error|warning|update)/.test(e)?"Feedback":"Interface",We=e=>e.replace(/^./,t=>t.toUpperCase()).replace(/[A-Z]/g,t=>" "+t.toLowerCase()).trim().replace(/^./,t=>t.toUpperCase()),xt=()=>new Map((s.options.tokens||"").split(",").filter(Boolean).map(e=>e.split("=")));function qt(e,t){const o=xt();w(t?"role"+s.mode+e:"");for(const n of he?["dark","light"]:[s.mode]){const i=n+"."+e;t?o.set(i,t):o.delete(i)}o.size?s.options.tokens=Array.from(o,([n,i])=>n+"="+i).join(","):delete s.options.tokens,H()}function Ea(){return`<section class="inks"><h3>Individual colours</h3>
- <div class="tokens-top"><input type="search" id="findRole" placeholder="Find a colour" aria-label="Find a colour role" value="${S(Ge)}">
- <select id="group" aria-label="Colour group">${Oa.map(e=>h(e,e,fe)).join("")}</select></div>
- <label class="field boolean">Apply edits to both modes<input type="checkbox" id="both" ${he?"checked":""}></label>
- <small id="rolesNote"></small><div id="roleList"></div></section>`}function Te(){if(!a("#roleList")||!b)return;const e=O(b)[s.mode],t=xt(),o=Ge.toLowerCase().replaceAll(" ",""),n=Object.keys(e).filter(i=>(fe==="All"||fe===Aa(i)||fe==="Edited"&&t.has(s.mode+"."+i))&&i.toLowerCase().includes(o));a("#roleList").innerHTML=n.map(i=>{const r=We(i);return`<div class="ink" data-role="${i}"><input type="color" aria-label="Pick ${r}"><label title="${i}">${r}<input aria-label="${r} hex" maxlength="9" spellcheck="false"></label><button data-clear="${i}" aria-label="Reset ${r}" title="Reset ${r}">\u21BA</button></div>`}).join("")||"<p>No matching colours.</p>",Qe()}function Qe(){if(!a("#roleList")||!b)return;const e=O(b)[s.mode],t=xt();a("#rolesNote").textContent=Object.keys(e).length+" roles \xB7 "+(he?"Both appearances":We(s.mode)+" mode")+" \xB7 Hex or hex with alpha";for(const o of N(".ink")){const n=o.dataset.role,i=e[n],[r,l]=o.querySelectorAll("input");r.value=i.slice(0,7),document.activeElement!==l&&(l.value=i),o.querySelector("button").disabled=!t.has(s.mode+"."+n)&&!(he&&t.has((s.mode==="dark"?"light":"dark")+"."+n))}}function Pa(e){if(e.id==="findRole")return Ge=e.value,Te(),!0;if(e.id==="group")return fe=e.value,Te(),!0;if(e.id==="both")return he=e.checked,T="",Qe(),!0;const t=e.closest(".ink");if(!t)return!1;const o=t.dataset.role;let n=e.value;e.type==="color"&&(n+=O(b)[s.mode][o].slice(7)),n.startsWith("#")||(n="#"+n);const i=/^#[\da-f]{6}([\da-f]{2})?$/i.test(n);return e.setAttribute("aria-invalid",String(!i)),i&&qt(o,n),!0}function Ha(){return`<div class="duet">${["dark","light"].map(e=>`<button data-variant="${e}" aria-pressed="${s.mode===e}">${$(e==="dark"?"moon":"sun")}${We(e)}</button>`).join("")}</div>`}function te(){return Ht(s.options.layers)}const Jt=e=>JSON.stringify(e.filter(t=>t.kind!=="Image"));function Ze(e,t=""){w(t),e.length?s.options.layers=JSON.stringify(e):delete s.options.layers,L=Math.max(0,Math.min(L,e.length-1)),t||be(),H()}function zt(e,t){const o=O(b||E)[s.mode],n={kind:e,target:"Conversation",mode:"both",blend:"normal",a:o.accent.slice(0,7),b:s.options.accent2||Xe(o.accent.slice(0,7),96),x:22,y:24,angle:140,opacity:e==="Image"?100:e==="Dots"||e==="Grid"?14:34,size:e==="Image"?100:e==="Dots"||e==="Grid"?24:82};t&&(n.src=t),L=0,Ze([n,...te()]),a("#controls").scrollTop=0,B(a(".layerAdjust"),0,8)}const wt=(e,t,o,n)=>`<label class="part">${t}<select data-layer="${e}">${o.map(i=>h(i,We(i),n)).join("")}</select></label>`;function Ra(){const e=te();L=Math.max(0,Math.min(L,e.length-1));const t=e[L],o=(r,l,c,d,u)=>`<label class="field number"><span>${l}</span><output>${t[r]}${u}</output><input type="range" min="${c}" max="${d}" data-layer="${r}" data-unit="${u}" value="${t[r]}"></label>`,n=(r,l)=>`<div class="field layerPaint"><span>${l}</span><input aria-label="${l} hex value" data-hex="${r}" value="${t[r]}" maxlength="7" spellcheck="false"><input type="color" aria-label="${l}" value="${t[r]}" data-layer="${r}"></div>`,i=(r,l)=>`<button data-fill="${r}" title="Add ${r}"><i class="fill-${l}"></i>${r}</button>`;return`<div class="fills">${ba.map(i).join("")}</div><input type="file" id="picture" accept="image/png,image/jpeg,image/webp" hidden>
+<dialog><div class="tools">${btn('close', 'Close')}</div><div id="dialogBody"></div><div id="dialogStatus" role="status"></div></dialog><div role="status" id="toast"></div>`
+// The entry module and the two library indexes must agree on the theme IDs.
+const release = new URL(import.meta.url).search
+const json = async (path) => {
+  const r = await fetch(path + release)
+  if (!r.ok) throw Error('Could not load ' + path)
+  return r.json()
+}
+const [index, kit] = await Promise.all([json('../themes.json'), json('parts.json')]).catch((e) => {
+  $('main').textContent = 'The library could not load. Check your connection and reload.'
+  throw e
+})
+const byId = Object.fromEntries(index.map((x) => [x.id, x])),
+  pal = Object.fromEntries(kit.palettes.map((x) => [x.id, x]))
+const professional = new Set(
+  'Alloy Lucent Dialogue Keystroke Margin Duplex Optical Stillwater Drafting Diagnostics'.split(' '),
+)
+const dev = new Set(
+  'Workbench Nightshift Daybook Console Review Reading Unison Clarity Lowlight Manuscript Switchboard Changeset Monotype Sunroom Beacon Mineral'.split(
+    ' ',
+  ),
+)
+for (const family of professional) dev.add(family)
+const recent = professional
+const name = (id) => pal[id].name,
+  short = (id) => id.slice(3),
+  idFor = (raw) => {
+    return [raw, 't3-' + raw, raw?.replace(/^[^-]+-/, 't3-')].find((v) => Object.hasOwn(byId, v)) || null
+  }
+$('#allThemes span').textContent = 'All ' + index.length + ' themes'
+$('#collection').setAttribute('aria-label', 'Theme library')
+const cache = new Map()
+function load(id) {
+  if (!cache.has(id))
+    cache.set(
+      id,
+      json('../' + byId[id].file).catch((e) => {
+        cache.delete(id)
+        throw e
+      }),
+    )
+  return cache.get(id)
+}
+let manualMode = new URLSearchParams(location.hash.split('?')[1]).has('mode'),
+  filter = 'All',
+  tab = 'Design',
+  items = [],
+  saved = [],
+  state,
+  base,
+  out,
+  original,
+  version = 0,
+  timer,
+  past = [],
+  future = [],
+  last = '',
+  ready = false
+try {
+  saved = JSON.parse(localStorage.t3ThemesSaved || '[]').filter((x) => byId[x])
+} catch {}
+const notify = (text) => {
+  clearTimeout(timer)
+  const message = modal.open ? $('#dialogStatus') : $('#toast')
+  message.textContent = text
+  timer = setTimeout(() => (message.textContent = ''), 2900)
+}
+const keys = ['scene', 'form', 'feel']
+function read() {
+  const [slug, q] = location.hash.slice(1).split('?'),
+    id = idFor(slug) || 't3-alpenglow',
+    params = new URLSearchParams(q)
+  const options = {},
+    parts = {}
+  for (let [k, v] of params) {
+    if (keys.includes(k) && idFor(v)) parts[k] = idFor(v)
+    if (k === 'effects') {
+      try {
+        readEffects(v)
+        options.effects = v
+      } catch {}
+      continue
+    }
+    if (k === 'layers') {
+      try {
+        const clean = compact(parseLayers(v))
+        if (clean !== '[]') options.layers = clean
+      } catch {}
+      continue
+    }
+    const o = Object.hasOwn(OPTIONS, k) && OPTIONS[k]
+    if (o && k !== 'css' && (o.kind !== 'color' || /^#[0-9a-f]{6}$/i.test(v)))
+      options[k] =
+        o.kind === 'boolean'
+          ? v !== 'false' && v !== '0'
+          : o.kind === 'number'
+            ? Math.max(o.min, Math.min(o.max, +v || 0))
+            : v
+  }
+  return {
+    id,
+    parts,
+    options,
+    own: params.get('own') === '1',
+    mode: ['dark', 'light'].includes(params.get('mode')) ? params.get('mode') : pal[id].appearance,
+    frame: Object.hasOwn(FRAMES, params.get('frame'))
+      ? params.get('frame')
+      : dev.has(pal[id].group)
+        ? 'program'
+        : 'draft',
+  }
+}
+function hash() {
+  const { id, parts, own, mode, frame, options } = state,
+    q = new URLSearchParams({ mode, frame })
+  for (let k of keys) if (parts[k]) q.set(k, short(parts[k]))
+  if (making) q.set('create', '1')
+  if (mixing) q.set('presets', '1')
+  if (depth === 'advanced') q.set('advanced', '1')
+  else q.set('simple', '1')
+  if (own) q.set('own', '1')
+  for (let [k, v] of Object.entries(changed(options)))
+    if (k === 'layers') {
+      const safe = compact(stack())
+      if (safe !== '[]') q.set(k, safe)
+    } else if (k !== 'css') q.set(k, v)
+  return '#' + short(id) + '?' + q
+}
+function remember(key = '') {
+  if (!key || key !== last) {
+    past.push({ state: structuredClone(state), making, depth, tab })
+    if (past.length > 80) past.shift()
+  }
+  last = key
+  future = []
+}
+function historyMove(from, to) {
+  if (!from.length) return
+  last = ''
+  to.push({ state, making, depth, tab })
+  const previous = from.pop()
+  state = previous.state
+  if (making !== previous.making) {
+    depth = previous.depth
+    tab = previous.tab
+    mode(previous.making)
+  }
+  render()
+}
+const pressed = (el, b) => el.setAttribute('aria-pressed', String(b))
+const chips = (id, m) => pal[id][m].map((c) => `<i style="background:${c}"></i>`).join('')
+let renderedLibrary = ''
+const thumbs = new IntersectionObserver(
+  (entries) => {
+    for (const { target, isIntersecting } of entries)
+      if (isIntersecting && target.isConnected) {
+        target.src = target.dataset.thumb
+        thumbs.unobserve(target)
+      }
+  },
+  { rootMargin: '120px' },
+)
+// Show the artwork where it exists and the real conversation for code themes.
+const artFor = new Map(kit.backdrops.flatMap((scene) => scene.all.map((id) => [id, scene])))
+function thumbnail(id) {
+  const t = byId[id]
+  const view = dev.has(t.group) || ['Quiet', 'Plain'].includes(t.group) || manualMode ? state.mode : 'new-thread'
+  return '../screenshots/' + id + '/' + view + '.webp'
+}
+let gridView
+function libraryLayout(grid) {
+  gridView = grid
+  $('#rows').classList.toggle('grid', grid)
+  const b = $('#layout')
+  b.innerHTML = icon(grid ? 'list' : 'grid')
+  b.title = grid ? 'Show list' : 'Show grid'
+  b.setAttribute('aria-label', b.title)
+}
+function revealTheme() {
+  const rows = $('#rows'),
+    hit = rows.querySelector('[aria-pressed=true]')
+  if (!hit) return
+  // Start on a full row, keeping the selected theme in sight.
+  const stride = hit.offsetHeight + parseFloat(getComputedStyle(rows).rowGap)
+  rows.scrollTop = hit.offsetTop - Math.floor(rows.clientHeight / (stride * 3)) * stride
+}
+function clearFilters() {
+  $('#query').value = $('#family').value = ''
+  filter = 'All'
+  list()
+  revealTheme()
+}
+$('#locate').onclick = clearFilters
+$('#layout').onclick = () => {
+  libraryLayout(!gridView)
+  if (items.some((t) => t.id === state.id)) revealTheme()
+  else $('#rows').scrollTop = 0
+}
+function list(scroll = false) {
+  const q = $('#query').value.toLowerCase().trim().split(/\s+/),
+    family = $('#family').value
+  const matches = index.filter(
+    (t) =>
+      (filter === 'All' ||
+        (filter === 'Code' ? dev.has(t.group) : filter === 'New' ? recent.has(t.group) : saved.includes(t.id))) &&
+      q.every((s) =>
+        (
+          t.id +
+          ' ' +
+          t.name +
+          ' ' +
+          t.group +
+          ' ' +
+          t.about +
+          (professional.has(t.group) ? ' professional developer' : '')
+        )
+          .toLowerCase()
+          .includes(s),
+      ),
+  )
+  const groups = [...new Set(matches.map((t) => t.group))].sort()
+  $('#family').innerHTML = opt('', 'All families') + groups.map((g) => opt(g, g, family)).join('')
+  items = matches.filter((t) => !$('#family').value || t.group === $('#family').value)
+  $('#count').textContent = items.length
+  all('#filters button').forEach((b) => pressed(b, b.dataset.filter === filter))
+  // The phone library is closed most of the time. Render thumbnails on demand.
+  if (artOpen || (phone.matches && document.body.dataset.panel !== 'library')) {
+    strip()
+    return
+  }
+  const rows = $('#rows'),
+    previousTop = rows.scrollTop
+  const fingerprint = JSON.stringify([filter, family, q, manualMode, state.mode, saved])
+  if (fingerprint !== renderedLibrary) {
+    renderedLibrary = fingerprint
+    thumbs.disconnect()
+    const focused = rows.contains(document.activeElement) ? document.activeElement.dataset.theme : null
+    rows.innerHTML =
+      items
+        .map(
+          ({ id, group }) => `<button data-theme="${id}" aria-pressed="${id === state.id}">
+ <img alt="" data-thumb="${thumbnail(id)}"><span>${name(id)}<small>${group}</small></span>${saved.includes(id) ? icon('heart') : ''}</button>`,
+        )
+        .join('') ||
+      `<div class="noResults"><b>${filter === 'Favourites' && !saved.length ? 'No favourites yet' : 'No matching themes'}</b><p>${filter === 'Favourites' && !saved.length ? 'Tap the heart next to a theme to keep it here.' : 'Try another name, colour or family.'}</p><button id="showAll">Show all themes</button></div>`
+    if ($('#showAll')) $('#showAll').onclick = clearFilters
+    if (focused) rows.querySelector('[data-theme="' + focused + '"]')?.focus({ preventScroll: true })
+    rows.scrollTop = previousTop
+    for (const image of all('#rows [data-thumb]')) thumbs.observe(image)
+  } else {
+    const prev = rows.querySelector('[aria-pressed=true]'),
+      next = rows.querySelector('[data-theme="' + state.id + '"]')
+    if (prev !== next) {
+      if (prev) pressed(prev, false)
+      if (next) pressed(next, true)
+    }
+  }
+  const selected = rows.querySelector('[aria-pressed=true]')
+  if (
+    scroll &&
+    selected &&
+    (!previousTop ||
+      selected.offsetTop < previousTop ||
+      selected.offsetTop + selected.offsetHeight > previousTop + rows.clientHeight)
+  )
+    revealTheme()
+  strip()
+}
+function strip() {
+  const g = pal[state.id].group,
+    rows = index.filter((t) => t.group === g),
+    n = rows.findIndex((t) => t.id === state.id)
+  $('#near').textContent = g
+  $('#pos').textContent = n + 1 + ' / ' + rows.length
+  $('#strip').innerHTML = rows
+    .map(
+      ({ id }) =>
+        `<button data-theme="${id}" aria-pressed="${id === state.id}"><img alt="" src="${thumbnail(id)}"><span>${name(id)}</span></button>`,
+    )
+    .join('')
+  const b = $('#strip [aria-pressed=true]')
+  $('#strip').scrollLeft = b.offsetLeft - $('#strip').clientWidth / 2 + b.offsetWidth / 2
+}
+const modal = $('dialog')
+let artOpen = false,
+  baseSecond
+const phone = matchMedia('(max-width:800px), (max-width:1000px) and (max-height:500px)')
+libraryLayout(phone.matches)
+function closePanels() {
+  delete document.body.dataset.panel
+  setExpanded(false)
+  pressed($('#library'), false)
+  pressed($('#edit'), false)
+}
+function libraryView(art) {
+  artOpen = art
+  document.body.classList.toggle('artOpen', art)
+  if (art) showArt()
+  else list(true)
+}
+function openPanel(panel) {
+  const repeat = innerWidth <= 1100 && document.body.dataset.panel === panel
+  if (mixing && phone.matches) toggleMix(false)
+  closePanels()
+  if (repeat) return
+  document.body.dataset.panel = panel
+  pressed($('#library'), panel === 'library')
+  pressed($('#edit'), panel === 'edit')
+  if (panel === 'library') libraryView(artOpen)
+}
+function select(id) {
+  const browsing = phone.matches && document.body.dataset.panel === 'library' && !artOpen
+  const expanded = document.body.classList.contains('expanded')
+  if (!browsing) closePanels()
+  if (id === state.id && !making) {
+    if (browsing) closePanels()
+    return
+  }
+  remember()
+  if (making) {
+    mode(false)
+    if (browsing) {
+      openPanel('library')
+      setExpanded(expanded)
+    }
+  }
+  state.id = id
+  if (state.options.name) state.options = {}
+  if (!manualMode) state.mode = pal[id].appearance
+  state.parts = {}
+  state.own = false
+  state.frame = dev.has(pal[id].group) ? 'program' : state.frame === 'program' ? 'draft' : state.frame
+  render()
+}
+function cycle(dir) {
+  if (making) {
+    const p = scenes.indexOf(state.parts.scene)
+    setScene(scenes[(p + dir + scenes.length) % scenes.length])
+    return
+  }
+  const group = index.filter((t) => t.group === pal[state.id].group)
+  select(group[(group.findIndex((t) => t.id === state.id) + dir + group.length) % group.length].id)
+}
+function fit() {
+  const el = $('#screen'),
+    w = el.clientWidth,
+    h = el.clientHeight
+  if (!w || !h || !state) return
+  // On a phone, use the narrow conversation layout even with the inspector open.
+  const factor =
+    phone.matches && state.frame !== 'controls'
+      ? Math.min(1, w / 428, Math.max(w / 800, h / (state.frame === 'draft' ? 440 : 565)))
+      : Math.min(1.42, w / (w < 490 ? 580 : 1100), h / (state.frame === 'program' ? 746 : 680))
+  for (let a of all('iframe'))
+    Object.assign(a.style, {
+      width: Math.ceil(w / factor) + 'px',
+      height: Math.ceil(h / factor) + 'px',
+      transform: 'scale(' + factor + ')',
+    })
+}
+new ResizeObserver(fit).observe($('#screen'))
+function preview(container, theme) {
+  transitionPreview(container)
+  let frame = $(container + ' iframe')
+  if (!frame || frame.dataset.key !== state.frame) {
+    frame = document.createElement('iframe')
+    frame.title = 'T3 Code preview'
+    frame.tabIndex = -1
+    frame.dataset.key = state.frame
+    frame.setAttribute('sandbox', 'allow-same-origin')
+    $(container).replaceChildren(frame)
+    const doc = frame.contentDocument
+    doc.open()
+    doc.write(
+      stageDocument(state.frame).replace(
+        '<head>',
+        '<head><meta http-equiv="Content-Security-Policy" content="default-src \'none\'; img-src data:; style-src \'unsafe-inline\'; font-src data:">',
+      ),
+    )
+    doc.close()
+  }
+  const showFocus =
+    mixing && container === '#after' && currentPicks().some((p) => p.trigger === 'focus' && p.id === picked)
+  paint(
+    frame.contentDocument,
+    showFocus
+      ? { ...theme, css: theme.css.replaceAll(':root:has([data-slot="composer-host"]:focus-within) ', ':root ') }
+      : theme,
+    state.mode,
+  )
+  fit()
+}
+function update() {
+  try {
+    out = customize(base, state.options)
+    preview('#after', out)
+    if ($('#screen').classList.contains('compare')) preview('#before', original)
+    const c = roles(out)[state.mode]
+    decorate(c)
+    const score = (a, b) => contrast(parseColor(c[a]), parseColor(c[b])).toFixed(1)
+    $('#stats').innerHTML = [
+      ['Text', 'text', 'canvas'],
+      ['Code', 'codeForeground', 'codeBackground'],
+      ['Terminal', 'terminalForeground', 'terminalBackground'],
+    ]
+      .map(
+        ([n, a, b]) =>
+          `<span>${n}<strong class="${score(a, b) < 4.5 ? 'low' : ''}">${score(a, b)}:1</strong></span>`,
+      )
+      .join('')
+    syncRole()
+    paintGuide()
+    if ($('#budget')) {
+      $('#budget').textContent =
+        out.css.length.toLocaleString() + ' / ' + CSS_LIMIT.toLocaleString() + ' CSS characters'
+      $('#sizeMeter').value = out.css.length
+    }
+    if ($('#viewFile')) $('#viewFile').disabled = false
+    history.replaceState(null, '', hash())
+    ready = true
+  } catch (e) {
+    ready = false
+    $('#stats').textContent = e.message
+    if ($('#viewFile')) $('#viewFile').disabled = true
+    if ($('#budget')) $('#budget').textContent = e.message
+  }
+  $('#activeTitle').textContent = state.options.name || name(state.id)
+  $('#title h1').toggleAttribute('data-long', $('#activeTitle').textContent.length > 13)
+  $('#tones').disabled = $('#keep').disabled = $('#download').disabled = $('#share').disabled = !ready
+  $('#undo').disabled = !past.length
+  $('#redo').disabled = !future.length
+  syncMix(!$('#mixSlot').childElementCount)
+}
+async function render() {
+  const n = ++version,
+    { id, parts, own } = state
+  ready = false
+  $('#tones').disabled = $('#keep').disabled = $('#download').disabled = $('#share').disabled = true
+  $('#maker').inert = $('#controls').inert = true
+  try {
+    const [t, ...mix] = await Promise.all([load(id), ...keys.map((k) => (parts[k] ? load(parts[k]) : null))])
+    if (n !== version) return
+    original = t
+    base = compose(t, Object.fromEntries(keys.map((k, i) => [k, mix[i] || undefined])), { own })
+    baseSecond = describe(base).accent2
+    const entry = byId[id]
+    $('h1').textContent = state.options.name || name(id)
+    $('#about').textContent = state.parts.scene
+      ? name(id) + ' colours with the ' + name(state.parts.scene) + ' backdrop. ' + byId[state.parts.scene].about
+      : entry.about
+    document.title = (state.options.name || name(id)) + ' · T3 Theme Studio'
+    pressed($('#heart'), saved.includes(id))
+    $('#frame').value = state.frame
+    for (let v of ['dark', 'light']) pressed($('#' + v), state.mode === v)
+    list(true)
+    controls()
+    guide()
+    update()
+    drawRoles()
+    document.documentElement.dataset.ready = id
+  } catch (e) {
+    if (n === version) {
+      $('#stats').textContent = e.message
+      notify(e.message)
+    }
+  } finally {
+    if (n === version) $('#maker').inert = $('#controls').inert = false
+  }
+}
+const sections = {
+  Design: [
+    ['Surfaces', 'corners glass glaze outline pills'],
+    ['Geometry', 'cardCorners controlCorners buttonCorners shadows lines'],
+    ['Components', 'composerCorners rowCorners messageWidth messagePad'],
+  ],
+  Colour: [
+    ['Palette', 'accent accent2 tint hue saturation'],
+    ['Lighting', 'wash glow trail'],
+    ['Linked overrides', 'colors'],
+  ],
+  Type: [
+    ['Typefaces', 'font readingFont headingFont codeFont'],
+    ['Reading', 'textSize leading tracking weight'],
+    ['Code', 'codeSize ligatures'],
+  ],
+  Motion: [
+    ['Backdrop', 'motion backdrop speed emblem'],
+    ['Interface', 'pace bounce'],
+  ],
+}
+function field(k, values) {
+  const o = OPTIONS[k],
+    v = state.options[k] ?? values[k] ?? o.default ?? o.min,
+    attr = 'data-option="' + k + '" title="' + esc(o.help) + '"',
+    label = '<span>' + o.label + '</span>'
+  let control
+  if (o.kind === 'number')
+    control = `<output>${v}${o.unit}</output><input type="range" ${attr} min="${o.min}" max="${o.max}" step="${o.step}" value="${v}">`
+  else if (o.kind === 'boolean') control = `<input type="checkbox" ${attr} ${v ? 'checked' : ''}>`
+  else if (o.kind === 'color') control = `<code>${v}</code><input type="color" ${attr} value="${v}">`
+  else if (o.kind === 'font')
+    control = `<input list="fonts" ${attr} placeholder="Default" value="${esc(v || '')}">`
+  else
+    control = `<textarea ${attr} placeholder="${k === 'css' ? '.chat-markdown { … }' : 'dark.canvas=#111318'}">${esc(v || '')}</textarea>`
+  return `<div class="setting"><label class="field ${o.kind}">${label}${control}</label><button data-unset="${k}" title="Reset ${o.label}" aria-label="Reset ${o.label}" ${Object.hasOwn(state.options, k) ? '' : 'disabled'}>↺</button></div>`
+}
+const sets = { scene: kit.backdrops, form: kit.shapes, feel: kit.feels }
+let depth = 'simple',
+  activeLayer = 0,
+  roleFilter = '',
+  group = 'All',
+  both = false
+const roleFamilies = ['All', 'Interface', 'Sidebar', 'Messages', 'Code', 'Terminal', 'Feedback', 'Edited']
+const family = (k) =>
+  /^sidebar/.test(k)
+    ? 'Sidebar'
+    : /^terminal/.test(k)
+      ? 'Terminal'
+      : /^message/.test(k)
+        ? 'Messages'
+        : /^(code|search)/.test(k)
+          ? 'Code'
+          : /^(error|warning|update)/.test(k)
+            ? 'Feedback'
+            : 'Interface'
+const human = (k) =>
+  k
+    .replace(/^./, (x) => x.toUpperCase())
+    .replace(/[A-Z]/g, (m) => ' ' + m.toLowerCase())
+    .trim()
+    .replace(/^./, (x) => x.toUpperCase())
+const tokenMap = () =>
+  new Map(
+    (state.options.tokens || '')
+      .split(',')
+      .filter(Boolean)
+      .map((e) => e.split('=')),
+  )
+function applyRole(key, value) {
+  const entries = tokenMap()
+  remember(value ? 'role' + state.mode + key : '')
+  for (const m of both ? ['dark', 'light'] : [state.mode]) {
+    const id = m + '.' + key
+    if (value) entries.set(id, value)
+    else entries.delete(id)
+  }
+  if (entries.size) state.options.tokens = Array.from(entries, ([k, v]) => k + '=' + v).join(',')
+  else delete state.options.tokens
+  update()
+}
+function roleBrowser() {
+  return `<section class="inks"><h3>Individual colours</h3>
+ <div class="tokens-top"><input type="search" id="findRole" placeholder="Find a colour" aria-label="Find a colour role" value="${esc(roleFilter)}">
+ <select id="group" aria-label="Colour group">${roleFamilies.map((k) => opt(k, k, group)).join('')}</select></div>
+ <label class="field boolean">Apply edits to both modes<input type="checkbox" id="both" ${both ? 'checked' : ''}></label>
+ <small id="rolesNote"></small><div id="roleList"></div></section>`
+}
+function drawRoles() {
+  if (!$('#roleList') || !out) return
+  const c = roles(out)[state.mode],
+    entries = tokenMap(),
+    filter = roleFilter.toLowerCase().replaceAll(' ', '')
+  const keys = Object.keys(c).filter(
+    (k) =>
+      (group === 'All' || group === family(k) || (group === 'Edited' && entries.has(state.mode + '.' + k))) &&
+      k.toLowerCase().includes(filter),
+  )
+  $('#roleList').innerHTML =
+    keys
+      .map((k) => {
+        const label = human(k)
+        return `<div class="ink" data-role="${k}"><input type="color" aria-label="Pick ${label}"><label title="${k}">${label}<input aria-label="${label} hex" maxlength="9" spellcheck="false"></label><button data-clear="${k}" aria-label="Reset ${label}" title="Reset ${label}">↺</button></div>`
+      })
+      .join('') || '<p>No matching colours.</p>'
+  syncRole()
+}
+function syncRole() {
+  if (!$('#roleList') || !out) return
+  const c = roles(out)[state.mode],
+    entries = tokenMap()
+  $('#rolesNote').textContent =
+    Object.keys(c).length +
+    ' roles · ' +
+    (both ? 'Both appearances' : human(state.mode) + ' mode') +
+    ' · Hex or hex with alpha'
+  for (const row of all('.ink')) {
+    const k = row.dataset.role,
+      v = c[k]
+    const [ink, hex] = row.querySelectorAll('input')
+    ink.value = v.slice(0, 7)
+    if (document.activeElement !== hex) hex.value = v
+    row.querySelector('button').disabled =
+      !entries.has(state.mode + '.' + k) &&
+      !(both && entries.has((state.mode === 'dark' ? 'light' : 'dark') + '.' + k))
+  }
+}
+function tokenInput(x) {
+  if (x.id === 'findRole') {
+    roleFilter = x.value
+    drawRoles()
+    return true
+  }
+  if (x.id === 'group') {
+    group = x.value
+    drawRoles()
+    return true
+  }
+  if (x.id === 'both') {
+    both = x.checked
+    last = ''
+    syncRole()
+    return true
+  }
+  const row = x.closest('.ink')
+  if (!row) return false
+  const k = row.dataset.role
+  let v = x.value
+  if (x.type === 'color') v += roles(out)[state.mode][k].slice(7)
+  if (!v.startsWith('#')) v = '#' + v
+  const valid = /^#[\da-f]{6}([\da-f]{2})?$/i.test(v)
+  x.setAttribute('aria-invalid', String(!valid))
+  if (valid) applyRole(k, v)
+  return true
+}
+function paletteChooser() {
+  return `<div class="duet">${['dark', 'light'].map((m) => `<button data-variant="${m}" aria-pressed="${state.mode === m}">${icon(m === 'dark' ? 'moon' : 'sun')}${human(m)}</button>`).join('')}</div>`
+}
+function stack() {
+  return parseLayers(state.options.layers)
+}
+const compact = (list) => JSON.stringify(list.filter((l) => l.kind !== 'Image'))
+function setStack(list, key = '') {
+  remember(key)
+  if (list.length) state.options.layers = JSON.stringify(list)
+  else delete state.options.layers
+  activeLayer = Math.max(0, Math.min(activeLayer, list.length - 1))
+  if (!key) controls()
+  update()
+}
+function newLayer(kind, src) {
+  const c = roles(out || base)[state.mode]
+  const next = {
+    kind,
+    target: 'Conversation',
+    mode: 'both',
+    blend: 'normal',
+    a: c.accent.slice(0, 7),
+    b: state.options.accent2 || harmony(c.accent.slice(0, 7), 96),
+    x: 22,
+    y: 24,
+    angle: 140,
+    opacity: kind === 'Image' ? 100 : kind === 'Dots' || kind === 'Grid' ? 14 : 34,
+    size: kind === 'Image' ? 100 : kind === 'Dots' || kind === 'Grid' ? 24 : 82,
+  }
+  if (src) next.src = src
+  activeLayer = 0
+  setStack([next, ...stack()])
+  $('#controls').scrollTop = 0
+  enter($('.layerAdjust'), 0, 8)
+}
+const selectFor = (k, label, options, sel) =>
+  `<label class="part">${label}<select data-layer="${k}">${options.map((n) => opt(n, human(n), sel)).join('')}</select></label>`
+function layerPanel() {
+  const layers = stack()
+  activeLayer = Math.max(0, Math.min(activeLayer, layers.length - 1))
+  const l = layers[activeLayer]
+  const range = (key, label, min, max, unit) =>
+    `<label class="field number"><span>${label}</span><output>${l[key]}${unit}</output><input type="range" min="${min}" max="${max}" data-layer="${key}" data-unit="${unit}" value="${l[key]}"></label>`
+  const paint = (k, label) =>
+    `<div class="field layerPaint"><span>${label}</span><input aria-label="${label} hex value" data-hex="${k}" value="${l[k]}" maxlength="7" spellcheck="false"><input type="color" aria-label="${label}" value="${l[k]}" data-layer="${k}"></div>`
+  const tile = (kind, i) =>
+    `<button data-fill="${kind}" title="Add ${kind}"><i class="fill-${i}"></i>${kind}</button>`
+  return `<div class="fills">${FILLS.map(tile).join('')}</div><input type="file" id="picture" accept="image/png,image/jpeg,image/webp" hidden>
  <small>Stack fills over your palette. Images stay on this device and travel with the JSON.</small>
- ${e.length?`<h3>Layers \xB7 ${e.length}</h3><div class="stack">${e.map((r,l)=>`<div class="stack-row" data-index="${l}" aria-current="${l===L}">
- <button data-layer-action="select" aria-pressed="${l===L}"><i style="background:${S(rt(r))}"></i><span>${r.kind}<small>${r.target}</small></span></button>
- <button data-layer-action="hide" title="${r.hidden?"Show":"Hide"} ${r.kind}">${r.hidden?"Show":"Hide"}</button>
- <button data-layer-action="up" aria-label="Move ${r.kind} up" ${l?"":"disabled"}>\u2191</button><button data-layer-action="down" aria-label="Move ${r.kind} down" ${l===e.length-1?"disabled":""}>\u2193</button>
- <button data-layer-action="remove" aria-label="Remove ${r.kind}">${$("close")}</button></div>`).join("")}</div>
+ ${
+   layers.length
+     ? `<h3>Layers · ${layers.length}</h3><div class="stack">${layers
+         .map(
+           (l, i) => `<div class="stack-row" data-index="${i}" aria-current="${i === activeLayer}">
+ <button data-layer-action="select" aria-pressed="${i === activeLayer}"><i style="background:${esc(layerFill(l))}"></i><span>${l.kind}<small>${l.target}</small></span></button>
+ <button data-layer-action="hide" title="${l.hidden ? 'Show' : 'Hide'} ${l.kind}">${l.hidden ? 'Show' : 'Hide'}</button>
+ <button data-layer-action="up" aria-label="Move ${l.kind} up" ${i ? '' : 'disabled'}>↑</button><button data-layer-action="down" aria-label="Move ${l.kind} down" ${i === layers.length - 1 ? 'disabled' : ''}>↓</button>
+ <button data-layer-action="remove" aria-label="Remove ${l.kind}">${icon('close')}</button></div>`,
+         )
+         .join('')}</div>
  <div class="layerAdjust">
- <h3>${t.kind}<button data-layer-action="duplicate">Duplicate</button></h3>
- ${wt("target","Apply to",Object.keys(st),t.target)+wt("mode","Mode",["both","dark","light"],t.mode)+wt("blend","Blend",ha,t.blend)}
- ${t.kind==="Image"?"<small>100% fills the available area.</small>"+o("opacity","Opacity",0,100,"%"):n("a","Colour")+(t.kind==="Dots"?"":n("b","Second"))+o("opacity","Opacity",0,100,"%")}
- ${["Gradient","Sweep","Stripes"].includes(t.kind)?o("angle","Angle",0,360,"\xB0"):""}
- ${["Gradient","Sweep"].includes(t.kind)?"":o("size","Scale",2,300,["Grid","Dots","Stripes"].includes(t.kind)?"px":"%")}
- ${["Gradient","Stripes"].includes(t.kind)?"":Fa(t)+o("x","Horizontal",0,100,"%")+o("y","Vertical",0,100,"%")}
- </div>`:""}`}function Na(e){const t=te(),o=+(e.closest("[data-index]")?.dataset.index??L),n=t[o],i=e.dataset.layerAction;if(L=o,i==="select"){be();return}i==="remove"&&t.splice(o,1),i==="hide"&&(n.hidden=!n.hidden),i==="duplicate"&&t.splice(o,0,{...n}),(i==="up"||i==="down")&&(L=o+(i==="up"?-1:1),t.splice(o,1),t.splice(L,0,n)),Ze(t)}function Fa(e){return`<div class="position-label">Position <small>Drag to place</small></div>
- <div id="positionPad" aria-hidden="true" style="background:${S(rt(e))};background-color:${O(b||E)[s.mode].canvas}"><i style="left:${e.x}%;top:${e.y}%"></i></div>`}function Ut(e){const t=rt(e),o=a("#positionPad");a(".stack-row[aria-current=true] i").style.background=t,o&&(o.style.background=t,o.style.backgroundColor=O(b||E)[s.mode].canvas,o.firstChild.style.left=e.x+"%",o.firstChild.style.top=e.y+"%")}a("#controls").addEventListener("pointerdown",e=>{const t=e.target.closest("#positionPad");if(!t||!e.isPrimary||e.button!==0)return;e.preventDefault(),t.setPointerCapture(e.pointerId);const o=te(),n=o[L],i=r=>{const l=t.getBoundingClientRect();for(const[c,d]of[["x",(r.clientX-l.left)/l.width],["y",(r.clientY-l.top)/l.height]]){const u=a("[data-layer="+c+"]");u.value=n[c]=Math.max(0,Math.min(100,Math.round(d*100))),u.previousElementSibling.textContent=n[c]+"%"}Ut(n),Ze(o,"place"+L)};T="",i(e),t.onpointermove=i,t.onlostpointercapture=()=>{T="",t.onpointermove=null}});function Ba(e){if(e.dataset.hex){const i=e.value.trim().replace(/^#/,""),r=/^[a-f\d]{6}$/i.test(i);if(e.setAttribute("aria-invalid",String(!r)),!r)return!0;const l=e.nextElementSibling;l.value="#"+i,e=l}if(!e.dataset.layer)return!1;const t=te(),o=e.dataset.layer,n=t[L];if(n[o]=e.type==="range"?+e.value:e.value,e.type==="range"&&(e.previousElementSibling.textContent=e.value+(e.dataset.unit||"")),e.type==="color"&&e.previousElementSibling!==document.activeElement&&(e.previousElementSibling.value=e.value),Ut(n),o==="target"){a(".stack-row[aria-current=true] small").textContent=e.value;const i=Object.keys($e).find(r=>Object.hasOwn($e[r],e.value));i&&!a("#after iframe").contentDocument.querySelector(st[e.value])&&(s.frame=i,a("#frame").value=i)}return Ze(t,"layer"+L+o),!0}async function Da(e){if(!e||!j)return;let t;const o=s,n=me;try{if(!["image/png","image/jpeg","image/webp"].includes(e.type))throw Error();if(t=await createImageBitmap(e),n!==me||o!==s||!j)return;const i=document.createElement("canvas"),r=i.getContext("2d"),l=nt-b.css.length-400;for(const c of[1366,1024,840,640,512,384,256,192,128]){const d=Math.min(1,c/Math.max(t.width,t.height));i.width=Math.max(1,Math.round(t.width*d)),i.height=Math.max(1,Math.round(t.height*d)),r.imageSmoothingQuality="high",r.drawImage(t,0,0,i.width,i.height);for(const u of[.84,.65,.46]){let p=i.toDataURL("image/webp",u);if(p.length<l){zt("Image",p),P("Embedded image \xB7 "+i.width+" \xD7 "+i.height);return}}}P("No room for this image. Try a simpler backdrop or shorter CSS.")}catch{P("Choose a PNG, JPEG or WebP image.")}finally{t?.close()}}const Gt={"Chat text":`.chat-markdown {
-  letter-spacing: 0.015em;
-  line-height: 1.65;
-}`,Composer:`[data-slot="composer-shell"] {
-  border-radius: 20px !important;
-}`,Messages:`[data-user-message-bubble] {
-  padding: 14px 18px !important;
-}`,Sidebar:`[data-slot="sidebar-inner"] {
-  font-size: 13px;
-}`,Code:`pre, code {
-  font-variant-ligatures: none;
-}`,Terminal:`[data-thread-terminal-drawer] {
-  opacity: .94;
-}`},kt=st,Ye={"background-color":"color-mix(in srgb, var(--sx-accent) 15%, var(--sx-card-bg))","background-image":"linear-gradient(125deg, var(--sx-tint), transparent)",color:"var(--sx-accent-ink)","font-size":"15px","font-weight":"540","line-height":"1.6","letter-spacing":"0.02em","text-shadow":"0 1px 5px #0001",border:"1px solid var(--sx-line-3)","border-radius":"14px","box-shadow":"0 0 0 1px var(--sx-line), 0 8px 26px #0002",outline:"2px solid var(--sx-accent)",padding:"10px 16px",margin:"8px",gap:"12px","max-width":"80%","backdrop-filter":"blur(16px)",opacity:"0.85",transition:"background-color .2s ease",animation:"none"};function Ia(){return`<details id="ruleBuilder" open><summary>Style a component</summary>
- <label>Component<select id="ruleTarget">${Object.entries($e).map(([e,t])=>'<optgroup label="'+ce[e].label+'">'+Object.keys(t).map(o=>h(o,o,"Composer")).join("")+"</optgroup>").join("")}</select></label>
- <div class="pair"><label>State<select id="ruleState">${[["","Default"],[":hover","Hover"],[":focus-visible","Focus"],[":focus-within","Focus inside"],[":active","Pressed"],[":disabled","Disabled"],["::before","Before"],["::after","After"],["::selection","Selection"]].map(([e,t])=>h(e,t)).join("")}</select></label>
- <label>Appearance<select id="ruleMode">${h("","Both")+h(".dark ","Dark")+h(":root:not(.dark) ","Light")}</select></label></div>
- <label>Property<input id="ruleProp" list="ruleProps" value="background-color" spellcheck="false"><datalist id="ruleProps">${Object.keys(Ye).map(e=>h(e,e)).join("")}</datalist></label>
- <label>Value<input id="ruleValue" value="${Ye["background-color"]}" spellcheck="false"></label>
- <code id="rulePreview">${S(kt.Composer)}</code>
- <button id="ruleAdd" class="primary">Add rule</button></details>`}function Va(){const e=kt[a("#ruleTarget").value],t=a("#ruleMode").value,o=a("#ruleState").value;return t+e+o+` {
-  `+a("#ruleProp").value.trim()+": "+a("#ruleValue").value.trim()+` !important;
-}`}function qa(e){if(!e.closest("#ruleBuilder"))return!1;e.id==="ruleProp"&&Object.hasOwn(Ye,e.value)&&(a("#ruleValue").value=Ye[e.value]);const t=a("#ruleTarget").value;return a("#rulePreview").textContent=kt[t]+a("#ruleState").value,!0}function Ja(){const e=a("#ruleProp").value.trim(),t=a("#ruleValue").value.trim();if(!e||!t||!CSS.supports(e,t)){P("Check the CSS property and value.");return}const o=a("#ruleTarget").value,n=a("#cssEditor");n.value+=(n.value?`
+ <h3>${l.kind}<button data-layer-action="duplicate">Duplicate</button></h3>
+ ${selectFor('target', 'Apply to', Object.keys(TARGETS), l.target) + selectFor('mode', 'Mode', ['both', 'dark', 'light'], l.mode) + selectFor('blend', 'Blend', BLENDS, l.blend)}
+ ${l.kind === 'Image' ? '<small>100% fills the available area.</small>' + range('opacity', 'Opacity', 0, 100, '%') : paint('a', 'Colour') + (l.kind === 'Dots' ? '' : paint('b', 'Second')) + range('opacity', 'Opacity', 0, 100, '%')}
+ ${['Gradient', 'Sweep', 'Stripes'].includes(l.kind) ? range('angle', 'Angle', 0, 360, '°') : ''}
+ ${['Gradient', 'Sweep'].includes(l.kind) ? '' : range('size', 'Scale', 2, 300, ['Grid', 'Dots', 'Stripes'].includes(l.kind) ? 'px' : '%')}
+ ${['Gradient', 'Stripes'].includes(l.kind) ? '' : layerPad(l) + range('x', 'Horizontal', 0, 100, '%') + range('y', 'Vertical', 0, 100, '%')}
+ </div>`
+     : ''
+ }`
+}
+function actLayer(x) {
+  const list = stack(),
+    idx = +(x.closest('[data-index]')?.dataset.index ?? activeLayer),
+    item = list[idx],
+    action = x.dataset.layerAction
+  activeLayer = idx
+  if (action === 'select') {
+    controls()
+    return
+  }
+  if (action === 'remove') list.splice(idx, 1)
+  if (action === 'hide') item.hidden = !item.hidden
+  if (action === 'duplicate') list.splice(idx, 0, { ...item })
+  if (action === 'up' || action === 'down') {
+    activeLayer = idx + (action === 'up' ? -1 : 1)
+    list.splice(idx, 1)
+    list.splice(activeLayer, 0, item)
+  }
+  setStack(list)
+}
+function layerPad(l) {
+  return `<div class="position-label">Position <small>Drag to place</small></div>
+ <div id="positionPad" aria-hidden="true" style="background:${esc(layerFill(l))};background-color:${roles(out || base)[state.mode].canvas}"><i style="left:${l.x}%;top:${l.y}%"></i></div>`
+}
+function showFill(l) {
+  const bg = layerFill(l),
+    pad = $('#positionPad')
+  $('.stack-row[aria-current=true] i').style.background = bg
+  if (!pad) return
+  pad.style.background = bg
+  pad.style.backgroundColor = roles(out || base)[state.mode].canvas
+  pad.firstChild.style.left = l.x + '%'
+  pad.firstChild.style.top = l.y + '%'
+}
+$('#controls').addEventListener('pointerdown', (e) => {
+  const pad = e.target.closest('#positionPad')
+  if (!pad || !e.isPrimary || e.button !== 0) return
+  e.preventDefault()
+  pad.setPointerCapture(e.pointerId)
+  const list = stack(),
+    item = list[activeLayer]
+  const apply = (ev) => {
+    const r = pad.getBoundingClientRect()
+    for (const [k, v] of [
+      ['x', (ev.clientX - r.left) / r.width],
+      ['y', (ev.clientY - r.top) / r.height],
+    ]) {
+      const el = $('[data-layer=' + k + ']')
+      el.value = item[k] = Math.max(0, Math.min(100, Math.round(v * 100)))
+      el.previousElementSibling.textContent = item[k] + '%'
+    }
+    showFill(item)
+    setStack(list, 'place' + activeLayer)
+  }
+  last = ''
+  apply(e)
+  pad.onpointermove = apply
+  pad.onlostpointercapture = () => {
+    last = ''
+    pad.onpointermove = null
+  }
+})
 
-`:"")+Va();const i=Object.keys($e).find(l=>Object.hasOwn($e[l],o)),r=a("#ruleMode").value;if(T="",n.dispatchEvent(new Event("input",{bubbles:!0})),T="",r){s.mode=r===".dark "?"dark":"light";for(const l of["light","dark"])m(a("#"+l),l===s.mode)}s.frame=i,a("#frame").value=i,H(),n.scrollTop=n.scrollHeight,P("Added a rule for "+o.toLowerCase())}function za(){return`<h3>Custom CSS</h3><small>Rendered live in the preview. Saved with local versions and the downloaded theme.</small>
- ${Ia()}<label class="part">Insert<select id="snippets">${h("","Choose a selector")+Object.keys(Gt).map(e=>h(e,e)).join("")}</select></label>
- <textarea data-option="css" id="cssEditor" aria-label="Custom CSS" placeholder=".chat-markdown { \u2026 }" autocapitalize="off" spellcheck="false">${S(s.options.css||"")}</textarea>
- <small id="budget"></small><meter id="sizeMeter" min="0" max="${nt}" low="85000" high="96000" optimum="0"></meter>
- <h3>Theme file</h3><button class="viewFile" id="viewFile">Inspect generated JSON ${$("right")}</button>`}function Ua(){j&&(ge('<h1>Theme JSON</h1><p>Both appearances and all custom layers are included.</p><textarea id="fullJSON" aria-label="Generated theme JSON" readonly></textarea><button id="copyJSON" class="primary">Copy JSON</button>'),a("#fullJSON").value=JSON.stringify(b,null,2),a("#copyJSON").onclick=()=>Ke(a("#fullJSON").value))}function be(){const e=a("#controls"),t=e.scrollTop,o=ga(E),n=O(E)[s.mode],i={...o,corners:1,leading:1.5,messagePad:12,messageWidth:85,weight:400,codeSize:13,composerCorners:o.corners.card,rowCorners:o.corners.control,tint:n.canvas,accent:n.accent,cardCorners:o.corners.card,buttonCorners:o.corners.button,controlCorners:o.corners.control};N("#tabs button").forEach(d=>m(d,d.textContent===D));const r=(d,u)=>`<label class="part">${u}<select data-part="${d}">${h("","Original")+je[d].map((p,f)=>h(p.id,p.name||(p.feel?p.feel+" \xB7 "+p.ms+"ms":p.kind+" \xB7 "+p.r[0]+"px")+" \xB7 "+A(p.id),je[d].find(v=>v.all.includes(s.parts[d]))?.id)).join("")}</select></label>`,l=je.scene.find(d=>d.all.includes(s.parts.scene||s.id)),c=`<label class="caption">Name<input id="advName" maxlength="48" value="${S(s.options.name||"")}" placeholder="${S(A(s.id))}"></label>`;if(D==="Layers"?e.innerHTML=Ra():D==="CSS"?e.innerHTML=za():e.innerHTML=(D==="Design"?c+`<h3>Mix parts</h3><label class="part">Palette<select id="palette">${Me.palettes.map(d=>h(d.id,d.name,s.id)).join("")}</select></label><div class="back">${l.id==="t3-plain"?'<div class="blank">Aa</div>':'<img alt="" src="scenes/'+l.id+"-"+s.mode+'.webp">'}${r("scene","Backdrop")}</div>
- ${s.parts.scene?'<label class="field boolean">Keep drawing colours<input id="own" type="checkbox" '+(s.own?"checked":"")+"></label>":""}
- ${r("form","Shape")+r("feel","Motion")}
- <label class="part">Preset<select id="preset">${h("","Apply\u2026")+Object.entries(Nt).filter(([d])=>d!=="shipped").map(([d,u])=>h(d,u.label)).join("")}</select></label>`:"")+Ta[D].map(([d,u])=>"<h3>"+d+"</h3>"+u.split(" ").map(p=>p==="colors"?"<details><summary>Replace matching colours</summary><small>Recolour all roles and artwork that use the same value.</small>"+Vt(p,i)+"</details>":Vt(p,i)).join("")).join("")+(D==="Type"?'<datalist id="fonts">'+Object.keys(va).map(d=>h(d,d)).join("")+"</datalist>":""),D==="Colour"&&e.insertAdjacentHTML("afterbegin",Ha()+Ea()+'<details id="colourTools"><summary>Palette and lighting</summary></details>'),D==="Colour"){const d=a("#colourTools");for(;d.nextElementSibling;)d.append(d.nextElementSibling);a(".inks").before(d),Te()}e.scrollTop=t,Qe()}a("#controls").oninput=e=>{const t=e.target,o=t.dataset.option;if(qa(t)||Pa(t)||Ba(t))return;if(t.id==="advName"){_t(t.value);return}if(t.id==="snippets"&&t.value){const l=a("#cssEditor");l.value+=(l.value?`
+function layerInput(x) {
+  if (x.dataset.hex) {
+    const value = x.value.trim().replace(/^#/, '')
+    const valid = /^[a-f\d]{6}$/i.test(value)
+    x.setAttribute('aria-invalid', String(!valid))
+    if (!valid) return true
+    const picker = x.nextElementSibling
+    picker.value = '#' + value
+    x = picker
+  }
+  if (!x.dataset.layer) return false
+  const list = stack(),
+    key = x.dataset.layer,
+    l = list[activeLayer]
+  l[key] = x.type === 'range' ? +x.value : x.value
+  if (x.type === 'range') x.previousElementSibling.textContent = x.value + (x.dataset.unit || '')
+  if (x.type === 'color' && x.previousElementSibling !== document.activeElement)
+    x.previousElementSibling.value = x.value
+  showFill(l)
+  if (key === 'target') {
+    $('.stack-row[aria-current=true] small').textContent = x.value
+    const scene = Object.keys(targetsByView).find((v) => Object.hasOwn(targetsByView[v], x.value))
+    if (scene && !$('#after iframe').contentDocument.querySelector(TARGETS[x.value])) {
+      state.frame = scene
+      $('#frame').value = scene
+    }
+  }
+  setStack(list, 'layer' + activeLayer + key)
+  return true
+}
+async function picture(file) {
+  if (!file || !ready) return
+  let bitmap
+  const prior = state,
+    at = version
+  try {
+    if (!['image/png', 'image/jpeg', 'image/webp'].includes(file.type)) throw Error()
+    bitmap = await createImageBitmap(file)
+    if (at !== version || prior !== state || !ready) return
+    const el = document.createElement('canvas'),
+      ctx = el.getContext('2d')
+    const room = CSS_LIMIT - out.css.length - 400
+    for (const size of [1366, 1024, 840, 640, 512, 384, 256, 192, 128]) {
+      const k = Math.min(1, size / Math.max(bitmap.width, bitmap.height))
+      el.width = Math.max(1, Math.round(bitmap.width * k))
+      el.height = Math.max(1, Math.round(bitmap.height * k))
+      ctx.imageSmoothingQuality = 'high'
+      ctx.drawImage(bitmap, 0, 0, el.width, el.height)
+      for (const q of [0.84, 0.65, 0.46]) {
+        let src = el.toDataURL('image/webp', q)
+        if (src.length < room) {
+          newLayer('Image', src)
+          notify('Embedded image · ' + el.width + ' × ' + el.height)
+          return
+        }
+      }
+    }
+    notify('No room for this image. Try a simpler backdrop or shorter CSS.')
+  } catch {
+    notify('Choose a PNG, JPEG or WebP image.')
+  } finally {
+    bitmap?.close()
+  }
+}
+const examples = {
+  'Chat text': '.chat-markdown {\n  letter-spacing: 0.015em;\n  line-height: 1.65;\n}',
+  Composer: '[data-slot="composer-shell"] {\n  border-radius: 20px !important;\n}',
+  Messages: '[data-user-message-bubble] {\n  padding: 14px 18px !important;\n}',
+  Sidebar: '[data-slot="sidebar-inner"] {\n  font-size: 13px;\n}',
+  Code: 'pre, code {\n  font-variant-ligatures: none;\n}',
+  Terminal: '[data-thread-terminal-drawer] {\n  opacity: .94;\n}',
+}
+// Public T3 hooks, plus refinements used by the current composer, sidebar and markdown.
+const allTargets = TARGETS
+const properties = {
+  'background-color': 'color-mix(in srgb, var(--sx-accent) 15%, var(--sx-card-bg))',
+  'background-image': 'linear-gradient(125deg, var(--sx-tint), transparent)',
+  color: 'var(--sx-accent-ink)',
+  'font-size': '15px',
+  'font-weight': '540',
+  'line-height': '1.6',
+  'letter-spacing': '0.02em',
+  'text-shadow': '0 1px 5px #0001',
+  border: '1px solid var(--sx-line-3)',
+  'border-radius': '14px',
+  'box-shadow': '0 0 0 1px var(--sx-line), 0 8px 26px #0002',
+  outline: '2px solid var(--sx-accent)',
+  padding: '10px 16px',
+  margin: '8px',
+  gap: '12px',
+  'max-width': '80%',
+  'backdrop-filter': 'blur(16px)',
+  opacity: '0.85',
+  transition: 'background-color .2s ease',
+  animation: 'none',
+}
+function ruleBuilder() {
+  return `<details id="ruleBuilder" open><summary>Style a component</summary>
+ <label>Component<select id="ruleTarget">${Object.entries(targetsByView)
+   .map(
+     ([v, group]) =>
+       '<optgroup label="' +
+       FRAMES[v].label +
+       '">' +
+       Object.keys(group)
+         .map((k) => opt(k, k, 'Composer'))
+         .join('') +
+       '</optgroup>',
+   )
+   .join('')}</select></label>
+ <div class="pair"><label>State<select id="ruleState">${[
+   ['', 'Default'],
+   [':hover', 'Hover'],
+   [':focus-visible', 'Focus'],
+   [':focus-within', 'Focus inside'],
+   [':active', 'Pressed'],
+   [':disabled', 'Disabled'],
+   ['::before', 'Before'],
+   ['::after', 'After'],
+   ['::selection', 'Selection'],
+ ]
+   .map(([v, k]) => opt(v, k))
+   .join('')}</select></label>
+ <label>Appearance<select id="ruleMode">${opt('', 'Both') + opt('.dark ', 'Dark') + opt(':root:not(.dark) ', 'Light')}</select></label></div>
+ <label>Property<input id="ruleProp" list="ruleProps" value="background-color" spellcheck="false"><datalist id="ruleProps">${Object.keys(
+   properties,
+ )
+   .map((k) => opt(k, k))
+   .join('')}</datalist></label>
+ <label>Value<input id="ruleValue" value="${properties['background-color']}" spellcheck="false"></label>
+ <code id="rulePreview">${esc(allTargets['Composer'])}</code>
+ <button id="ruleAdd" class="primary">Add rule</button></details>`
+}
+function ruleText() {
+  const sel = allTargets[$('#ruleTarget').value],
+    mode = $('#ruleMode').value,
+    pseudo = $('#ruleState').value
+  return (
+    mode +
+    sel +
+    pseudo +
+    ' {\n  ' +
+    $('#ruleProp').value.trim() +
+    ': ' +
+    $('#ruleValue').value.trim() +
+    ' !important;\n}'
+  )
+}
+function ruleInput(x) {
+  if (!x.closest('#ruleBuilder')) return false
+  if (x.id === 'ruleProp' && Object.hasOwn(properties, x.value)) $('#ruleValue').value = properties[x.value]
+  const sel = $('#ruleTarget').value
+  $('#rulePreview').textContent = allTargets[sel] + $('#ruleState').value
+  return true
+}
+function addRule() {
+  const prop = $('#ruleProp').value.trim(),
+    v = $('#ruleValue').value.trim()
+  if (!prop || !v || !CSS.supports(prop, v)) {
+    notify('Check the CSS property and value.')
+    return
+  }
+  const target = $('#ruleTarget').value
+  const area = $('#cssEditor')
+  area.value += (area.value ? '\n\n' : '') + ruleText()
+  const frame = Object.keys(targetsByView).find((k) => Object.hasOwn(targetsByView[k], target))
+  const mode = $('#ruleMode').value
+  last = ''
+  area.dispatchEvent(new Event('input', { bubbles: true }))
+  last = ''
+  if (mode) {
+    state.mode = mode === '.dark ' ? 'dark' : 'light'
+    for (const k of ['light', 'dark']) pressed($('#' + k), k === state.mode)
+  }
+  state.frame = frame
+  $('#frame').value = frame
+  update()
+  area.scrollTop = area.scrollHeight
+  notify('Added a rule for ' + target.toLowerCase())
+}
 
-`:"")+Gt[t.value],t.value="",T="",l.dispatchEvent(new Event("input",{bubbles:!0})),l.focus(),l.scrollTop=l.scrollHeight;return}if(!o)return;w(t.type==="checkbox"?"":o);const n=le[o],i=t.type==="checkbox"?t.checked:t.type==="range"?+t.value:t.value;i===""?delete s.options[o]:s.options[o]=i;const r=t.closest(".setting")?.querySelector("[data-unset]");r&&(r.disabled=i===""),n.kind==="number"&&(t.previousElementSibling.textContent=i+n.unit),n.kind==="color"&&(t.previousElementSibling.textContent=i),H()},a("#controls").onclick=e=>{const t=e.target.closest("button");if(!t)return;const o=t.dataset;o.clear&&(qt(o.clear,null),Te()),o.unset&&(w(),delete s.options[o.unset],M()),o.variant&&a("#"+o.variant).click(),o.fill&&(o.fill==="Image"?a("#picture").click():zt(o.fill)),o.layerAction&&Na(t),t.id==="ruleAdd"&&Ja(),t.id==="viewFile"&&Ua()},a("#controls").onchange=e=>{const t=e.target,o=t.dataset.part;if(t.dataset.hex){t.value=t.nextElementSibling.value,t.removeAttribute("aria-invalid"),T="";return}if(t.id==="picture"){Da(t.files[0]),t.value="";return}if(t.closest(".ink")){T="",t.value=O(b)[s.mode][t.closest(".ink").dataset.role],t.removeAttribute("aria-invalid");return}if(t.id==="palette"){w();for(const n of z){const i=s.parts[n]||s.id;i===t.value?delete s.parts[n]:s.parts[n]=i}s.id=t.value,M();return}if(!o&&!["preset","own"].includes(t.id)){T="";return}w(),o?t.value?s.parts[o]=t.value:delete s.parts[o]:t.id==="own"?s.own=t.checked:t.value&&(s.options={...s.options,...Nt[t.value].options}),M()};function ge(e){a("#dialogBody").innerHTML=e,U.showModal()}async function Ke(e){try{return await navigator.clipboard.writeText(e),P("Copied"),!0}catch{return window.prompt("Copy this text",e),!1}}function Ga(){const{id:e,parts:t,own:o,options:n}=s,i=z.some(u=>t[u]),l=Object.keys(dt(n)).length>0||i?ct(i?ya(e,t):e,n,i):e;ge(`<h1>Get theme</h1><p>In T3 Code, open Settings \u2192 Appearance \u2192 Add theme and choose the downloaded file.</p>
- <label>Theme name<input id="exportName" maxlength="48" value="${S(b.name)}"></label>
- <button class="primary" id="save">${$("download")}Download JSON</button>
- <h3>Or install from a terminal</h3><textarea readonly id="cmd"></textarea><button id="copyCmd">Copy command</button><p>T3 Code reads up to 32 theme files. Both appearances are included.</p>`);const c=()=>a("#exportName").value.trim()===b.name?n:{...n,name:a("#exportName").value.trim()},d=()=>{const u=!!a("#exportName").value.trim();a("#save").disabled=a("#copyCmd").disabled=!u,a("#cmd").value=u?xa(e,c(),{remote:!0,parts:t,own:o}):""};a("#exportName").oninput=d,d(),a("#save").onclick=()=>{const u=c(),p=lt(E,u),f=document.createElement("a");f.download=(u===n?l:ct(e,u))+".json",f.href=URL.createObjectURL(new Blob([JSON.stringify(p,null,2)+`
-`],{type:"application/json"})),f.click(),setTimeout(()=>URL.revokeObjectURL(f.href),3e3),U.close()},a("#copyCmd").onclick=()=>Ke(a("#cmd").value)}function Wt(){const e=a("#screen").classList.toggle("compare");m(a("#compare"),e),e?yt("#before",bt):a("#before").replaceChildren()}const ae={close:()=>U.close(),download:Ga,share:async()=>{await Ke(location.href)&&(s.options.css||te().some(e=>e.kind==="Image"))&&P("Link excludes local CSS and images. Share JSON for the complete theme.")},reset:()=>{w(),s.options={},s.parts={},s.own=!1,M()},left:()=>ze(-1),right:()=>ze(1),shuffle:()=>{if(g){_e();return}const e=pe.filter(t=>t.id!==s.id);e.length?Je(e[Math.floor(Math.random()*e.length)].id):P("Try a broader filter")},undo:()=>Dt(_,Le),redo:()=>Dt(Le,_),expand:Mt,compare:Wt,library:()=>qe("library"),edit:()=>qe("edit"),closePanel:F,closeLib:F,heart:()=>{const e=s.id;I=I.includes(e)?I.filter(t=>t!==e):[...I,e];try{localStorage.t3ThemesSaved=JSON.stringify(I)}catch{P("Saved for this session only")}m(a("#heart"),I.includes(e)),ee()},help:()=>ge('<h1>Studio guide</h1><p>Use Presets to mix artwork, edge lights, animation and finishes. Select a chip in Your mix to fine-tune it. Use Create to generate a palette, choose a backdrop and name your theme. Choose Simple for quick decisions or Advanced for independent colours, layers, typography, motion and CSS. Switch at any time to keep editing the same theme. Save stores a version under My themes in this browser.</p><p>Choose a base in Library. The Inspector keeps your adjustments as you switch themes. Compare splits the preview between the original and your version. Drag the divider to reveal either side.</p><p>Hearts save base themes on this device. Copy a link to keep a mix. Links leave out custom CSS and local images. Use Get theme to include them in the JSON. My themes can export an editable project to use on another device.</p><p><kbd>/</kbd> Search \xB7 <kbd>\u2190 \u2192</kbd> Family \xB7 <kbd>F</kbd> Focus \xB7 <kbd>C</kbd> Compare \xB7 <kbd>\u2318 / Ctrl Z</kbd> Undo</p><p>Previews use a mock T3 Code window. Text, code and terminal ratios use the foreground and background colours before artwork.</p><a href="https://github.com/mako-code/t3code-themes" target="_blank" rel="noopener">Repository and installation guide \u2197</a>')};for(let[e,t]of Object.entries(ae))a("#"+e).onclick=t;for(let e of["light","dark"])a("#"+e).onclick=()=>{ht=!0,s.mode=e,M()};a("#frame").onchange=e=>{s.frame=e.target.value,M()},a("#divider").oninput=e=>a("#screen").style.setProperty("--split",e.target.value+"%"),a("#query").oninput=()=>{ee(),a("#rows").scrollTop=0},a("#query").onkeydown=e=>{e.key==="Enter"&&pe.length&&(Je(pe[0].id),a("#query").blur())},a("#family").onchange=a("#query").oninput,document.addEventListener("click",e=>{const t=e.target.closest("[data-theme]");t&&Je(t.dataset.theme),e.target.matches("#tabs button")&&(D=e.target.textContent,be(),a("#controls").scrollTop=0),e.target.matches("#filters button")&&(ue=e.target.textContent,a("#family").value="",ee(),a("#rows").scrollTop=0),!C.matches&&e.target.closest("main")&&!e.target.closest(".mobile,#tune")&&F()}),document.addEventListener("keydown",e=>{if(!U.open){if(e.key==="Escape"&&document.body.classList.contains("expanded")){Ne(!1);return}if(e.key==="Escape"&&k&&!document.body.classList.contains("focus")){se(!1);return}if(e.key==="Escape"){F(),document.body.classList.contains("focus")&&ae.expand();return}if(!e.target.matches("input,select,textarea")){if(e.ctrlKey||e.metaKey){e.key.toLowerCase()==="z"&&(e.preventDefault(),e.shiftKey?ae.redo():ae.undo());return}if(e.key==="/"){if(e.preventDefault(),C.matches&&k&&Re(!1),k){a("#mixSearch").focus();return}document.body.classList.contains("focus")&&ae.expand(),document.body.dataset.panel!=="library"&&ae.library(),a(g?"#findArt":"#query").focus()}(e.key==="ArrowRight"||e.key==="ArrowLeft")&&ze(e.key==="ArrowRight"?1:-1),e.key==="f"&&ae.expand(),e.key==="c"&&j&&Wt()}}});const Qt=["#f18158","#d95878","#bc81ef","#737cdb","#388aba","#1b9d92","#80aa53","#d7972e"],Zt=[["Quiet","coal-dust","Subdued surfaces"],["Crisp","ultramarine","Sharp contrast"],["Warm","apricot-jam","Soft paper tones"],["Deep","plunge","Rich shadows"]],G=["plain","alpenglow","moon-jelly","torii","ginkgo","canopy","pixel-overworld","chromatic","wind-country","hanami","longplay","sea-turtle"].map(e=>"t3-"+e);let g=!1,Yt="",ve=[];try{ve=JSON.parse(localStorage.t3Drafts||"[]").filter(e=>e.state&&Object.hasOwn(K,e.state.id))}catch{}const Wa='<div class="workspace"><button id="browse">Browse</button><button id="create">Create</button><button id="presets">Presets</button><button id="drafts">My themes</button></div>';a(".brand").insertAdjacentHTML("afterend",Wa),a(".mobile").insertAdjacentHTML("afterbegin",'<button id="createSmall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V19M5 12H19"/></svg><span>Create</span></button><button id="presetsSmall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8L12 3L21 8L12 13ZM3 12L12 17L21 12M3 16L12 21L21 16"/></svg><span>Presets</span></button><button id="draftsSmall"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6Q3 4 5 4H10L13 7H19Q21 7 21 9V18Q21 20 19 20H5Q3 20 3 18ZM3 10H21"/></svg><span>My themes</span></button>'),a("#title .tools").insertAdjacentHTML("afterbegin",'<button id="keep">Save</button>'),a("#panel").insertAdjacentHTML("afterend",'<aside id="builder"><h2>Create a theme <button id="closeBuild" aria-label="Close controls">'+$("close")+'</button></h2><div id="maker"></div></aside>'),a("#collection").insertAdjacentHTML("afterend",'<aside id="gallery"><h2>Backdrop <small>194</small><button id="closeArt" aria-label="Close backdrops">'+$("close")+'</button></h2><label class="search">'+$("search")+'<input id="findArt" placeholder="Find a backdrop" type="search" aria-label="Search backdrops"></label><div id="art"></div></aside>');const oe=document.createElement("div");oe.className="seg",oe.id="depth",oe.setAttribute("role","group"),oe.setAttribute("aria-label","Editor mode"),oe.innerHTML='<button id="simple">Simple</button><button id="advanced">Advanced</button>';const Qa=[oe,a("#maker"),a("#tabs"),a("#controls"),a("#stats")];function Kt(e){V=e,document.body.classList.toggle("detailed",e==="advanced");for(const t of["simple","advanced"])m(a("#"+t),t===e);a("#tune").innerHTML=(e==="simple"?"Advanced controls":"Simple controls")+" "+$("right")}function Xt(e){e!==V&&(Kt(e),T="",be(),et(),H(),B(a(e==="simple"?"#maker":"#controls"),0,12))}oe.onclick=e=>{const t=e.target.closest("button");t&&Xt(t.id)};function _t(e){w("name");const t=e.trim();t?s.options.name=t:delete s.options.name,a("#title h1").textContent=t||A(s.id),document.title=(t||A(s.id))+" \xB7 T3 Theme Studio",H()}const W=e=>e[Math.floor(Math.random()*e.length)];function Xe(e,t){const[o,n,i]=e.slice(1).match(/../g).map(d=>parseInt(d,16)/255),r=Math.max(o,n,i),l=r-Math.min(o,n,i);if(l<.025)return e;const c=(r===o?(n-i)/l:r===n?2+(i-o)/l:4+(o-n)/l)*60+t;return"#"+[0,8,4].map(d=>{const u=(d+c/30+24)%12;return Math.round(255*(.57-.29*Math.max(-1,Math.min(u-3,9-u,1)))).toString(16).padStart(2,"0")}).join("")}function St(e,t){Object.assign(s.options,{accent:e,accent2:Xe(e,t),tint:e})}function ye(e){k&&E&&se(!1),document.body.classList.contains("focus")&&Mt();const t=g!==e;g=e,m(a("#browse"),!e),a("#createSmall span").textContent=e?"Browse":"Create",a("#createSmall path").setAttribute("d",e?"M4 4H10V10H4ZM14 4H20V10H14ZM4 14H10V20H4ZM14 14H20V20H14Z":"M12 5V19M5 12H19"),document.body.classList.toggle("creating",e),F();for(const n of["create","createSmall"])m(a("#"+n),e);a("#library").setAttribute("aria-label",e?"Backdrops":"Library"),a("#edit").setAttribute("aria-label",e?"Style":"Edit"),a("#library").lastElementChild.textContent=e?"Backdrops":"Library",a("#edit").lastElementChild.textContent=e?"Style":"Edit",a("#shuffle").title=e?"Generate another combination":"Random theme",a("#shuffle").setAttribute("aria-label",a("#shuffle").title);const o=a(e?"#builder":"#panel");o.append(...Qa),o.querySelector("h2").insertBefore(a("#reset"),o.querySelector("h2 button:last-child")),Kt(V),e||a("#art").replaceChildren(),t&&aa(e)}function _e(e=!1){w();const t="t3-"+W(Zt)[1],o=e?"t3-moon-jelly":W(G),n=W(["Velvet","Wild","Still","Northern","Blue","Silver","Summer","Soft","Quiet"])+" "+W(["Tide","Sky","Orchid","Lake","Bloom","Hour","Light","Reef","Mist"]);s={id:t,mode:s.mode,frame:o==="t3-plain"?"program":"draft",parts:{scene:o},own:!1,options:{name:e?"Blue Lagoon":n,corners:e?1:W([0,1,1.6]),font:e?"system":W(["system","serif","mono"])}},e&&(s.id="t3-plunge"),St(e?"#388aba":W(Qt),e?48:W([40,65,155,205,315])),e&&(V="simple",D="Design"),ye(!0),M()}function $t(){const e=Yt.trim().toLowerCase(),t=s.parts.scene||s.id,n=[...je.scene].sort((i,r)=>(G.includes(i.id)?G.indexOf(i.id):999)-(G.includes(r.id)?G.indexOf(r.id):999)).filter(i=>(i.name+" "+i.group+" "+i.about+(i.id==="t3-plain"?" none blank":"")).toLowerCase().includes(e));a("#art").innerHTML=n.map(i=>`<button data-scene="${i.id}" aria-pressed="${i.all.includes(t)}">${i.id==="t3-plain"?'<div class="plain">\u2205</div>':'<img loading="lazy" alt="" src="scenes/'+i.id+"-"+s.mode+'.webp">'}<span>${i.id==="t3-plain"?"None":S(i.name)}</span></button>`).join("")||"<p>No backdrops found.</p>"}a("#findArt").oninput=e=>{Yt=e.target.value,$t()};function ea(e){w(),s.parts.scene=e,s.frame=e==="t3-plain"?"program":"draft",F(),M()}a("#art").onclick=e=>{const t=e.target.closest("[data-scene]");t&&ea(t.dataset.scene)};function Za(){const e=O(b)[s.mode];return["canvas","surfaceRaised","accent","text"].map(t=>'<button title="Copy '+t+' colour" aria-label="Copy '+t+" "+e[t]+'" data-copy="'+e[t]+'" style="background:'+e[t]+";color:"+(ut(Ce(e[t]),[255,255,255])>4.5?"white":"black")+'">'+e[t].slice(0,7)+"</button>").join("")}a("#colourLine").onclick=e=>{e.target.dataset.copy&&Ke(e.target.dataset.copy)};function Ya(){const e=O(b)[s.mode];a("#colourLine").innerHTML=Za();const t=ut(Ce(e.text),Ce(e.canvas));a("#second").value=s.options.accent2||e.accent.slice(0,7),a("#secondHex").textContent=a("#second").value,a("#legible").textContent=t.toFixed(1)+":1 \xB7 "+(t<4.5?"Check text contrast":"Text contrast"),g&&(a("#about").textContent=A(s.id)+" palette \xB7 "+(s.parts.scene==="t3-plain"?"No backdrop":A(s.parts.scene||s.id)+" backdrop"))}function et(){g&&(!C.matches||document.body.dataset.panel==="library")&&$t();const e=s.options,t=a("#maker"),o=t.scrollTop,n=(r,l,c)=>`<div class="seg">${l.map(([d,u])=>`<button data-set="${r}" data-pick="${d}" aria-pressed="${d===c}">${u}</button>`).join("")}</div>`,i=e.accent||O(E)[s.mode].accent.slice(0,7);t.innerHTML=`<label class="caption">Name<input id="projectName" maxlength="48" value="${S(e.name||"")}" placeholder="${S(A(s.id))}"></label>
- <h3>Starting palette</h3><div id="styles">${Zt.map(([r,l,c])=>`<button data-style="t3-${l}" title="${c}" aria-pressed="${s.id==="t3-"+l}"><span class="sample">${gt("t3-"+l,s.mode)}</span>${r}</button>`).join("")}</div>
- <h3>Accent colour</h3><div id="seeds">${Qt.map(r=>`<button data-seed="${r}" aria-label="Use ${r}" aria-pressed="${r===i}" style="background:${r}"></button>`).join("")}</div>
- <div class="hex"><input id="customSeed" type="color" aria-label="Pick an accent" value="${i}"><input id="hexSeed" aria-label="Accent hex" maxlength="7" spellcheck="false" value="${i}"><button id="pair">New pairing</button></div>
- <label class="field color">Second accent<code id="secondHex"></code><input id="second" type="color"></label>
- <h3>Typeface</h3>${n("font",[["system","System"],["serif","Serif"],["mono","Mono"]],e.font||"system")}
- <h3>Corners</h3>${n("corners",[[0,"Square"],[1,"Soft"],[1.6,"Round"]],e.corners??1)}
- <label class="field boolean">Motion<input id="animate" type="checkbox" ${e.motion===!1?"":"checked"}></label>
- <button class="primary" id="surprise">${$("shuffle")} Generate another</button>`,t.scrollTop=o,a("#projectName").oninput=r=>_t(r.target.value),a("#second").oninput=r=>{w("second"),e.accent2=r.target.value,H()},a("#animate").onchange=r=>{w(),e.motion=r.target.checked,H()},a("#customSeed").oninput=r=>{w("seed"),St(r.target.value,55),a("#hexSeed").value=r.target.value,N("[data-seed]").forEach(l=>m(l,l.dataset.seed===r.target.value)),H()},a("#hexSeed").oninput=r=>{const l=r.target.value.replace(/^#/,"");if(!/^[a-f0-9]{6}$/i.test(l)){r.target.setAttribute("aria-invalid","true");return}r.target.removeAttribute("aria-invalid"),a("#customSeed").value="#"+l,a("#customSeed").dispatchEvent(new Event("input"))},t.onchange=()=>{T=""},t.onclick=r=>{const l=r.target.closest("button");if(!l)return;const c=l.dataset;if(l.id==="surprise"){_e();return}w(),c.style&&(s.id=c.style),c.seed&&St(c.seed,c.seed==="#f18158"?-48:55),c.set&&(e[c.set]=c.set==="corners"?+c.pick:c.pick),l.id==="pair"&&(e.accent2=Xe(i,W([37,90,153,225,314].filter(d=>Xe(i,d)!==e.accent2)))),M()}}function ta(e){try{return localStorage.t3Drafts=JSON.stringify(e),ve=e,!0}catch{return P("Unable to save in this browser. Download the JSON instead."),!1}}function Ka(){j&&(ge(`<h1>Save a version</h1><p>Stored in this browser, including both appearances and your local CSS.</p><form id="saveForm"><label>Name<input id="versionName" maxlength="48" required value="${S(s.options.name||A(s.id))}"></label><button class="primary">Save to My themes</button></form>`),a("#versionName").select(),a("#saveForm").onsubmit=e=>{e.preventDefault();const t=a("#versionName").value.trim();if(!t)return;const o=structuredClone(s);o.options.name=t;const n={title:t,depth:V,state:o,time:Date.now(),colors:["canvas","surfaceRaised","accent","text"].map(i=>O(b)[s.mode][i])};U.close(),ta([n,...ve])&&(w(),s=structuredClone(o),M(),P("Saved to My themes"))})}function Xa(){if(!j)return;const e=JSON.stringify({format:"t3studio",version:1,depth:V,state:s},null,2),t=document.createElement("a");t.download=ct(s.id,{name:b.name})+".t3studio",t.href=URL.createObjectURL(new Blob([e],{type:"application/json"})),t.click(),setTimeout(()=>URL.revokeObjectURL(t.href),3e3)}async function _a(e){if(!e)return;const t=a("#fileStatus");try{if(e.size>2e6)throw Error("Choose a project under 2 MB.");const o=JSON.parse(await e.text());let n,i="advanced",r="Design";const l=()=>{throw Error("Choose a valid Studio project or T3 theme JSON.")};if(o.format==="t3studio"){const u=o.state;(o.version!==1||!u||!Object.hasOwn(K,u.id)||!Object.hasOwn(ce,u.frame)||!["dark","light"].includes(u.mode))&&l();const p={},f={};for(const v of z)u.parts?.[v]&&((typeof u.parts[v]!="string"||!Object.hasOwn(K,u.parts[v]))&&l(),p[v]=u.parts[v]);for(const[v,y]of Object.entries(u.options||{})){Object.hasOwn(le,v)||l();const Y=le[v];Y.kind==="number"&&(!Number.isFinite(y)||y<Y.min||y>Y.max)&&l(),Y.kind==="boolean"&&typeof y!="boolean"&&l(),!["number","boolean"].includes(Y.kind)&&typeof y!="string"&&l(),Y.kind==="color"&&!/^#[0-9a-f]{6}$/i.test(y)&&l(),v==="effects"&&Be(y),f[v]=y}n={id:u.id,frame:u.frame,mode:u.mode,own:!!u.own,parts:p,options:f},o.depth==="simple"&&(i="simple")}else{(!o.colors||!["dark","light"].includes(o.appearance))&&l();const u=[];for(const[p,f]of Object.entries(O(b||E))){const v=p===o.appearance?o.colors:o.variants?.[p];for(const y of Object.keys(f))typeof v?.[y]=="string"&&/^#[a-f\d]{6}([a-f\d]{2})?$/i.test(v[y])&&u.push(p+"."+y+"="+v[y])}u.length||l(),n=structuredClone(s),n.options.tokens=u.join(","),typeof o.name=="string"&&(n.options.name=o.name.slice(0,48)),r="Colour"}const[c,...d]=await Promise.all([Ve(n.id),...z.map(u=>n.parts[u]?Ve(n.parts[u]):null)]);if(lt(Rt(c,Object.fromEntries(z.map((u,p)=>[u,d[p]||void 0])),{own:n.own}),n.options),!U.open||!t.isConnected)return;U.close(),w(),s=n,D=r,V=i,Ge="",fe="All",he=!1,L=0,ye(!0),await M(),a("#controls").scrollTop=0,P(o.format==="t3studio"?"Opened project":"Imported palette")}catch(o){t.textContent=o.name==="SyntaxError"?"This file could not be read as JSON.":o.message}finally{a("#openProject")&&(a("#openProject").value="")}}function eo(){ge(`<h1>My themes</h1><p>Versions saved in this browser. Open one to edit a copy.</p><div class="projectTools"><button id="openFile">Open file</button><button id="port" ${j?"":"disabled"}>Export project</button><input id="openProject" type="file" accept=".t3studio,.json" hidden></div><p id="fileStatus" role="status">Open a Studio project or use a T3 theme JSON as a palette.</p><div id="versions"></div><button id="fresh" class="primary">Create a theme</button>`);const e=()=>a("#versions").innerHTML=ve.map(({title:t,time:o,state:n,colors:i},r)=>`<div><button data-load="${r}"><span class="sample">${i?.every(l=>/^#[0-9a-f]{6}$/i.test(l))?i.map(l=>`<i style="background:${l}"></i>`).join(""):gt(n.id,n.mode)}</span><span>${S(t)}<small>${new Date(o).toLocaleString()}</small></span></button><button data-delete="${r}">Delete</button></div>`).join("")||"<p>Use Save next to the theme name to keep your first version.</p>";e(),a("#port").onclick=Xa,a("#openFile").onclick=()=>a("#openProject").click(),a("#openProject").onchange=t=>_a(t.target.files[0]),a("#fresh").onclick=()=>{U.close(),_e(!0)},a("#versions").onclick=t=>{const o=t.target.closest("button");if(o){if(o.dataset.load){const n=ve[+o.dataset.load];U.close(),w(),V=n.depth||"advanced",ye(!0),s=structuredClone(n.state),M();return}if(o.dataset.delete){if(o.textContent!=="Confirm"){o.textContent="Confirm";return}ta(ve.filter((n,i)=>i!==+o.dataset.delete))&&e()}}}}a("#keep").onclick=Ka,a("#drafts").onclick=a("#draftsSmall").onclick=eo,a("#browse").onclick=()=>{g&&(ye(!1),M())},a("#create").onclick=()=>{g||a("#createSmall").click()},a("#createSmall").onclick=()=>{!g&&!Object.keys(dt(s.options)).length&&!Object.keys(s.parts).length?_e(!0):(ye(!g),M()),C.matches&&g&&qe("edit")},a("#closeBuild").onclick=a("#closeArt").onclick=F,a("#tune").onclick=()=>{Xt(V==="simple"?"advanced":"simple"),innerWidth<=1100&&qe("edit")};const ie=document.documentElement,Oe=matchMedia("(prefers-reduced-motion: reduce)");let xe="dark",tt=!1;try{xe=localStorage.studioSurface||"dark",tt=localStorage.studioMotion==="off"}catch{}const ne=()=>!Oe.matches&&!tt;function at(){ie.dataset.surface=xe,ie.classList.toggle("still",!ne()),document.body.classList.contains("mixing")&&Pe(!1),a("#prefs").innerHTML=$(xe==="light"?"sun":"moon");try{localStorage.studioSurface=xe,localStorage.studioMotion=tt?"off":"on"}catch{}}a("#help").insertAdjacentHTML("beforebegin",x("prefs","Studio appearance","moon")),at(),Oe.onchange=at,a("#prefs").onclick=()=>{ge(`<h1>Appearance</h1><p>Change the Studio interface. Your theme and export stay the same.</p><div class="seg" id="surfaces"><button value="dark">Dark</button><button value="light">Light</button><button value="auto">System</button></div><label class="field boolean">Studio animations<input id="animateStudio" type="checkbox" ${ne()?"checked":""} ${Oe.matches?"disabled":""}></label>${Oe.matches?"<p>Reduced motion is enabled on this device.</p>":""}`);const e=()=>N("#surfaces button").forEach(t=>m(t,t.value===xe));e(),a("#surfaces").onclick=t=>{t.target.value&&(xe=t.target.value,at(),e())},a("#animateStudio").onchange=t=>{tt=!t.target.checked,at()}};const to="cubic-bezier(.19,.85,.25,1)";function q(e,t,o=420,n=0){if(!(!e||!ne()||!e.getClientRects().length))return e.animate(t,{duration:o,easing:to,delay:n,fill:"backwards"})}function B(e,t=0,o=12,n=0){if(C.matches)return q(e,[{opacity:.55},{opacity:1}],160);q(e,[{opacity:.08,translate:t+"px "+o+"px",filter:"blur(3px)"},{opacity:1,translate:"0px 0px",filter:"blur(0px)"}],460,n)}function aa(e){B(a(e?"#gallery":"#collection"),-23,0),B(a(e?"#builder":"#panel"),23,0,45),B(a(e?"#paletteBar":"#related"),0,20,65),q(a("#stage"),[{scale:".968",borderRadius:"46px"},{scale:"1",borderRadius:"21px"}],550)}let oa="",ia="",Ct="",na="";function ao(e){const t=s.parts.scene||s.id;ie.style.setProperty("--tone",e.accent),ie.style.setProperty("--tone2",s.options.accent2||J[s.id][s.mode][3]);const o=t+s.mode;if(o!==Ct){Ct=o;const i=je.scene.find(c=>c.all.includes(t)),r=i&&i.id!=="t3-plain"?"./scenes/"+i.id+"-"+s.mode+".webp":"../screenshots/"+s.id+"/"+s.mode+".webp",l=new Image;l.alt="",l.className="aura",l.onload=()=>{if(o!==Ct)return;const c=N("#stage .aura").at(-1);N("#stage .aura").slice(0,-1).forEach(u=>u.remove()),a("#stage").append(l);const d=q(l,[{opacity:0,scale:"1.24"},{opacity:.78,scale:"1.07"}],580);d?d.onfinish=()=>c?.remove():c?.remove()},l.src=r}ia!==s.id&&(ia=s.id,B(a("#title h1"),0,14),B(a("#about"),0,9,38));const n=s.id+"-"+s.mode+"-"+s.frame;na!==n&&(na=n,q(a("#screen"),[{scale:".982"},{scale:"1"}],500))}function oo(e){if(e!=="#after"||C.matches)return;const t=JSON.stringify([s.id,s.parts,s.frame,s.mode,s.options.accent]);if(t===oa||(oa=t,!a("#after iframe")||!ne()||document.activeElement?.type==="color"||document.activeElement?.id==="hexSeed"))return;a("#ghost")?.remove();const n=document.createElement("div"),i=a("#after");i.id="ghost",n.id="after",i.before(n);const r=q(i,[{clipPath:"inset(0 0 0 0 round 0px)",opacity:1},{clipPath:"inset(0 0 0 100% round 36px)",opacity:.12}],510);r?r.onfinish=()=>i.remove():i.remove()}function io(e){if(!e||!ne())return;const t=e.closest(".seg");if(!t)return;const o=t.querySelector("[aria-pressed=true]");if(!o||o===e)return;const n=o.getBoundingClientRect(),i=e.getBoundingClientRect(),r=document.createElement("i");r.className="slider",t.append(r),Object.assign(r.style,{left:e.offsetLeft+"px",top:e.offsetTop+"px",width:i.width+"px",height:i.height+"px"});const l=q(r,[{transform:"translateX("+(n.left-i.left)+"px) scaleX("+n.width/i.width+")"},{transform:"translateX(0) scaleX(1)"}],315);l?l.onfinish=()=>r.remove():r.remove()}document.addEventListener("click",e=>{const t=e.target.closest("button");t&&(io(t),t.closest("#tabs")&&requestAnimationFrame(()=>B(a("#controls"),9,0)),t.matches("#edit,#library")&&requestAnimationFrame(()=>B(a(t.id==="edit"?g?"#builder":"#panel":g?"#gallery":"#collection"),0,20)),(t.id==="shuffle"||t.id==="surprise")&&q(t.querySelector("svg"),[{rotate:"0deg"},{rotate:"360deg"}],530),t.id==="heart"&&q(t.querySelector("svg"),[{scale:1},{scale:1.28},{scale:1}],330),t.closest("#filters")&&requestAnimationFrame(()=>B(a("#rows"),0,11)))},!0),a("#screen").insertAdjacentHTML("beforeend",'<span id="handle">\u2039 \u203A</span>');function Mt(){const e=a("#stage"),t=e.getBoundingClientRect();F(),m(a("#expand"),document.body.classList.toggle("focus"));const o=e.getBoundingClientRect();q(e,[{transformOrigin:"0 0",transform:"translate("+(t.left-o.left)+"px,"+(t.top-o.top)+"px) scale("+t.width/o.width+","+t.height/o.height+")",borderRadius:"34px"},{transformOrigin:"0 0",transform:"translate(0,0) scale(1)",borderRadius:"21px"}],490),document.body.classList.contains("focus")||aa(g)}const Ae=new Map(Fe.map(e=>[e.id,e]));let k=!1,Ee="Composer",R="",Q=!1,Z=!1,X=new Set;try{X=new Set(JSON.parse(localStorage.studioPresetStars||"[]").filter(e=>Ae.has(e)))}catch{}const we=()=>Be(s.options.effects||fa(b||E)),Lt=Object.entries(re),no=["All",...new Set(Lt.map(([,e])=>e[1]))];a("#space").insertAdjacentHTML("beforeend",`<aside id="mixLibrary" aria-label="Preset library">
- <h2>Presets <small id="mixCount"></small>${x("closeMix","Close presets","close")}</h2>
- <label class="search">${$("search")}<input type="search" id="mixSearch" placeholder="Search all ${Fe.length} presets" aria-label="Search presets"><kbd>/</kbd></label>
- <div class="seg" id="mixGroups">${no.map(e=>"<button>"+e+"</button>").join("")}</div>
- <div class="mixFilters"><select id="mixSlot" aria-label="Filter by component"></select><button id="mixStar" title="Favourites" aria-label="Favourite presets">${$("heart")}</button><button id="mixApplied">In use</button></div>
- <div id="mixResults"></div></aside>`),a(".bar").insertAdjacentHTML("afterend",`<section id="mixShelf" aria-label="Your mix">
+function codePanel() {
+  return `<h3>Custom CSS</h3><small>Rendered live in the preview. Saved with local versions and the downloaded theme.</small>
+ ${ruleBuilder()}<label class="part">Insert<select id="snippets">${
+   opt('', 'Choose a selector') +
+   Object.keys(examples)
+     .map((n) => opt(n, n))
+     .join('')
+ }</select></label>
+ <textarea data-option="css" id="cssEditor" aria-label="Custom CSS" placeholder=".chat-markdown { … }" autocapitalize="off" spellcheck="false">${esc(state.options.css || '')}</textarea>
+ <small id="budget"></small><meter id="sizeMeter" min="0" max="${CSS_LIMIT}" low="85000" high="96000" optimum="0"></meter>
+ <h3>Theme file</h3><button class="viewFile" id="viewFile">Inspect generated JSON ${icon('right')}</button>`
+}
+function showCode() {
+  if (!ready) return
+  show(
+    '<h1>Theme JSON</h1><p>Both appearances and all custom layers are included.</p><textarea id="fullJSON" aria-label="Generated theme JSON" readonly></textarea><button id="copyJSON" class="primary">Copy JSON</button>',
+  )
+  $('#fullJSON').value = JSON.stringify(out, null, 2)
+  $('#copyJSON').onclick = () => copy($('#fullJSON').value)
+}
+
+function controls() {
+  const el = $('#controls'),
+    top = el.scrollTop,
+    info = describe(base),
+    c = roles(base)[state.mode]
+  const values = {
+    ...info,
+    corners: 1,
+    leading: 1.5,
+    messagePad: 12,
+    messageWidth: 85,
+    weight: 400,
+    codeSize: 13,
+    composerCorners: info.corners.card,
+    rowCorners: info.corners.control,
+    tint: c.canvas,
+    accent: c.accent,
+    cardCorners: info.corners.card,
+    buttonCorners: info.corners.button,
+    controlCorners: info.corners.control,
+  }
+  all('#tabs button').forEach((b) => pressed(b, b.textContent === tab))
+  const part = (k, l) =>
+    `<label class="part">${l}<select data-part="${k}">${opt('', 'Original') + sets[k].map((p, i) => opt(p.id, p.name || (p.feel ? p.feel + ' · ' + p.ms + 'ms' : p.kind + ' · ' + p.r[0] + 'px') + ' · ' + name(p.id), sets[k].find((b) => b.all.includes(state.parts[k]))?.id)).join('')}</select></label>`
+  const scene = sets.scene.find((b) => b.all.includes(state.parts.scene || state.id))
+  const label = `<label class="caption">Name<input id="advName" maxlength="48" value="${esc(state.options.name || '')}" placeholder="${esc(name(state.id))}"></label>`
+  if (tab === 'Layers') el.innerHTML = layerPanel()
+  else if (tab === 'CSS') el.innerHTML = codePanel()
+  else
+    el.innerHTML =
+      (tab === 'Design'
+        ? label +
+          `<h3>Mix parts</h3><label class="part">Palette<select id="palette">${kit.palettes.map((p) => opt(p.id, p.name, state.id)).join('')}</select></label><div class="back">${scene.id === 't3-plain' ? '<div class="blank">Aa</div>' : '<img alt="" src="scenes/' + scene.id + '-' + state.mode + '.webp">'}${part('scene', 'Backdrop')}</div>
+ ${state.parts.scene ? '<label class="field boolean">Keep drawing colours<input id="own" type="checkbox" ' + (state.own ? 'checked' : '') + '></label>' : ''}
+ ${part('form', 'Shape') + part('feel', 'Motion')}
+ <label class="part">Preset<select id="preset">${
+   opt('', 'Apply…') +
+   Object.entries(PRESETS)
+     .filter(([id]) => id !== 'shipped')
+     .map(([v, p]) => opt(v, p.label))
+     .join('')
+ }</select></label>`
+        : '') +
+      sections[tab]
+        .map(
+          ([label, fields]) =>
+            '<h3>' +
+            label +
+            '</h3>' +
+            fields
+              .split(' ')
+              .map((k) =>
+                k === 'colors'
+                  ? '<details><summary>Replace matching colours</summary><small>Recolour all roles and artwork that use the same value.</small>' +
+                    field(k, values) +
+                    '</details>'
+                  : field(k, values),
+              )
+              .join(''),
+        )
+        .join('') +
+      (tab === 'Type'
+        ? '<datalist id="fonts">' +
+          Object.keys(FONTS)
+            .map((f) => opt(f, f))
+            .join('') +
+          '</datalist>'
+        : '')
+  if (tab === 'Colour')
+    el.insertAdjacentHTML(
+      'afterbegin',
+      paletteChooser() +
+        roleBrowser() +
+        '<details id="colourTools"><summary>Palette and lighting</summary></details>',
+    )
+  if (tab === 'Colour') {
+    const group = $('#colourTools')
+    while (group.nextElementSibling) group.append(group.nextElementSibling)
+    $('.inks').before(group)
+    drawRoles()
+  }
+  el.scrollTop = top
+  syncRole()
+}
+$('#controls').oninput = (e) => {
+  const x = e.target,
+    k = x.dataset.option
+  if (ruleInput(x) || tokenInput(x) || layerInput(x)) return
+  if (x.id === 'advName') {
+    setTitle(x.value)
+    return
+  }
+  if (x.id === 'snippets' && x.value) {
+    const area = $('#cssEditor')
+    area.value += (area.value ? '\n\n' : '') + examples[x.value]
+    x.value = ''
+    last = ''
+    area.dispatchEvent(new Event('input', { bubbles: true }))
+    area.focus()
+    area.scrollTop = area.scrollHeight
+    return
+  }
+  if (!k) return
+  remember(x.type === 'checkbox' ? '' : k)
+  const o = OPTIONS[k],
+    v = x.type === 'checkbox' ? x.checked : x.type === 'range' ? +x.value : x.value
+  if (v === '') delete state.options[k]
+  else state.options[k] = v
+  const undo = x.closest('.setting')?.querySelector('[data-unset]')
+  if (undo) undo.disabled = v === ''
+  if (o.kind === 'number') x.previousElementSibling.textContent = v + o.unit
+  if (o.kind === 'color') x.previousElementSibling.textContent = v
+  update()
+}
+$('#controls').onclick = (e) => {
+  const b = e.target.closest('button')
+  if (!b) return
+  const d = b.dataset
+  if (d.clear) {
+    applyRole(d.clear, null)
+    drawRoles()
+  }
+  if (d.unset) {
+    remember()
+    delete state.options[d.unset]
+    render()
+  }
+  if (d.variant) $('#' + d.variant).click()
+  if (d.fill) {
+    if (d.fill === 'Image') $('#picture').click()
+    else newLayer(d.fill)
+  }
+  if (d.layerAction) actLayer(b)
+  if (b.id === 'ruleAdd') addRule()
+  if (b.id === 'viewFile') showCode()
+}
+$('#controls').onchange = (e) => {
+  const x = e.target,
+    k = x.dataset.part
+  if (x.dataset.hex) {
+    x.value = x.nextElementSibling.value
+    x.removeAttribute('aria-invalid')
+    last = ''
+    return
+  }
+  if (x.id === 'picture') {
+    picture(x.files[0])
+    x.value = ''
+    return
+  }
+  if (x.closest('.ink')) {
+    last = ''
+    x.value = roles(out)[state.mode][x.closest('.ink').dataset.role]
+    x.removeAttribute('aria-invalid')
+    return
+  }
+  if (x.id === 'palette') {
+    remember()
+    for (const part of keys) {
+      const use = state.parts[part] || state.id
+      if (use === x.value) delete state.parts[part]
+      else state.parts[part] = use
+    }
+    state.id = x.value
+    render()
+    return
+  }
+  if (!k && !['preset', 'own'].includes(x.id)) {
+    last = ''
+    return
+  }
+  remember()
+  if (k) {
+    if (x.value) state.parts[k] = x.value
+    else delete state.parts[k]
+  } else if (x.id === 'own') state.own = x.checked
+  else if (x.value) state.options = { ...state.options, ...PRESETS[x.value].options }
+  render()
+}
+function show(html) {
+  $('#toast').textContent = $('#dialogStatus').textContent = ''
+  $('#dialogBody').innerHTML = html
+  modal.setAttribute('aria-label', $('#dialogBody h1')?.textContent || 'Studio')
+  modal.showModal()
+  modal.scrollTop = 0
+}
+async function copy(text) {
+  try {
+    await navigator.clipboard.writeText(text)
+    notify('Copied')
+    return true
+  } catch {
+    window.prompt('Copy this text', text)
+    return false
+  }
+}
+function getTheme() {
+  const { id, parts, own, options } = state,
+    mixed = keys.some((k) => parts[k]),
+    modified = Object.keys(changed(options)).length > 0
+  const file = modified || mixed ? customId(mixed ? mixId(id, parts) : id, options, mixed) : id
+  show(`<h1>Get theme</h1>
+ <p>One JSON file includes light and dark modes.</p>
+ <label>Theme name<input id="exportName" maxlength="48" value="${esc(out.name)}"></label>
+ <button class="primary" id="save">${icon('download')}Download JSON</button>
+ <button id="copyLink">${icon('share')}Copy Studio link</button>
+ ${options.css || stack().some((l) => l.kind === 'Image') ? '<p>Links omit local images and custom CSS. Download the JSON to keep both.</p>' : ''}
+ <p class="guideText">In T3 Code on desktop, open <b>Settings → Appearance → Add theme</b> and choose the file.</p>
+ <details><summary>Install from a terminal</summary><textarea readonly id="cmd" aria-label="Installation command"></textarea><button id="copyCmd">Copy command</button><p>T3 Code reads up to 32 theme files.</p></details>`)
+  $('#copyLink').onclick = async () => {
+    const url = new URL(location.href)
+    const [slug, query] = hash().slice(1).split('?')
+    const params = new URLSearchParams(query)
+    if ($('#exportName').value.trim() !== out.name) params.set('name', $('#exportName').value.trim())
+    url.hash = slug + '?' + params
+    if (await copy(url.href)) $('#copyLink').innerHTML = icon('check') + 'Link copied'
+  }
+  const settings = () =>
+    $('#exportName').value.trim() === out.name ? options : { ...options, name: $('#exportName').value.trim() }
+  const refresh = () => {
+    const valid = !!$('#exportName').value.trim()
+    $('#copyLink').disabled = $('#save').disabled = $('#copyCmd').disabled = !valid
+    $('#copyLink').innerHTML = icon('share') + 'Copy Studio link'
+    $('#cmd').value = valid ? command(id, settings(), { remote: true, parts, own }) : ''
+  }
+  $('#exportName').oninput = refresh
+  refresh()
+  $('#save').onclick = () => {
+    const opts = settings(),
+      data = customize(base, opts),
+      a = document.createElement('a')
+    a.download = (opts === options ? file : customId(id, opts)) + '.json'
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2) + '\n'], { type: 'application/json' }))
+    a.click()
+    setTimeout(() => URL.revokeObjectURL(a.href), 3000)
+    modal.close()
+  }
+  $('#copyCmd').onclick = () => copy($('#cmd').value)
+}
+function toggleCompare() {
+  const active = $('#screen').classList.toggle('compare')
+  pressed($('#compare'), active)
+  if (active) preview('#before', original)
+  else $('#before').replaceChildren()
+}
+const actions = {
+  close: () => modal.close(),
+  download: getTheme,
+  share: async () => {
+    if ((await copy(location.href)) && (state.options.css || stack().some((l) => l.kind === 'Image')))
+      notify('Link excludes local CSS and images. Share JSON for the complete theme.')
+  },
+  reset: () => {
+    remember()
+    state.options = {}
+    state.parts = {}
+    state.own = false
+    render()
+  },
+  left: () => cycle(-1),
+  right: () => cycle(1),
+  shuffle: () => {
+    if (making) {
+      generate()
+      return
+    }
+    const others = items.filter((t) => t.id !== state.id)
+    if (others.length) select(others[Math.floor(Math.random() * others.length)].id)
+    else notify('Try a broader filter')
+  },
+  undo: () => historyMove(past, future),
+  redo: () => historyMove(future, past),
+  expand: focusView,
+  compare: toggleCompare,
+  library: () => openPanel('library'),
+  edit: () => openPanel('edit'),
+  closePanel: closePanels,
+  closeLib: closePanels,
+  heart: () => {
+    const id = state.id
+    saved = saved.includes(id) ? saved.filter((x) => x !== id) : [...saved, id]
+    try {
+      localStorage.t3ThemesSaved = JSON.stringify(saved)
+    } catch {
+      notify('Saved for this session only')
+    }
+    pressed($('#heart'), saved.includes(id))
+    list()
+    notify(saved.includes(id) ? 'Added to favourites' : 'Removed from favourites')
+  },
+  help: () =>
+    show(
+      '<h1>Studio guide</h1><p>Use Presets to mix artwork, edge lights, animation and finishes. Select a chip in Your mix to fine-tune it. Use Create to generate a palette, choose a backdrop and name your theme. Choose Quick edits for quick decisions or Advanced for independent colours, layers, typography, motion and CSS. Switch at any time to keep editing the same theme. Save stores a version under My themes in this browser.</p><p>Choose a base in Library. The editor keeps your adjustments as you switch themes. Compare splits the preview between the original and your version. Drag the divider to reveal either side.</p><p>Hearts save base themes on this device. Copy a link to keep a mix. Links leave out custom CSS and local images. Use Get theme to include them in the JSON. My themes can export an editable project to use on another device.</p><p><kbd>/</kbd> Search · <kbd>← →</kbd> Family · <kbd>F</kbd> Focus · <kbd>C</kbd> Compare · <kbd>⌘ / Ctrl Z</kbd> Undo</p><p>Previews use a mock T3 Code window. Text, code and terminal ratios use the foreground and background colours before artwork.</p><a href="https://github.com/mako-code/t3code-themes" target="_blank" rel="noopener">Repository and installation guide ↗</a>',
+    ),
+}
+for (let [id, fn] of Object.entries(actions)) $('#' + id).onclick = fn
+for (let m of ['light', 'dark'])
+  $('#' + m).onclick = () => {
+    manualMode = true
+    state.mode = m
+    render()
+  }
+$('#frame').onchange = (e) => {
+  state.frame = e.target.value
+  render()
+}
+$('#divider').oninput = (e) => $('#screen').style.setProperty('--split', e.target.value + '%')
+$('#query').oninput = () => {
+  list()
+  $('#rows').scrollTop = 0
+}
+$('#query').onkeydown = (e) => {
+  if (e.key === 'Enter' && items.length) {
+    select(items[0].id)
+    closePanels()
+    $('#query').blur()
+  }
+}
+$('#family').onchange = $('#query').oninput
+document.addEventListener('click', (e) => {
+  const hit = e.target.closest('[data-theme]')
+  if (hit) {
+    select(hit.dataset.theme)
+    if (hit.closest('#rows') && phone.matches && document.body.classList.contains('expanded')) setExpanded(false)
+  }
+  if (e.target.matches('#tabs button')) {
+    tab = e.target.textContent
+    controls()
+    $('#controls').scrollTop = 0
+  }
+  const filterButton = e.target.closest('#filters button')
+  if (filterButton) {
+    filter = filterButton.dataset.filter
+    $('#family').value = ''
+    list()
+    $('#rows').scrollTop = 0
+  }
+})
+document.addEventListener('keydown', (e) => {
+  if (modal.open) return
+  if (e.key === 'Escape' && document.body.classList.contains('expanded')) {
+    setExpanded(false)
+    return
+  }
+  if (e.key === 'Escape' && mixing && !document.body.classList.contains('focus')) {
+    toggleMix(false)
+    return
+  }
+  if (e.key === 'Escape') {
+    if (document.body.classList.contains('focus')) actions.expand()
+    else closePanels()
+    return
+  }
+  if (e.target.matches('input,select,textarea')) return
+  if (e.ctrlKey || e.metaKey) {
+    if (e.key.toLowerCase() === 'z') {
+      e.preventDefault()
+      e.shiftKey ? actions.redo() : actions.undo()
+    }
+    return
+  }
+  if (e.key === '/') {
+    e.preventDefault()
+    if (phone.matches && mixing) showMixSettings(false)
+    if (mixing) {
+      $('#mixSearch').focus()
+      return
+    }
+    if (document.body.classList.contains('focus')) actions.expand()
+    if (document.body.dataset.panel !== 'library') actions.library()
+    $(artOpen ? '#findArt' : '#query').focus()
+  }
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') cycle(e.key === 'ArrowRight' ? 1 : -1)
+  if (e.key === 'f') actions.expand()
+  if (e.key === 'c' && ready) toggleCompare()
+})
+
+// The guided editor and the detailed inspector both edit the export state.
+const seeds = ['#f18158', '#d95878', '#bc81ef', '#737cdb', '#388aba', '#1b9d92', '#80aa53', '#d7972e']
+const styles = [
+  ['Quiet', 'coal-dust', 'Subdued surfaces'],
+  ['Crisp', 'ultramarine', 'Sharp contrast'],
+  ['Warm', 'apricot-jam', 'Soft paper tones'],
+  ['Deep', 'plunge', 'Rich shadows'],
+]
+const scenes = [
+  'plain',
+  'alpenglow',
+  'moon-jelly',
+  'torii',
+  'ginkgo',
+  'canopy',
+  'pixel-overworld',
+  'chromatic',
+  'wind-country',
+  'hanami',
+  'longplay',
+  'sea-turtle',
+].map((x) => 't3-' + x)
+let making = false,
+  sceneQuery = '',
+  drafts = []
+try {
+  drafts = JSON.parse(localStorage.t3Drafts || '[]').filter((d) => d.state && Object.hasOwn(byId, d.state.id))
+} catch {}
+const makeNav = `<nav class="workspace" aria-label="Workspace">${btn('browse', 'Browse', 'library', 'Browse') + btn('create', 'Create', 'plus', 'Create') + btn('presets', 'Presets', 'layers', 'Presets') + btn('drafts', 'My themes', 'folder', 'My themes')}</nav>`
+$('.brand').insertAdjacentHTML('afterend', makeNav)
+$('.mobile').insertAdjacentHTML(
+  'afterbegin',
+  btn('createSmall', 'Create', 'plus', 'Create') +
+    btn('presetsSmall', 'Presets', 'layers', 'Presets') +
+    btn('draftsSmall', 'My themes', 'folder', 'My themes'),
+)
+$('#panel').insertAdjacentHTML(
+  'afterend',
+  '<aside id="builder"><h2>Create a theme <button id="closeBuild" aria-label="Close controls">' +
+    icon('close') +
+    '</button></h2><div id="maker"></div></aside>',
+)
+$('#collection').insertAdjacentHTML(
+  'afterend',
+  '<aside id="gallery"><h2>Backdrops <small>' +
+    kit.backdrops.length +
+    '</small><button id="closeArt" aria-label="Close backdrops">' +
+    icon('close') +
+    '</button></h2><label class="search">' +
+    icon('search') +
+    '<input id="findArt" placeholder="Find a backdrop" type="search" aria-label="Search backdrops"></label><div id="art"></div></aside>',
+)
+$('#gallery h2').insertAdjacentHTML('afterbegin', btn('backThemes', 'Back to themes', 'left'))
+$('#backThemes').onclick = () => libraryView(false)
+$('#closeLib').insertAdjacentHTML(
+  'beforebegin',
+  '<button id="browseArt" title="Browse backdrops">Backdrops ' + icon('right') + '</button>',
+)
+$('#browseArt').onclick = () => libraryView(true)
+const depthSwitch = document.createElement('div')
+depthSwitch.className = 'seg'
+depthSwitch.id = 'depth'
+depthSwitch.setAttribute('role', 'group')
+depthSwitch.setAttribute('aria-label', 'Editor mode')
+depthSwitch.innerHTML = '<button id="simple">Quick edits</button><button id="advanced">Advanced</button>'
+const shared = [depthSwitch, $('#maker'), $('#tabs'), $('#controls'), $('#stats')]
+function setDepth(value) {
+  depth = value
+  document.body.classList.toggle('detailed', value === 'advanced')
+  for (const v of ['simple', 'advanced']) pressed($('#' + v), v === value)
+  $('#tune').innerHTML = (value === 'simple' ? 'Advanced controls' : 'Quick edits') + ' ' + icon('right')
+}
+function switchDepth(v) {
+  if (v === depth) return
+  setDepth(v)
+  last = ''
+  controls()
+  guide()
+  update()
+  enter($(v === 'simple' ? '#maker' : '#controls'), 0, 12)
+}
+depthSwitch.onclick = (e) => {
+  const b = e.target.closest('button')
+  if (b) switchDepth(b.id)
+}
+function setTitle(text) {
+  remember('name')
+  const v = text.trim()
+  if (v) state.options.name = v
+  else delete state.options.name
+  $('#title h1').textContent = v || name(state.id)
+  document.title = (v || name(state.id)) + ' · T3 Theme Studio'
+  update()
+}
+const roll = (xs) => xs[Math.floor(Math.random() * xs.length)]
+function harmony(hex, deg) {
+  const [r, g, b] = hex
+      .slice(1)
+      .match(/../g)
+      .map((x) => parseInt(x, 16) / 255),
+    max = Math.max(r, g, b),
+    delta = max - Math.min(r, g, b)
+  if (delta < 0.025) return hex
+  const hue = (max === r ? (g - b) / delta : max === g ? 2 + (b - r) / delta : 4 + (r - g) / delta) * 60 + deg
+  return (
+    '#' +
+    [0, 8, 4]
+      .map((n) => {
+        const k = (n + hue / 30 + 24) % 12
+        return Math.round(255 * (0.57 - 0.29 * Math.max(-1, Math.min(k - 3, 9 - k, 1))))
+          .toString(16)
+          .padStart(2, '0')
+      })
+      .join('')
+  )
+}
+function useSeed(hex, turn) {
+  Object.assign(state.options, { accent: hex, accent2: harmony(hex, turn), tint: hex })
+}
+function mode(on) {
+  if (mixing && base) toggleMix(false)
+  if (document.body.classList.contains('focus')) focusView()
+  const switched = making !== on
+  making = on
+  pressed($('#browse'), !on)
+  artOpen = on
+  document.body.classList.toggle('artOpen', on)
+  document.body.classList.toggle('creating', on)
+  closePanels()
+  pressed($('#create'), on)
+  $('#shuffle').title = on ? 'Generate another combination' : 'Random theme'
+  $('#shuffle').setAttribute('aria-label', $('#shuffle').title)
+  const dock = $(on ? '#builder' : '#panel')
+  dock.append(...shared)
+  dock.querySelector('h2').insertBefore($('#reset'), dock.querySelector('.sheetSize'))
+  setDepth(depth)
+  if (!on) $('#art').replaceChildren()
+  if (switched) shiftMode(on)
+}
+function generate(first = false) {
+  remember()
+  const id = 't3-' + roll(styles)[1],
+    scene = first ? 't3-moon-jelly' : roll(scenes)
+  const title =
+    roll(['Velvet', 'Wild', 'Still', 'Northern', 'Blue', 'Silver', 'Summer', 'Soft', 'Quiet']) +
+    ' ' +
+    roll(['Tide', 'Sky', 'Orchid', 'Lake', 'Bloom', 'Hour', 'Light', 'Reef', 'Mist'])
+  state = {
+    id,
+    mode: state.mode,
+    frame: scene === 't3-plain' ? 'program' : 'draft',
+    parts: { scene },
+    own: false,
+    options: {
+      name: first ? 'Blue Lagoon' : title,
+      corners: first ? 1 : roll([0, 1, 1.6]),
+      font: first ? 'system' : roll(['system', 'serif', 'mono']),
+    },
+  }
+  if (first) state.id = 't3-plunge'
+  useSeed(first ? '#388aba' : roll(seeds), first ? 48 : roll([40, 65, 155, 205, 315]))
+  if (first) {
+    depth = 'simple'
+    tab = 'Design'
+  }
+  mode(true)
+  render()
+}
+function showArt() {
+  const q = sceneQuery.trim().toLowerCase(),
+    chosen = state.parts.scene || state.id
+  const sorted = [...sets.scene].sort(
+    (a, b) =>
+      (scenes.includes(a.id) ? scenes.indexOf(a.id) : 999) - (scenes.includes(b.id) ? scenes.indexOf(b.id) : 999),
+  )
+  const matches = sorted.filter((s) =>
+    (s.name + ' ' + s.group + ' ' + s.about + (s.id === 't3-plain' ? ' none blank' : ''))
+      .toLowerCase()
+      .includes(q),
+  )
+  $('#gallery h2 small').textContent = matches.length
+  $('#art').innerHTML =
+    matches
+      .map(
+        (s) =>
+          `<button data-scene="${s.id}" aria-pressed="${s.all.includes(chosen)}">${s.id === 't3-plain' ? '<div class="plain">∅</div>' : '<img loading="lazy" alt="" src="scenes/' + s.id + '-' + state.mode + '.webp">'}<span>${s.id === 't3-plain' ? 'None' : esc(s.name)}</span></button>`,
+      )
+      .join('') || '<p>No backdrops found.</p>'
+}
+$('#findArt').oninput = (e) => {
+  sceneQuery = e.target.value
+  showArt()
+  $('#art').scrollTop = 0
+}
+function setScene(id) {
+  remember()
+  state.parts.scene = id
+  state.frame = id === 't3-plain' ? 'program' : 'draft'
+  closePanels()
+  if (phone.matches && !making) {
+    artOpen = false
+    document.body.classList.remove('artOpen')
+  }
+  render()
+}
+$('#art').onclick = (e) => {
+  const hit = e.target.closest('[data-scene]')
+  if (hit) setScene(hit.dataset.scene)
+}
+function swatches() {
+  const c = roles(out)[state.mode]
+  return ['canvas', 'surfaceRaised', 'accent', 'text']
+    .map(
+      (k) =>
+        '<button title="Copy ' +
+        k +
+        ' colour" aria-label="Copy ' +
+        k +
+        ' ' +
+        c[k] +
+        '" data-copy="' +
+        c[k] +
+        '" style="background:' +
+        c[k] +
+        ';color:' +
+        (contrast(parseColor(c[k]), [255, 255, 255]) > 4.5 ? 'white' : 'black') +
+        '">' +
+        c[k].slice(0, 7) +
+        '</button>',
+    )
+    .join('')
+}
+$('#colourLine').onclick = (e) => {
+  if (e.target.dataset.copy) copy(e.target.dataset.copy)
+}
+$('#tones').onclick = () => {
+  if (!ready) return
+  const c = roles(out)[state.mode]
+  const colours = [
+    ['Canvas', 'canvas'],
+    ['Surface', 'surfaceRaised'],
+    ['Accent', 'accent'],
+    ['Text', 'text'],
+  ]
+  show(`<h1>Theme colours</h1><p>${esc(state.options.name || name(state.id))} · ${state.mode} mode</p>
+ <div id="copyPalette">${colours.map(([label, key]) => `<button data-copy="${c[key]}" title="Copy ${c[key]}"><i style="background:${c[key]}"></i>${label}<code>${c[key]}</code></button>`).join('')}</div>
+ <button class="primary" id="editColours">${icon('edit')}Edit colours</button>`)
+  $('#copyPalette').onclick = (e) => {
+    const b = e.target.closest('button')
+    if (b) copy(b.dataset.copy)
+  }
+  $('#editColours').onclick = () => {
+    modal.close()
+    if (mixing) toggleMix(false)
+    tab = 'Colour'
+    setDepth('advanced')
+    controls()
+    $('#controls').scrollTop = 0
+    if (innerWidth <= 1100 && document.body.dataset.panel !== 'edit') openPanel('edit')
+  }
+}
+function paintGuide() {
+  const c = roles(out)[state.mode]
+  $('#colourLine').innerHTML = swatches()
+  $('#tones').innerHTML = ['canvas', 'surfaceRaised', 'accent', 'text']
+    .map((k) => '<i style="background:' + c[k] + '"></i>')
+    .join('')
+  const ratio = contrast(parseColor(c.text), parseColor(c.canvas))
+  $('#second').value = state.options.accent2 || baseSecond || c.accent.slice(0, 7)
+  if (document.activeElement !== $('#secondHex')) $('#secondHex').value = $('#second').value
+  $('#legible').textContent = ratio.toFixed(1) + ':1 · ' + (ratio < 4.5 ? 'Check text contrast' : 'Text contrast')
+  if (making)
+    $('#about').textContent =
+      name(state.id) +
+      ' palette · ' +
+      (state.parts.scene === 't3-plain' ? 'No backdrop' : name(state.parts.scene || state.id) + ' backdrop')
+}
+function guide() {
+  if (artOpen && (!phone.matches || document.body.dataset.panel === 'library')) showArt()
+  const o = state.options,
+    el = $('#maker'),
+    top = el.scrollTop
+  const choice = (key, values, selected) =>
+    `<div class="seg">${values.map(([value, label]) => `<button data-set="${key}" data-pick="${value}" aria-pressed="${value === selected}">${label}</button>`).join('')}</div>`
+  const scene = artFor.get(state.parts.scene || state.id)
+  const seed = o.accent || roles(base)[state.mode].accent.slice(0, 7)
+  el.innerHTML = `<label class="caption">Name<input id="projectName" maxlength="48" value="${esc(o.name || '')}" placeholder="${esc(name(state.id))}"></label>
+ ${making ? `<h3>Starting palette</h3><div id="styles">${styles.map(([label, slug, desc]) => `<button data-style="t3-${slug}" title="${desc}" aria-pressed="${state.id === 't3-' + slug}"><span class="sample">${chips('t3-' + slug, state.mode)}</span>${label}</button>`).join('')}</div>` : ''}
+ <h3 class="accentHead">Accent colour</h3><div id="seeds">${seeds.map((s) => `<button data-seed="${s}" aria-label="Use ${s}" aria-pressed="${s === seed}" style="--seed:${s}"></button>`).join('')}</div>
+ <div class="hex"><input id="customSeed" type="color" aria-label="Pick an accent" value="${seed}"><input id="hexSeed" aria-label="Accent hex" maxlength="7" spellcheck="false" value="${seed}"><button id="pair">New pairing</button></div>
+ <div class="field color"><label for="second">Second accent</label><input id="secondHex" aria-label="Second accent hex" maxlength="7" spellcheck="false"><input id="second" type="color"></div>
+ <h3>Backdrop</h3>
+ <button id="chooseArt">${scene.id === 't3-plain' ? '<span class="plain">∅</span>' : '<img alt="" src="scenes/' + scene.id + '-' + state.mode + '.webp">'}<span>${scene.id === 't3-plain' ? 'None' : esc(scene.name)}</span>${icon('right')}</button>
+ <h3>Typeface</h3>${choice(
+   'font',
+   [
+     ['system', 'System'],
+     ['serif', 'Serif'],
+     ['mono', 'Mono'],
+   ],
+   o.font || 'system',
+ )}
+ <h3>Corners</h3>${choice(
+   'corners',
+   [
+     [0, 'Square'],
+     [1, 'Soft'],
+     [1.6, 'Round'],
+   ],
+   o.corners ?? 1,
+ )}
+ <label class="field boolean">Motion<input id="animate" type="checkbox" ${o.motion === false ? '' : 'checked'}></label>
+ ${making ? '<button class="primary" id="surprise">' + icon('shuffle') + ' Generate another</button>' : ''}`
+  el.scrollTop = top
+  $('#projectName').oninput = (e) => setTitle(e.target.value)
+  $('#second').oninput = (e) => {
+    remember('second')
+    o.accent2 = e.target.value
+    update()
+  }
+  $('#animate').onchange = (e) => {
+    remember()
+    o.motion = e.target.checked
+    update()
+  }
+  $('#customSeed').oninput = (e) => {
+    remember('seed')
+    useSeed(e.target.value, 55)
+    $('#hexSeed').value = e.target.value
+    all('[data-seed]').forEach((x) => pressed(x, x.dataset.seed === e.target.value))
+    update()
+  }
+  for (const [text, picker] of [
+    ['#hexSeed', '#customSeed'],
+    ['#secondHex', '#second'],
+  ])
+    $(text).oninput = (e) => {
+      const v = e.target.value.replace(/^#/, '')
+      if (!/^[a-f0-9]{6}$/i.test(v)) {
+        e.target.setAttribute('aria-invalid', 'true')
+        return
+      }
+      e.target.removeAttribute('aria-invalid')
+      $(picker).value = '#' + v
+      $(picker).dispatchEvent(new Event('input'))
+    }
+  el.onchange = (e) => {
+    last = ''
+    if (e.target.matches('#hexSeed,#secondHex')) {
+      e.target.removeAttribute('aria-invalid')
+      e.target.value = $(e.target.id === 'hexSeed' ? '#customSeed' : '#second').value
+    }
+  }
+  el.onclick = (e) => {
+    const x = e.target.closest('button')
+    if (!x) return
+    const d = x.dataset
+    if (x.id === 'chooseArt') {
+      artOpen = true
+      if (innerWidth <= 1100) openPanel('library')
+      else {
+        libraryView(true)
+        $('#findArt').focus()
+      }
+      return
+    }
+    if (x.id === 'surprise') {
+      generate()
+      return
+    }
+    remember()
+    if (d.style) state.id = d.style
+    if (d.seed) useSeed(d.seed, d.seed === '#f18158' ? -48 : 55)
+    if (d.set) o[d.set] = d.set === 'corners' ? +d.pick : d.pick
+    if (x.id === 'pair') {
+      const colour = $('#customSeed').value
+      o.accent2 = harmony(colour, roll([37, 90, 153, 225, 314].filter((n) => harmony(colour, n) !== o.accent2)))
+    }
+    render()
+  }
+}
+function persist(list) {
+  try {
+    localStorage.t3Drafts = JSON.stringify(list)
+    drafts = list
+    return true
+  } catch {
+    notify('Unable to save in this browser. Download the JSON instead.')
+    return false
+  }
+}
+function saveDraft() {
+  if (!ready) return
+  show(
+    `<h1>Save project</h1><p>Stored in this browser, including both appearances and your local CSS.</p><form id="saveForm"><label>Name<input id="versionName" maxlength="48" required value="${esc(state.options.name || name(state.id))}"></label><button class="primary">Save to My themes</button></form>`,
+  )
+  $('#versionName').select()
+  $('#saveForm').onsubmit = (e) => {
+    e.preventDefault()
+    const title = $('#versionName').value.trim()
+    if (!title) return
+    const copy = structuredClone(state)
+    copy.options.name = title
+    const saved = {
+      title,
+      depth,
+      state: copy,
+      time: Date.now(),
+      colors: ['canvas', 'surfaceRaised', 'accent', 'text'].map((k) => roles(out)[state.mode][k]),
+    }
+    modal.close()
+    if (persist([saved, ...drafts])) {
+      remember()
+      state = structuredClone(copy)
+      render()
+      notify('Saved to My themes')
+    }
+  }
+}
+function exportProject() {
+  if (!ready) return
+  const body = JSON.stringify({ format: 't3studio', version: 1, depth, state }, null, 2)
+  const a = document.createElement('a')
+  a.download = customId(state.id, { name: out.name }) + '.t3studio'
+  a.href = URL.createObjectURL(new Blob([body], { type: 'application/json' }))
+  a.click()
+  setTimeout(() => URL.revokeObjectURL(a.href), 3000)
+}
+async function openProject(file) {
+  if (!file) return
+  const status = $('#fileStatus')
+  try {
+    if (file.size > 2e6) throw Error('Choose a project under 2 MB.')
+    const src = JSON.parse(await file.text())
+    let next,
+      view = 'advanced',
+      page = 'Design'
+    const invalid = () => {
+      throw Error('Choose a valid Studio project or T3 theme JSON.')
+    }
+    if (src.format === 't3studio') {
+      const s = src.state
+      if (
+        src.version !== 1 ||
+        !s ||
+        !Object.hasOwn(byId, s.id) ||
+        !Object.hasOwn(FRAMES, s.frame) ||
+        !['dark', 'light'].includes(s.mode)
+      )
+        invalid()
+      const parts = {},
+        options = {}
+      for (const k of keys)
+        if (s.parts?.[k]) {
+          if (typeof s.parts[k] !== 'string' || !Object.hasOwn(byId, s.parts[k])) invalid()
+          parts[k] = s.parts[k]
+        }
+      for (const [k, v] of Object.entries(s.options || {})) {
+        if (!Object.hasOwn(OPTIONS, k)) invalid()
+        const o = OPTIONS[k]
+        if (o.kind === 'number' && (!Number.isFinite(v) || v < o.min || v > o.max)) invalid()
+        if (o.kind === 'boolean' && typeof v !== 'boolean') invalid()
+        if (!['number', 'boolean'].includes(o.kind) && typeof v !== 'string') invalid()
+        if (o.kind === 'color' && !/^#[0-9a-f]{6}$/i.test(v)) invalid()
+        if (k === 'effects') readEffects(v)
+        options[k] = v
+      }
+      next = { id: s.id, frame: s.frame, mode: s.mode, own: !!s.own, parts, options }
+      if (src.depth === 'simple') view = 'simple'
+    } else {
+      if (!src.colors || !['dark', 'light'].includes(src.appearance)) invalid()
+      const entries = []
+      for (const [mode, colors] of Object.entries(roles(out || base))) {
+        const input = mode === src.appearance ? src.colors : src.variants?.[mode]
+        for (const k of Object.keys(colors))
+          if (typeof input?.[k] === 'string' && /^#[a-f\d]{6}([a-f\d]{2})?$/i.test(input[k]))
+            entries.push(mode + '.' + k + '=' + input[k])
+      }
+      if (!entries.length) invalid()
+      next = structuredClone(state)
+      next.options.tokens = entries.join(',')
+      if (typeof src.name === 'string') next.options.name = src.name.slice(0, 48)
+      page = 'Colour'
+    }
+    const [theme, ...mix] = await Promise.all([
+      load(next.id),
+      ...keys.map((k) => (next.parts[k] ? load(next.parts[k]) : null)),
+    ])
+    customize(
+      compose(theme, Object.fromEntries(keys.map((k, i) => [k, mix[i] || undefined])), { own: next.own }),
+      next.options,
+    )
+    if (!modal.open || !status.isConnected) return
+    modal.close()
+    remember()
+    state = next
+    tab = page
+    depth = view
+    roleFilter = ''
+    group = 'All'
+    both = false
+    activeLayer = 0
+    mode(true)
+    await render()
+    $('#controls').scrollTop = 0
+    notify(src.format === 't3studio' ? 'Opened project' : 'Imported palette')
+  } catch (e) {
+    status.textContent = e.name === 'SyntaxError' ? 'This file could not be read as JSON.' : e.message
+  } finally {
+    if ($('#openProject')) $('#openProject').value = ''
+  }
+}
+
+function versions() {
+  show(
+    `<h1>My themes</h1><p>Versions saved in this browser. Open one to edit a copy.</p><div class="projectTools"><button id="openFile">Open file</button><button id="port" ${ready ? '' : 'disabled'}>Export project</button><input id="openProject" type="file" accept=".t3studio,.json" hidden></div><p id="fileStatus" role="status">Open a Studio project or use a T3 theme JSON as a palette.</p><div id="versions"></div><button id="fresh" class="primary">Create a theme</button>`,
+  )
+  const draw = () =>
+    ($('#versions').innerHTML =
+      drafts
+        .map(
+          ({ title, time, state: s, colors }, i) =>
+            `<div><button data-load="${i}"><span class="sample">${colors?.every((x) => /^#[0-9a-f]{6}$/i.test(x)) ? colors.map((c) => `<i style="background:${c}"></i>`).join('') : chips(s.id, s.mode)}</span><span>${esc(title)}<small>${new Date(time).toLocaleString()}</small></span></button><button data-delete="${i}">Delete</button></div>`,
+        )
+        .join('') || '<p>Choose Save in the toolbar to keep your first project here.</p>')
+  draw()
+  $('#port').onclick = exportProject
+  $('#openFile').onclick = () => $('#openProject').click()
+  $('#openProject').onchange = (e) => openProject(e.target.files[0])
+  $('#fresh').onclick = () => {
+    modal.close()
+    generate(true)
+  }
+  $('#versions').onclick = (e) => {
+    const hit = e.target.closest('button')
+    if (!hit) return
+    if (hit.dataset.load) {
+      const d = drafts[+hit.dataset.load]
+      modal.close()
+      remember()
+      depth = d.depth || 'advanced'
+      mode(true)
+      state = structuredClone(d.state)
+      render()
+      return
+    }
+    if (hit.dataset.delete) {
+      if (hit.textContent !== 'Confirm') {
+        hit.textContent = 'Confirm'
+        return
+      }
+      if (persist(drafts.filter((_, i) => i !== +hit.dataset.delete))) draw()
+    }
+  }
+}
+$('#keep').onclick = saveDraft
+$('#drafts').onclick = $('#draftsSmall').onclick = versions
+$('#browse').onclick = () => {
+  if (making) {
+    mode(false)
+    render()
+  } else libraryView(false)
+  if (innerWidth <= 1100) openPanel('library')
+}
+$('#allThemes').onclick = () => {
+  artOpen = false
+  openPanel('library')
+  clearFilters()
+  if (phone.matches && innerHeight > 500) setExpanded(true)
+}
+$('#create').onclick = () => {
+  if (!making) $('#createSmall').click()
+}
+$('#createSmall').onclick = () => {
+  if (!making) {
+    if (!Object.keys(changed(state.options)).length && !Object.keys(state.parts).length) generate(true)
+    else {
+      mode(true)
+      render()
+    }
+  } else if (phone.matches) {
+    show(
+      '<h1>Create a theme</h1><p>Start a new design or keep editing this one.</p><button id="continueProject">Keep editing</button><button class="primary" id="newProject">Start new theme</button>',
+    )
+    $('#continueProject').onclick = () => {
+      modal.close()
+      closePanels()
+      openPanel('edit')
+    }
+    $('#newProject').onclick = () => {
+      modal.close()
+      generate(true)
+      openPanel('edit')
+    }
+    return
+  }
+  if (innerWidth <= 1100) openPanel('edit')
+}
+
+$('#closeBuild').onclick = $('#closeArt').onclick = closePanels
+
+$('#tune').onclick = () => {
+  switchDepth(depth === 'simple' ? 'advanced' : 'simple')
+  if (innerWidth <= 1100 && document.body.dataset.panel !== 'edit') openPanel('edit')
+}
+
+// Visual preferences control the workbench independently of the exported theme.
+const root = document.documentElement
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+let preference = 'dark',
+  calm = false
+try {
+  preference = localStorage.studioSurface || 'dark'
+  calm = localStorage.studioMotion === 'off'
+} catch {}
+const motionOK = () => !reduced.matches && !calm
+function surface() {
+  root.dataset.surface = preference
+  root.classList.toggle('still', !motionOK())
+  if (document.body.classList.contains('mixing')) filterMix(false)
+  $('#prefs').innerHTML = icon(preference === 'light' ? 'sun' : 'moon')
+  try {
+    localStorage.studioSurface = preference
+    localStorage.studioMotion = calm ? 'off' : 'on'
+  } catch {}
+}
+$('#help').insertAdjacentHTML('beforebegin', btn('prefs', 'Studio appearance', 'moon'))
+surface()
+reduced.onchange = surface
+$('#prefs').onclick = () => {
+  show(
+    `<h1>Appearance</h1><p>Change the Studio interface. Your theme and export stay the same.</p><div class="seg" id="surfaces"><button value="dark">Dark</button><button value="light">Light</button><button value="auto">System</button></div><label class="field boolean">Studio animations<input id="animateStudio" type="checkbox" ${motionOK() ? 'checked' : ''} ${reduced.matches ? 'disabled' : ''}></label>${reduced.matches ? '<p>Reduced motion is enabled on this device.</p>' : ''}`,
+  )
+  const sync = () => all('#surfaces button').forEach((x) => pressed(x, x.value === preference))
+  sync()
+  $('#surfaces').onclick = (e) => {
+    if (e.target.value) {
+      preference = e.target.value
+      surface()
+      sync()
+    }
+  }
+  $('#animateStudio').onchange = (e) => {
+    calm = !e.target.checked
+    surface()
+  }
+}
+const curve = 'cubic-bezier(.19,.85,.25,1)'
+function animate(el, frames, duration = 420, delay = 0) {
+  if (!el || !motionOK() || !el.getClientRects().length) return
+  return el.animate(frames, { duration, easing: curve, delay, fill: 'backwards' })
+}
+function enter(el, dx = 0, dy = 12, d = 0) {
+  // Horizontal translation widens a narrow scroller until the animation finishes.
+  if (innerWidth <= 1100) return animate(el, [{ opacity: 0.55 }, { opacity: 1 }], 160)
+
+  animate(
+    el,
+    [
+      { opacity: 0.08, translate: dx + 'px ' + dy + 'px', filter: 'blur(3px)' },
+      { opacity: 1, translate: '0px 0px', filter: 'blur(0px)' },
+    ],
+    460,
+    d,
+  )
+}
+function shiftMode(on) {
+  enter($(artOpen ? '#gallery' : '#collection'), -23, 0)
+  enter($(on ? '#builder' : '#panel'), 23, 0, 45)
+  enter($(on ? '#paletteBar' : '#related'), 0, 20, 65)
+  animate(
+    $('#stage'),
+    [
+      { scale: '.968', borderRadius: '46px' },
+      { scale: '1', borderRadius: '21px' },
+    ],
+    550,
+  )
+}
+let lastScene = '',
+  lastTitle = '',
+  lastArt = '',
+  lastShift = ''
+function decorate(c) {
+  const art = state.parts.scene || state.id
+  root.style.setProperty('--tone', c.accent)
+  root.style.setProperty('--tone2', state.options.accent2 || pal[state.id][state.mode][3])
+  const signature = art + state.mode
+  if (signature !== lastArt) {
+    lastArt = signature
+    const scene = sets.scene.find((s) => s.all.includes(art))
+    const src =
+      scene && scene.id !== 't3-plain'
+        ? './scenes/' + scene.id + '-' + state.mode + '.webp'
+        : '../screenshots/' + state.id + '/' + state.mode + '.webp'
+    const layer = new Image()
+    layer.alt = ''
+    layer.className = 'aura'
+    layer.onload = () => {
+      if (signature !== lastArt) return
+      const old = all('#stage .aura').at(-1)
+      all('#stage .aura')
+        .slice(0, -1)
+        .forEach((n) => n.remove())
+      $('#stage').append(layer)
+      const a = animate(
+        layer,
+        [
+          { opacity: 0, scale: '1.24' },
+          { opacity: 0.78, scale: '1.07' },
+        ],
+        580,
+      )
+      if (a) a.onfinish = () => old?.remove()
+      else old?.remove()
+    }
+    layer.src = src
+  }
+  if (lastTitle !== state.id) {
+    lastTitle = state.id
+    enter($('#title h1'), 0, 14)
+    enter($('#about'), 0, 9, 38)
+  }
+  const layout = state.id + '-' + state.mode + '-' + state.frame
+  if (lastShift !== layout) {
+    lastShift = layout
+    animate($('#screen'), [{ scale: '.982' }, { scale: '1' }], 500)
+  }
+}
+function transitionPreview(container) {
+  if (container !== '#after' || phone.matches) return
+  const next = JSON.stringify([state.id, state.parts, state.frame, state.mode, state.options.accent])
+  if (next === lastScene) return
+  lastScene = next
+  const old = $('#after iframe')
+  if (!old || !motionOK() || document.activeElement?.type === 'color' || document.activeElement?.id === 'hexSeed')
+    return
+  $('#ghost')?.remove()
+  const ghost = document.createElement('div')
+  // Keep the previous live frame in its original DOM position until the reveal ends.
+  const host = $('#after')
+  host.id = 'ghost'
+  ghost.id = 'after'
+  host.before(ghost)
+  const a = animate(
+    host,
+    [
+      { clipPath: 'inset(0 0 0 0 round 0px)', opacity: 1 },
+      { clipPath: 'inset(0 0 0 100% round 36px)', opacity: 0.12 },
+    ],
+    510,
+  )
+  if (a) a.onfinish = () => host.remove()
+  else host.remove()
+}
+function glider(button) {
+  if (!button || !motionOK()) return
+  const host = button.closest('.seg')
+  if (!host) return
+  const prev = host.querySelector('[aria-pressed=true]')
+  if (!prev || prev === button) return
+  const a = prev.getBoundingClientRect(),
+    b = button.getBoundingClientRect()
+  const chip = document.createElement('i')
+  chip.className = 'slider'
+  host.append(chip)
+  Object.assign(chip.style, {
+    left: button.offsetLeft + 'px',
+    top: button.offsetTop + 'px',
+    width: b.width + 'px',
+    height: b.height + 'px',
+  })
+  const p = animate(
+    chip,
+    [
+      { transform: 'translateX(' + (a.left - b.left) + 'px) scaleX(' + a.width / b.width + ')' },
+      { transform: 'translateX(0) scaleX(1)' },
+    ],
+    315,
+  )
+  if (p) p.onfinish = () => chip.remove()
+  else chip.remove()
+}
+document.addEventListener(
+  'click',
+  (e) => {
+    const hit = e.target.closest('button')
+    if (!hit) return
+    glider(hit)
+    if (hit.closest('#tabs')) requestAnimationFrame(() => enter($('#controls'), 9, 0))
+    if (hit.matches('#edit,#library'))
+      requestAnimationFrame(() =>
+        enter(
+          $(hit.id === 'edit' ? (making ? '#builder' : '#panel') : artOpen ? '#gallery' : '#collection'),
+          0,
+          20,
+        ),
+      )
+    if (hit.id === 'shuffle' || hit.id === 'surprise')
+      animate(hit.querySelector('svg'), [{ rotate: '0deg' }, { rotate: '360deg' }], 530)
+    if (hit.id === 'heart') animate(hit.querySelector('svg'), [{ scale: 1 }, { scale: 1.28 }, { scale: 1 }], 330)
+    if (hit.closest('#filters')) requestAnimationFrame(() => enter($('#rows'), 0, 11))
+  },
+  true,
+)
+$('#screen').insertAdjacentHTML('beforeend', '<span id="handle">‹ ›</span>')
+
+function focusView() {
+  const el = $('#stage'),
+    a = el.getBoundingClientRect()
+  const focused = document.body.classList.toggle('focus')
+  pressed($('#expand'), focused)
+  $('#expand').title = focused ? 'Exit focus' : 'Focus preview'
+  $('#expand').setAttribute('aria-label', $('#expand').title)
+  // The tool sheet returns immediately on small screens. Keep the preview
+  // inside its new bounds even when focus is toggled twice in quick succession.
+  if (innerWidth <= 1100) {
+    animate(el, [{ opacity: 0.75 }, { opacity: 1 }], 160)
+    return
+  }
+  const b = el.getBoundingClientRect()
+  animate(
+    el,
+    [
+      {
+        transformOrigin: '0 0',
+        transform:
+          'translate(' +
+          (a.left - b.left) +
+          'px,' +
+          (a.top - b.top) +
+          'px) scale(' +
+          a.width / b.width +
+          ',' +
+          a.height / b.height +
+          ')',
+        borderRadius: '34px',
+      },
+      { transformOrigin: '0 0', transform: 'translate(0,0) scale(1)', borderRadius: '21px' },
+    ],
+    490,
+  )
+  if (!focused) shiftMode(making)
+}
+
+// The same standalone CSS renderer paints thumbnails, the live stage and downloads.
+const effects = new Map(EFFECTS.map((e) => [e.id, e]))
+let mixing = false,
+  category = 'Composer',
+  picked = '',
+  activeOnly = false,
+  starredOnly = false,
+  favs = new Set()
+try {
+  favs = new Set(JSON.parse(localStorage.studioPresetStars || '[]').filter((id) => effects.has(id)))
+} catch {}
+const currentPicks = () => readEffects(state.options.effects || defaultEffects(out || base))
+const slots = Object.entries(EFFECT_SLOTS)
+const groups = ['All', ...new Set(slots.map(([, s]) => s[1]))]
+$('#space').insertAdjacentHTML(
+  'beforeend',
+  `<aside id="mixLibrary" aria-label="Preset library">
+ <h2>Presets <small id="mixCount"></small>${btn('closeMix', 'Close presets', 'close')}</h2>
+ <label class="search">${icon('search')}<input type="search" id="mixSearch" placeholder="Search all ${EFFECTS.length} presets" aria-label="Search presets"><kbd>/</kbd></label>
+ <div class="seg" id="mixGroups">${groups.map((g) => '<button>' + g + '</button>').join('')}</div>
+ <div class="mixFilters"><select id="mixSlot" aria-label="Filter by component"></select><button id="mixStar" title="Favourites" aria-label="Favourite presets">${icon('heart')}</button><button id="mixApplied">In use</button></div>
+ <div id="mixResults"></div></aside>`,
+)
+$('.bar').insertAdjacentHTML(
+  'afterend',
+  `<section id="mixShelf" aria-label="Your mix">
  <div class="mixTools"><h2>Your mix <small id="mixTotal"></small></h2><button id="replayMix" title="Replay animations">Replay</button><button id="mixRestore">Restore defaults</button><button id="mixClear">Clear</button></div>
  <div id="mixPicks"></div><div id="mixParams"></div><div id="mixError" role="status"></div>
- </section>`);const so=e=>{const{slot:t}=e,o={field:"",weather:"",title:"<h1>New <span data-draft-project-trigger>thread</span></h1>",pop:'<div data-slot="menu-popup">\u2318 &nbsp; Commands</div>',glass:'<div data-slot="menu-popup">\u2318 &nbsp; Commands</div>',row:"<div data-sidebar-row>New thread &nbsp; <small>2m</small></div>",type:'<div class="chat-markdown"><h2>Aa Bb</h2>Type sample</div>',code:'<pre class="chat-markdown-codeblock"><b>const</b> x = <i>42</i></pre>',message:'<div data-message-role="user"><div data-user-message-bubble>Make it yours</div></div>',reply:'<div class="chat-markdown" data-streaming><p>Working on it</p></div>',caret:'<div class="chat-markdown" data-streaming><p>Writing</p></div>'};o.print=o.message;const n='<form data-chat-composer-form><div data-slot="composer-host"><span></span><i>\uFF0B</i><button type="submit" tabindex="-1"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 13V3M3 8l5-5 5 5"/></svg></button></div></form>',i=ma(e,{sample:!0,motion:ne()}).replace(":is(:hover,:focus-visible)","");return`<style>
+ </section>`,
+)
+const sampleArt = (e) => {
+  const { slot } = e
+  const content = {
+    field: '',
+    weather: '',
+    title: '<h1>New <span data-draft-project-trigger>thread</span></h1>',
+    pop: '<div data-slot="menu-popup">⌘ &nbsp; Commands</div>',
+    glass: '<div data-slot="menu-popup">⌘ &nbsp; Commands</div>',
+    row: '<div data-sidebar-row>New thread &nbsp; <small>2m</small></div>',
+    type: '<div class="chat-markdown"><h2>Aa Bb</h2>Type sample</div>',
+    code: '<pre class="chat-markdown-codeblock"><b>const</b> x = <i>42</i></pre>',
+    message: '<div data-message-role="user"><div data-user-message-bubble>Make it yours</div></div>',
+    reply: '<div class="chat-markdown" data-streaming><p>Working on it</p></div>',
+    caret: '<div class="chat-markdown" data-streaming><p>Writing</p></div>',
+  }
+  content.print = content.message
+  const box = `<form data-chat-composer-form><div data-slot="composer-host"><span></span><i>＋</i><button type="submit" tabindex="-1"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M8 13V3M3 8l5-5 5 5"/></svg></button></div></form>`
+  const css = effectCSS(e, { sample: true, motion: motionOK() }).replace(':is(:hover,:focus-visible)', '')
+  return `<style>
  :host{--sx-card-bg:#292c40;--sx-accent:#96ceff;--sx-accent-2:#b59af7;--sx-accent-ink:#91ccff;display:block;width:100%;height:100%;font:500 12px/1.35 Inter,system-ui;color:#ecf0ff;pointer-events:none}
  *{box-sizing:border-box}section{display:grid;place-items:center;position:relative;width:100%;height:100%;isolation:isolate;background:radial-gradient(ellipse at 60% 120%,#363858,#171a28 80%);overflow:hidden}
- form{width:76%;margin-top:${t==="companion"?22:0}px}
+ form{width:76%;margin-top:${slot === 'companion' ? 22 : 0}px}
  [data-slot="composer-host"]{border-radius:11px;background:#282c3e;box-shadow:0 0 0 1px #ffffff40,0 6px 12px #07071166;height:47px;display:flex;align-items:end;justify-content:space-between;padding:6px;position:relative}
  [data-slot="composer-host"] span{position:absolute;height:3px;top:10px;left:8px;width:42%;border-radius:4px;background:#bfc7e9a1}
  button{background:#dce1ff;color:#181928;border-radius:20px;display:grid;place-items:center;width:18px;height:18px;padding:2px;border:0}svg{width:13px}i{color:#d7e3ff;font-style:normal}
  [data-user-message-bubble],[data-slot="menu-popup"],[data-sidebar-row],pre{margin:0;padding:10px;background:#313449;border-radius:8px}pre{font:11px Mono,monospace}b{color:#bfa6ff}h1{font-size:16px}h2{font-size:23px;margin:0}h1 span{color:#96ceff}
- ${i}
- </style><section data-workspace-area="conversation">${o[t]??n}</section>`},jt=new IntersectionObserver(e=>{for(const t of e){const o=t.target;if(!o.isConnected)continue;if(!t.isIntersecting){o.shadowRoot?.replaceChildren();continue}const n=o.shadowRoot||o.attachShadow({mode:"open"});n.innerHTML=so(Ae.get(o.dataset.sample))}},{root:a("#mixResults"),rootMargin:"60px"});function Pe(e=!0){if(!k)return;jt.disconnect();const t=a("#mixSlot").value,o=a("#mixSearch").value.toLowerCase().trim().split(/\s+/),n=new Set(we().map(c=>c.id));for(const c of N("#mixGroups button"))m(c,c.textContent===Ee);m(a("#mixStar"),Z),m(a("#mixApplied"),Q);const i=a("#mixResults"),r=Lt.filter(([c,[,d]])=>(Ee==="All"||d===Ee)&&(!t||t===c));let l=0;i.innerHTML=r.map(([c,[d,u]])=>{const p=Fe.filter(f=>f.slot===c&&(!Q||n.has(f.id))&&(!Z||X.has(f.id))&&o.every(v=>(f.label+" "+f.tags+" "+d+" "+u+" "+c).toLowerCase().includes(v)));return p.length?(l+=p.length,`<h3>${d} <small>${p.length}</small></h3><div class="samples">${p.map(f=>`<div><button class="tile" data-pick="${f.id}" aria-pressed="${n.has(f.id)}" aria-label="${f.label} \xB7 ${d}"><span class="swatch" aria-hidden="true" data-sample="${f.id}"></span><span>${f.label}</span></button><button data-fav="${f.id}" aria-pressed="${X.has(f.id)}" aria-label="Favourite ${f.label}">${$("heart")}</button></div>`).join("")}</div>`):""}).join("")||'<p>No matching presets. <button id="mixShowAll">Show all presets</button></p>',a("#mixCount").textContent=l+" of "+Fe.length;for(const c of i.querySelectorAll("[data-sample]"))jt.observe(c);e&&(i.scrollTop=0)}function ke(e){Ee=e,a("#mixSlot").innerHTML=h("","All components")+Lt.filter(([,t])=>e==="All"||e===t[1]).map(([t,[o]])=>h(t,o)).join(""),Pe()}function se(e){k=e,F(),Re(!1),m(a("#presetsSmall"),e),document.body.classList.contains("focus")&&Mt(),document.body.classList.toggle("mixing",e),m(a("#presets"),e),m(a("#browse"),!e&&!g),m(a("#create"),!e&&g),e&&E&&(sa(!0),B(a("#mixLibrary"),14,0),innerWidth>800&&!C.matches&&a("#mixSearch").focus({preventScroll:!0})),e||(jt.disconnect(),a("#mixResults").replaceChildren(),ee(!0),E&&(be(),et()),Ue()),j&&H()}function ro(e){const{id:t,slot:o,rate:n,amount:i,trigger:r}=e,l=Ae.get(t),[c]=re[o],d=(v,y,Y,pa,Pt)=>`<label>${y} <output>${Pt}%</output><input type="range" min="${Y}" max="${pa}" value="${Pt}" data-tweak="${v}" aria-label="${y}"></label>`,u=["inlay","field","weather","companion","halo","rim","box","send"].includes(o),p=["type","row","glass","print","code"].includes(o),f=["inlay","field","weather","companion","halo","rim"].includes(o)||["row","glass","print","code"].includes(o)&&l.art.includes("--ts-");return`<div class="mixLabel"><strong>${l.label}</strong><small>${c}</small></div>
- ${l.ink.length?'<div class="mixInks">'+l.ink.map((v,y)=>`<input type="color" aria-label="Ink ${y+1}" data-tweak="${y?"two":"one"}" value="${e[y?"two":"one"]?"#"+e[y?"two":"one"]:v}">`).join("")+"</div>":""}
- ${f?d("amount",o==="companion"?"Size":"Strength",5,180,i):""}
- ${p?"":d("rate","Speed",20,300,n)}
- ${u?'<select data-tweak="trigger" aria-label="When to show">'+h("all","Always",r)+h("focus","While typing",r)+h("working","While working",r)+"</select>":""}
- <button id="removePick" aria-label="Remove ${l.label}" title="Remove ${l.label}">${$("close")}</button>`}let Tt="";function sa(e=!1){if(!k)return;const t=we(),o=t.map(i=>i.id);o.includes(R)||(R=o[0]||""),a("#mixError").textContent=j?s.options.motion===!1?"Motion is off in this theme. Enable it under Motion to see animations.":Oe.matches?"System reduced motion is enabled.":"":a("#stats").textContent;const n=it(t)+"|"+R;if(e&&ke(Ee),e||n!==Tt){Tt=n,Q&&!e&&Pe(!1);for(const r of N("#mixResults [data-pick]"))m(r,o.includes(r.dataset.pick));a("#mixTotal").textContent=t.length,a("#adjustMix").textContent="Your mix \xB7 "+t.length,a("#mixRestore").disabled=!s.options.effects,a("#mixClear").disabled=!o.length,a("#mixPicks").innerHTML=t.map(r=>`<button data-adjust="${r.id}" aria-pressed="${r.id===R}" title="${re[r.slot][0]}">${Ae.get(r.id).label}</button>`).join("")||"<small>Choose a preset to start. Combine one per component.</small>";const i=a("#mixPicks [aria-pressed=true]");if(i){const r=a("#mixPicks");(i.offsetLeft<r.scrollLeft||i.offsetLeft+i.offsetWidth>r.scrollLeft+r.clientWidth)&&(r.scrollLeft=i.offsetLeft-16)}a("#mixParams").innerHTML=R?ro(t.find(r=>r.id===R)):""}}function Ot(e,t="",o=""){w(),R=t,e?s.options.effects=it(e)||"none":delete s.options.effects,o&&(s.frame=o,a("#frame").value=o),H()}function At(){if(ne())for(const e of a("#after iframe")?.contentDocument.getAnimations()||[])e.animationName?.startsWith("ts-")&&e.timeline===e.effect.target.ownerDocument.timeline&&(e.currentTime=0,e.play())}function ra(e){const t=Ae.get(e),o=we(),n=o.some(r=>r.id===e),i=o.filter(r=>r.slot!==t.slot);n||i.push(Be(e)[0]),Ot(i,n?"":e,n?"":re[t.slot][2]),n||(At(),B(a("#mixParams"),0,5))}a("#mixShelf").onclick=e=>{const t=e.target.closest("button");if(t){if(t.dataset.adjust){R=t.dataset.adjust;const o=we().find(n=>n.id===R);s.frame=o.trigger==="working"?"working":re[o.slot][2],a("#frame").value=s.frame,H();return}t.id==="removePick"&&ra(R),t.id==="mixClear"&&Ot([]),t.id==="mixRestore"&&Ot(null),t.id==="replayMix"&&At()}},a("#mixParams").oninput=e=>{const t=e.target,o=t.dataset.tweak;if(!o)return;const n=we(),i=n.find(r=>r.id===R);w(R+o),i[o]=t.type==="range"?+t.value:t.value.replace("#",""),t.type==="range"&&(t.previousElementSibling.textContent=t.value+"%"),s.options.effects=it(n),o==="trigger"&&(s.frame=i.trigger==="working"?"working":re[i.slot][2],a("#frame").value=s.frame),a("#mixRestore").disabled=!1,Tt=s.options.effects+"|"+R,H()},a("#mixParams").onchange=()=>{T="",At()},a("#mixResults").onclick=e=>{const t=e.target.closest("button");if(!t)return;const{pick:o,fav:n}=t.dataset;if(o&&ra(o),n){X.has(n)?X.delete(n):X.add(n);try{localStorage.studioPresetStars=JSON.stringify([...X])}catch{P("Saved for this session only")}Z?Pe(!1):m(t,X.has(n))}t.id==="mixShowAll"&&(Q=Z=!1,a("#mixSearch").value="",ke("All"))},a("#mixGroups").onclick=e=>{e.target.matches("button")&&(a("#mixSearch").value="",Q=Z=!1,ke(e.target.textContent))},a("#mixApplied").onclick=()=>{Q=!Q,Z=!1,a("#mixSearch").value="",ke("All")},a("#mixStar").onclick=()=>{Z=!Z,Q=!1,a("#mixSearch").value="",ke("All")},a("#mixSearch").oninput=()=>{Q=Z=!1,ke("All")},a("#mixSlot").onchange=()=>Pe(),a("#presets").onclick=a("#presetsSmall").onclick=()=>se(!k),a("#closeMix").onclick=()=>se(!1);for(const e of["browse","create","createSmall"])a("#"+e).addEventListener("click",()=>{k&&se(!1)},!0);function la(){const e=new URLSearchParams(location.hash.split("?")[1]);V=e.has("advanced")||!e.has("create")&&!e.has("simple")?"advanced":"simple",ye(e.has("create")),ht=new URLSearchParams(location.hash.split("?")[1]).has("mode"),s=La(),_=[],Le=[],j=!1,k=e.has("presets"),document.body.classList.toggle("mixing",k),m(a("#presets"),k),m(a("#browse"),!g&&!k),m(a("#create"),g&&!k),m(a("#presetsSmall"),k),Re(!1),a("#mixSlot").replaceChildren(),M()}let He;a("#stage").addEventListener("touchstart",e=>{He=C.matches&&j&&!k&&!g&&!document.body.dataset.panel&&!a("#screen").classList.contains("compare")&&e.touches.length===1?e.touches[0]:null},{passive:!0}),a("#stage").addEventListener("touchend",e=>{if(!He)return;const t=e.changedTouches[0].clientX-He.clientX,o=e.changedTouches[0].clientY-He.clientY;He=null,Math.abs(t)>55&&Math.abs(t)>Math.abs(o)*1.6&&ze(t<0?1:-1)},{passive:!0});const Se=a(".mobile"),ca=a("#mixShelf"),Et=a("#mixLibrary");Se.setAttribute("role","navigation"),Se.setAttribute("aria-label","Studio");const ot=document.createElement("div");ot.id="chooseMix",ot.className="seg",ot.innerHTML='<button id="browseMix">Presets</button><button id="adjustMix">Your mix</button>',Et.querySelector("h2").prepend(ot);function Re(e){Et.classList.toggle("adjust",e),m(a("#adjustMix"),e),m(a("#browseMix"),!e)}a("#browseMix").onclick=()=>Re(!1),a("#adjustMix").onclick=()=>Re(!0);function Ne(e){document.body.classList.toggle("expanded",e);for(const t of N(".sheetSize"))t.setAttribute("aria-expanded",e),t.setAttribute("aria-label",e?"Show preview":"Expand controls")}for(const e of N("#space>aside")){const t=document.createElement("button");t.className="sheetSize",t.onclick=i=>{(!i.detail||!n)&&Ne(!document.body.classList.contains("expanded"))};let o,n=!1;t.onpointerdown=i=>{n=!1,o=i.clientY,t.setPointerCapture(i.pointerId)},t.onpointerup=i=>{const r=i.clientY-o;Math.abs(r)<28||(n=!0,r<0?Ne(!0):document.body.classList.contains("expanded")?Ne(!1):k?se(!1):F())},e.prepend(t)}function da(){F(),C.matches?(a("#root").append(Se),Et.append(ca),Se.prepend(a("#library"),a("#edit"))):(a("main").prepend(Se),Se.append(a("#library"),a("#edit")),a(".bar").after(ca)),Ue()}C.onchange=()=>{da(),j&&(ee(!0),et())},da();function ua(){const e=window.visualViewport,t=C.matches&&e&&e.scale===1&&innerHeight-e.height>110;ie.classList.toggle("keyboard",!!t),t?ie.style.setProperty("--visible",e.height+"px"):ie.style.removeProperty("--visible")}window.visualViewport?.addEventListener("resize",ua),C.addEventListener("change",ua),window.onhashchange=la,la();
+ ${css}
+ </style><section data-workspace-area="conversation">${content[slot] ?? box}</section>`
+}
+const samples = new IntersectionObserver(
+  (items) => {
+    for (const item of items) {
+      const el = item.target
+      if (!el.isConnected) continue
+      if (!item.isIntersecting) {
+        el.shadowRoot?.replaceChildren()
+        continue
+      }
+      const tree = el.shadowRoot || el.attachShadow({ mode: 'open' })
+      tree.innerHTML = sampleArt(effects.get(el.dataset.sample))
+    }
+  },
+  { root: $('#mixResults'), rootMargin: '60px' },
+)
+function filterMix(reset = true) {
+  if (!mixing) return
+  samples.disconnect()
+  const slot = $('#mixSlot').value,
+    words = $('#mixSearch').value.toLowerCase().trim().split(/\s+/)
+  const picks = new Set(currentPicks().map((e) => e.id))
+  for (const el of all('#mixGroups button')) pressed(el, el.textContent === category)
+  pressed($('#mixStar'), starredOnly)
+  pressed($('#mixApplied'), activeOnly)
+  const host = $('#mixResults')
+  const visible = slots.filter(
+    ([key, [, group]]) => (category === 'All' || group === category) && (!slot || slot === key),
+  )
+  let total = 0
+  host.innerHTML =
+    visible
+      .map(([key, [label, group]]) => {
+        const list = EFFECTS.filter(
+          (e) =>
+            e.slot === key &&
+            (!activeOnly || picks.has(e.id)) &&
+            (!starredOnly || favs.has(e.id)) &&
+            words.every((w) =>
+              (e.label + ' ' + e.tags + ' ' + label + ' ' + group + ' ' + key).toLowerCase().includes(w),
+            ),
+        )
+        if (!list.length) return ''
+        total += list.length
+        return `<h3>${label} <small>${list.length}</small></h3><div class="samples">${list.map((e) => `<div><button class="tile" data-pick="${e.id}" aria-pressed="${picks.has(e.id)}" aria-label="${e.label} · ${label}"><span class="swatch" aria-hidden="true" data-sample="${e.id}"></span><span>${e.label}</span></button><button data-fav="${e.id}" aria-pressed="${favs.has(e.id)}" aria-label="Favourite ${e.label}">${icon('heart')}</button></div>`).join('')}</div>`
+      })
+      .join('') || '<p>No matching presets. <button id="mixShowAll">Show all presets</button></p>'
+  $('#mixCount').textContent = total + ' of ' + EFFECTS.length
+  for (const el of host.querySelectorAll('[data-sample]')) samples.observe(el)
+  if (reset) host.scrollTop = 0
+}
+function setGroup(group) {
+  category = group
+  $('#mixSlot').innerHTML =
+    opt('', 'All components') +
+    slots
+      .filter(([, a]) => group === 'All' || group === a[1])
+      .map(([s, [label]]) => opt(s, label))
+      .join('')
+  filterMix()
+}
+function toggleMix(on) {
+  mixing = on
+  closePanels()
+  showMixSettings(false)
+  pressed($('#presetsSmall'), on)
+  if (document.body.classList.contains('focus')) focusView()
+  document.body.classList.toggle('mixing', on)
+  pressed($('#presets'), on)
+  pressed($('#browse'), !on && !making)
+  pressed($('#create'), !on && making)
+  if (on && base) {
+    syncMix(true)
+    enter($('#mixLibrary'), 14, 0)
+    if (innerWidth > 800 && !phone.matches) $('#mixSearch').focus({ preventScroll: true })
+  }
+  if (!on) {
+    samples.disconnect()
+    $('#mixResults').replaceChildren()
+    list(true)
+    if (base) {
+      controls()
+      guide()
+    }
+    fit()
+  }
+  if (ready) update()
+}
+function effectParams(pick) {
+  const { id, slot, rate, amount, trigger } = pick,
+    e = effects.get(id)
+  const [title] = EFFECT_SLOTS[slot]
+  const range = (key, name, min, max, value) =>
+    `<label>${name} <output>${value}%</output><input type="range" min="${min}" max="${max}" value="${value}" data-tweak="${key}" aria-label="${name}"></label>`
+  const action = ['inlay', 'field', 'weather', 'companion', 'halo', 'rim', 'box', 'send'].includes(slot)
+  const still = ['type', 'row', 'glass', 'print', 'code'].includes(slot)
+  const amountOK =
+    ['inlay', 'field', 'weather', 'companion', 'halo', 'rim'].includes(slot) ||
+    (['row', 'glass', 'print', 'code'].includes(slot) && e.art.includes('--ts-'))
+  return `<div class="mixLabel"><strong>${e.label}</strong><small>${title}</small></div>
+ ${e.ink.length ? '<div class="mixInks">' + e.ink.map((c, i) => `<input type="color" aria-label="Ink ${i + 1}" data-tweak="${i ? 'two' : 'one'}" value="${pick[i ? 'two' : 'one'] ? '#' + pick[i ? 'two' : 'one'] : c}">`).join('') + '</div>' : ''}
+ ${amountOK ? range('amount', slot === 'companion' ? 'Size' : 'Strength', 5, 180, amount) : ''}
+ ${still ? '' : range('rate', 'Speed', 20, 300, rate)}
+ ${action ? '<select data-tweak="trigger" aria-label="When to show">' + opt('all', 'Always', trigger) + opt('focus', 'While typing', trigger) + opt('working', 'While working', trigger) + '</select>' : ''}
+ <button id="removePick" aria-label="Remove ${e.label}" title="Remove ${e.label}">${icon('close')}</button>`
+}
+let mixView = ''
+function syncMix(force = false) {
+  if (!mixing) return
+  const picks = currentPicks(),
+    ids = picks.map((e) => e.id)
+  if (!ids.includes(picked)) picked = ids[0] || ''
+  $('#mixError').textContent = !ready
+    ? $('#stats').textContent
+    : state.options.motion === false
+      ? 'Motion is off in this theme. Enable it under Motion to see animations.'
+      : reduced.matches
+        ? 'System reduced motion is enabled.'
+        : ''
+  const key = writeEffects(picks) + '|' + picked
+  if (force) {
+    setGroup(category)
+  }
+  if (force || key !== mixView) {
+    mixView = key
+    if (activeOnly && !force) filterMix(false)
+    for (const el of all('#mixResults [data-pick]')) pressed(el, ids.includes(el.dataset.pick))
+    $('#mixTotal').textContent = picks.length
+    $('#adjustMix').textContent = 'Your mix · ' + picks.length
+    $('#mixRestore').disabled = !state.options.effects
+    $('#mixClear').disabled = !ids.length
+    $('#mixPicks').innerHTML =
+      picks
+        .map(
+          (p) =>
+            `<button data-adjust="${p.id}" aria-pressed="${p.id === picked}" title="${EFFECT_SLOTS[p.slot][0]}">${effects.get(p.id).label}</button>`,
+        )
+        .join('') || '<small>Choose a preset to start. Combine one per component.</small>'
+    const el = $('#mixPicks [aria-pressed=true]')
+    if (el) {
+      const row = $('#mixPicks')
+      if (el.offsetLeft < row.scrollLeft || el.offsetLeft + el.offsetWidth > row.scrollLeft + row.clientWidth)
+        row.scrollLeft = el.offsetLeft - 16
+    }
+    $('#mixParams').innerHTML = picked ? effectParams(picks.find((p) => p.id === picked)) : ''
+  }
+}
+function editPicks(next, focus = '', frame = '') {
+  remember()
+  picked = focus
+  if (next) state.options.effects = writeEffects(next) || 'none'
+  else delete state.options.effects
+  if (frame) {
+    state.frame = frame
+    $('#frame').value = frame
+  }
+  update()
+}
+function replayMix() {
+  if (!motionOK()) return
+  for (const a of $('#after iframe')?.contentDocument.getAnimations() || [])
+    if (a.animationName?.startsWith('ts-') && a.timeline === a.effect.target.ownerDocument.timeline) {
+      a.currentTime = 0
+      a.play()
+    }
+}
+function changePick(id) {
+  const e = effects.get(id),
+    prev = currentPicks(),
+    active = prev.some((p) => p.id === id)
+  const kept = prev.filter((p) => p.slot !== e.slot)
+  if (!active) kept.push(readEffects(id)[0])
+  editPicks(kept, active ? '' : id, active ? '' : EFFECT_SLOTS[e.slot][2])
+  if (!active) {
+    replayMix()
+    enter($('#mixParams'), 0, 5)
+  }
+}
+$('#mixShelf').onclick = (ev) => {
+  const el = ev.target.closest('button')
+  if (!el) return
+  if (el.dataset.adjust) {
+    picked = el.dataset.adjust
+    const p = currentPicks().find((p) => p.id === picked)
+    state.frame = p.trigger === 'working' ? 'working' : EFFECT_SLOTS[p.slot][2]
+    $('#frame').value = state.frame
+    update()
+    return
+  }
+  if (el.id === 'removePick') changePick(picked)
+  if (el.id === 'mixClear') editPicks([])
+  if (el.id === 'mixRestore') editPicks(null)
+  if (el.id === 'replayMix') replayMix()
+}
+$('#mixParams').oninput = (ev) => {
+  const x = ev.target,
+    key = x.dataset.tweak
+  if (!key) return
+  const picks = currentPicks(),
+    item = picks.find((p) => p.id === picked)
+  remember(picked + key)
+  item[key] = x.type === 'range' ? +x.value : x.value.replace('#', '')
+  if (x.type === 'range') x.previousElementSibling.textContent = x.value + '%'
+  state.options.effects = writeEffects(picks)
+  if (key === 'trigger') {
+    state.frame = item.trigger === 'working' ? 'working' : EFFECT_SLOTS[item.slot][2]
+    $('#frame').value = state.frame
+  }
+  $('#mixRestore').disabled = false
+  mixView = state.options.effects + '|' + picked
+  update()
+}
+$('#mixParams').onchange = () => {
+  last = ''
+  replayMix()
+}
+$('#mixResults').onclick = (ev) => {
+  const el = ev.target.closest('button')
+  if (!el) return
+  const { pick, fav } = el.dataset
+  if (pick) changePick(pick)
+  if (fav) {
+    if (favs.has(fav)) favs.delete(fav)
+    else favs.add(fav)
+    try {
+      localStorage.studioPresetStars = JSON.stringify([...favs])
+    } catch {
+      notify('Saved for this session only')
+    }
+    if (starredOnly) filterMix(false)
+    else pressed(el, favs.has(fav))
+  }
+  if (el.id === 'mixShowAll') {
+    activeOnly = starredOnly = false
+    $('#mixSearch').value = ''
+    setGroup('All')
+  }
+}
+$('#mixGroups').onclick = (e) => {
+  if (e.target.matches('button')) {
+    $('#mixSearch').value = ''
+    activeOnly = starredOnly = false
+    setGroup(e.target.textContent)
+  }
+}
+$('#mixApplied').onclick = () => {
+  activeOnly = !activeOnly
+  starredOnly = false
+  $('#mixSearch').value = ''
+  setGroup('All')
+}
+$('#mixStar').onclick = () => {
+  starredOnly = !starredOnly
+  activeOnly = false
+  $('#mixSearch').value = ''
+  setGroup('All')
+}
+$('#mixSearch').oninput = () => {
+  activeOnly = starredOnly = false
+  setGroup('All')
+}
+$('#mixSlot').onchange = () => filterMix()
+$('#presets').onclick = $('#presetsSmall').onclick = () => toggleMix(!mixing)
+$('#closeMix').onclick = () => toggleMix(false)
+for (const name of ['browse', 'create', 'createSmall'])
+  $('#' + name).addEventListener(
+    'click',
+    () => {
+      if (mixing) toggleMix(false)
+    },
+    true,
+  )
+
+function openLink() {
+  const q = new URLSearchParams(location.hash.split('?')[1])
+  depth = q.has('advanced') ? 'advanced' : 'simple'
+  mode(q.has('create'))
+  manualMode = new URLSearchParams(location.hash.split('?')[1]).has('mode')
+  state = read()
+  past = []
+  future = []
+  ready = false
+  mixing = q.has('presets')
+  document.body.classList.toggle('mixing', mixing)
+  pressed($('#presets'), mixing)
+  pressed($('#browse'), !making && !mixing)
+  pressed($('#create'), making && !mixing)
+  pressed($('#presetsSmall'), mixing)
+  showMixSettings(false)
+  $('#mixSlot').replaceChildren()
+  render()
+}
+// Keep the same editor state and controls across rotations and tablet breakpoints.
+// Swiping the preview cycles the family. Leave Compare and pinch-to-zoom alone.
+let swipe
+$('#stage').addEventListener(
+  'touchstart',
+  (e) => {
+    swipe =
+      phone.matches &&
+      ready &&
+      !mixing &&
+      !making &&
+      !document.body.dataset.panel &&
+      !$('#screen').classList.contains('compare') &&
+      e.touches.length === 1
+        ? e.touches[0]
+        : null
+  },
+  { passive: true },
+)
+$('#stage').addEventListener(
+  'touchend',
+  (e) => {
+    if (!swipe) return
+    const dx = e.changedTouches[0].clientX - swipe.clientX,
+      dy = e.changedTouches[0].clientY - swipe.clientY
+    swipe = null
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.6) cycle(dx < 0 ? 1 : -1)
+  },
+  { passive: true },
+)
+const dock = $('.mobile'),
+  shelf = $('#mixShelf'),
+  presetsPanel = $('#mixLibrary')
+dock.setAttribute('role', 'navigation')
+dock.setAttribute('aria-label', 'Studio')
+const chooser = document.createElement('div')
+chooser.id = 'chooseMix'
+chooser.className = 'seg'
+chooser.innerHTML = '<button id="browseMix">Presets</button><button id="adjustMix">Your mix</button>'
+presetsPanel.querySelector('h2').prepend(chooser)
+function showMixSettings(adjust) {
+  presetsPanel.classList.toggle('adjust', adjust)
+  pressed($('#adjustMix'), adjust)
+  pressed($('#browseMix'), !adjust)
+}
+$('#browseMix').onclick = () => showMixSettings(false)
+$('#adjustMix').onclick = () => showMixSettings(true)
+function setExpanded(on) {
+  document.body.classList.toggle('expanded', on)
+  for (const el of all('.sheetSize')) {
+    el.setAttribute('aria-expanded', on)
+    el.setAttribute('aria-label', on ? 'Show preview' : 'Expand controls')
+  }
+}
+for (const pane of all('#space>aside')) {
+  const handle = document.createElement('button')
+  handle.className = 'sheetSize'
+  handle.innerHTML = icon('up') + icon('down')
+  handle.onclick = (e) => {
+    if (!e.detail || !dragged) setExpanded(!document.body.classList.contains('expanded'))
+  }
+  let start,
+    dragged = false
+  handle.onpointerdown = (e) => {
+    dragged = false
+    start = e.clientY
+    handle.setPointerCapture(e.pointerId)
+  }
+  handle.onpointerup = (e) => {
+    const delta = e.clientY - start
+    if (Math.abs(delta) < 28) return
+    dragged = true
+    if (delta < 0) setExpanded(true)
+    else if (document.body.classList.contains('expanded')) setExpanded(false)
+    else if (mixing) toggleMix(false)
+    else closePanels()
+  }
+  pane.querySelector('h2').insertBefore(handle, pane.querySelector('h2').lastElementChild)
+}
+function placeTools() {
+  closePanels()
+  if (phone.matches) {
+    $('#root').append(dock)
+    presetsPanel.append(shelf)
+    dock.prepend($('#library'), $('#edit'))
+  } else {
+    $('main').prepend(dock)
+    dock.append($('#library'), $('#edit'))
+    $('.bar').after(shelf)
+  }
+  fit()
+}
+phone.onchange = () => {
+  libraryLayout(phone.matches)
+  placeTools()
+  if (ready) {
+    list(true)
+    guide()
+    paintGuide()
+  }
+}
+placeTools()
+// Keep the focused field above the software keyboard without resizing on pinch zoom.
+function viewport() {
+  const v = window.visualViewport
+  const active = phone.matches && v && v.scale === 1 && innerHeight - v.height > 110
+  root.classList.toggle('keyboard', !!active)
+  if (active) root.style.setProperty('--visible', v.height + 'px')
+  else root.style.removeProperty('--visible')
+}
+window.visualViewport?.addEventListener('resize', viewport)
+phone.addEventListener('change', viewport)
+window.onhashchange = openLink
+openLink()

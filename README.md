@@ -19,7 +19,7 @@
 2. **Set the scene.** Choose from 194 backdrops or pick **None**. Switch between light and dark, open **Code review** and drag **Compare** to see how your edits affect the diff.
 3. **Take it into T3 Code.** Choose **Get theme → Download JSON**. In the desktop app, go to **Settings → Appearance → Add theme → Choose files**, select the JSON and click **Add theme**.
 
-**On a phone**, swipe the preview to try the next theme in a family. Tap **Edit** or **Presets** in the bottom bar, then drag the handle up for more room or down to bring the preview back.
+**On a phone**, swipe the preview to try the next theme in a family. Tap **All 500 themes** for the full gallery or **Library** to browse with the preview visible. In **Edit** or **Presets**, tap the up arrow to expand the controls and the down arrow to bring the preview back.
 
 Prefer a ready-made theme? [Browse all 500 themes](https://mako-code.github.io/t3code-themes/studio/), [see the screenshot gallery](GALLERY.md) or [install the starter set](docs/install.md#the-install-script-macos-linux).
 
@@ -60,8 +60,8 @@ Use **Type** to give code its own font, **Motion** to slow things down or **CSS*
 
 ## Save and share
 
-- **Save** keeps a version under **My themes** in this browser.
-- **Copy link** lets someone else open your design in Studio. Links leave out local images and custom CSS.
+- The **heart** marks a library favourite. **Save** keeps your edited version under **My themes** in this browser.
+- **Get theme → Copy Studio link** lets someone else open your design in Studio. Links leave out local images and custom CSS.
 - **My themes → Export project** saves the full design as a `.t3studio` file. Use **Open file** to keep editing on another device.
 
 Want your theme in the collection? [Submit your Studio project in a pull request](CONTRIBUTING.md#submit-a-theme).
