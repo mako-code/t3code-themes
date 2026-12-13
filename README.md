@@ -19,7 +19,9 @@
 2. **Set the scene.** Choose from 194 backdrops or pick **None**. Switch between light and dark, open **Code review** and drag **Compare** to see how your edits affect the diff.
 3. **Take it into T3 Code.** Choose **Get theme → Download JSON**. In the desktop app, go to **Settings → Appearance → Add theme → Choose files**, select the JSON and click **Add theme**.
 
-**On a phone**, swipe the preview to try the next theme in a family. Tap **All 500 themes** for the full gallery or **Library** to browse with the preview visible. In **Edit** or **Presets**, tap the up arrow to expand the controls and the down arrow to bring the preview back.
+Use **←** and **→** or swipe the preview on a phone to browse all 500 themes. Searches and filters narrow the selection.
+
+**On a phone**, tap **All 500 themes** for the full gallery or **Library** to browse with the preview visible. In **Edit** or **Presets**, tap the up arrow to expand the controls and the down arrow to bring the preview back.
 
 Prefer a ready-made theme? [Browse all 500 themes](https://mako-code.github.io/t3code-themes/studio/), [see the screenshot gallery](GALLERY.md) or [install the starter set](docs/install.md#the-install-script-macos-linux).
 

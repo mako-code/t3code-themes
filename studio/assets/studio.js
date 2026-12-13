@@ -27,8 +27,8 @@ import {
   contrast,
   parseColor,
   toHex,
-} from '../customize.mjs?v=c0e51964fa33'
-import { FRAMES, paint, stageDocument } from '../stage.js?v=c0e51964fa33'
+} from '../customize.mjs?v=593758c739ac'
+import { FRAMES, paint, stageDocument } from '../stage.js?v=593758c739ac'
 const $ = (s) => document.querySelector(s),
   all = (s) => [...document.querySelectorAll(s)]
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
@@ -267,16 +267,19 @@ function historyMove(from, to) {
 const pressed = (el, b) => el.setAttribute('aria-pressed', String(b))
 const chips = (id, m) => pal[id][m].map((c) => `<i style="background:${c}"></i>`).join('')
 let renderedLibrary = ''
-const thumbs = new IntersectionObserver(
-  (entries) => {
+function loadThumbnails(options) {
+  return new IntersectionObserver((entries, observer) => {
     for (const { target, isIntersecting } of entries)
       if (isIntersecting && target.isConnected) {
         target.src = target.dataset.thumb
-        thumbs.unobserve(target)
+        observer.unobserve(target)
       }
-  },
-  { rootMargin: '120px' },
-)
+  }, options)
+}
+const thumbs = loadThumbnails({ rootMargin: '120px' })
+const track = $('#strip')
+const stripThumbs = loadThumbnails({ root: track, rootMargin: '0px 240px' })
+let renderedStrip = ''
 // Show the artwork where it exists and the real conversation for code themes.
 const artFor = new Map(kit.backdrops.flatMap((scene) => scene.all.map((id) => [id, scene])))
 function thumbnail(id) {
@@ -340,11 +343,9 @@ function list(scroll = false) {
   items = matches.filter((t) => !$('#family').value || t.group === $('#family').value)
   $('#count').textContent = items.length
   all('#filters button').forEach((b) => pressed(b, b.dataset.filter === filter))
+  strip()
   // The phone library is closed most of the time. Render thumbnails on demand.
-  if (artOpen || (phone.matches && document.body.dataset.panel !== 'library')) {
-    strip()
-    return
-  }
+  if (artOpen || (phone.matches && document.body.dataset.panel !== 'library')) return
   const rows = $('#rows'),
     previousTop = rows.scrollTop
   const fingerprint = JSON.stringify([filter, family, q, manualMode, state.mode, saved])
@@ -381,22 +382,47 @@ function list(scroll = false) {
       selected.offsetTop + selected.offsetHeight > previousTop + rows.clientHeight)
   )
     revealTheme()
-  strip()
 }
+
+function centerStrip() {
+  const active = track.querySelector('[aria-pressed=true]')
+  if (active && track.clientWidth) track.scrollLeft = active.offsetLeft + (active.offsetWidth - track.clientWidth) / 2
+}
+// On phones the strip is hidden while choosing a theme from the library.
+new ResizeObserver(centerStrip).observe(track)
 function strip() {
-  const g = pal[state.id].group,
-    rows = index.filter((t) => t.group === g),
-    n = rows.findIndex((t) => t.id === state.id)
-  $('#near').textContent = g
-  $('#pos').textContent = n + 1 + ' / ' + rows.length
-  $('#strip').innerHTML = rows
-    .map(
-      ({ id }) =>
-        `<button data-theme="${id}" aria-pressed="${id === state.id}"><img alt="" src="${thumbnail(id)}"><span>${name(id)}</span></button>`,
-    )
-    .join('')
-  const b = $('#strip [aria-pressed=true]')
-  $('#strip').scrollLeft = b.offsetLeft - $('#strip').clientWidth / 2 + b.offsetWidth / 2
+  const n = items.findIndex((t) => t.id === state.id)
+  $('#near').textContent = !items.length ? 'No matches' : items.length === index.length ? 'Themes' : 'Results'
+  $('#pos').textContent = n < 0 ? items.length : n + 1 + ' / ' + items.length
+  $('#left').disabled = $('#right').disabled = !items.length || (n === 0 && items.length === 1)
+
+  // Keep the full rail scrollable without rebuilding it on each step.
+  const key = JSON.stringify([manualMode, state.mode, items.map((t) => t.id)])
+  const focused = track.contains(document.activeElement)
+  if (renderedStrip !== key) {
+    renderedStrip = key
+    stripThumbs.disconnect()
+    track.innerHTML = items
+      .map(
+        ({ id }) =>
+          `<button data-theme="${id}" tabindex="-1" aria-pressed="false"><img alt="" data-thumb="${thumbnail(id)}"><span>${name(id)}</span></button>`,
+      )
+      .join('')
+    for (const image of track.querySelectorAll('img')) stripThumbs.observe(image)
+    track.scrollLeft = 0
+  }
+  const prev = track.querySelector('[tabindex="0"]')
+  const next = track.children[Math.max(0, n)]
+  if (prev && prev !== next) {
+    prev.tabIndex = -1
+    pressed(prev, false)
+  }
+  if (next) {
+    next.tabIndex = 0
+    pressed(next, n >= 0)
+    if (focused) next.focus({ preventScroll: true })
+  }
+  centerStrip()
 }
 const modal = $('dialog')
 let artOpen = false,
@@ -455,8 +481,11 @@ function cycle(dir) {
     setScene(scenes[(p + dir + scenes.length) % scenes.length])
     return
   }
-  const group = index.filter((t) => t.group === pal[state.id].group)
-  select(group[(group.findIndex((t) => t.id === state.id) + dir + group.length) % group.length].id)
+  if (!items.length) return
+  const n = items.findIndex((t) => t.id === state.id)
+  // A new filter can leave the preview outside the results. Enter from either end.
+  const next = n < 0 ? (dir > 0 ? 0 : items.length - 1) : (n + dir + items.length) % items.length
+  if (next !== n) select(items[next].id)
 }
 function fit() {
   const el = $('#screen'),
@@ -1368,7 +1397,7 @@ const actions = {
   },
   help: () =>
     show(
-      '<h1>Studio guide</h1><p>Use Presets to mix artwork, edge lights, animation and finishes. Select a chip in Your mix to fine-tune it. Use Create to generate a palette, choose a backdrop and name your theme. Choose Quick edits for quick decisions or Advanced for independent colours, layers, typography, motion and CSS. Switch at any time to keep editing the same theme. Save stores a version under My themes in this browser.</p><p>Choose a base in Library. The editor keeps your adjustments as you switch themes. Compare splits the preview between the original and your version. Drag the divider to reveal either side.</p><p>Hearts save base themes on this device. Copy a link to keep a mix. Links leave out custom CSS and local images. Use Get theme to include them in the JSON. My themes can export an editable project to use on another device.</p><p><kbd>/</kbd> Search · <kbd>← →</kbd> Family · <kbd>F</kbd> Focus · <kbd>C</kbd> Compare · <kbd>⌘ / Ctrl Z</kbd> Undo</p><p>Previews use a mock T3 Code window. Text, code and terminal ratios use the foreground and background colours before artwork.</p><a href="https://github.com/mako-code/t3code-themes" target="_blank" rel="noopener">Repository and installation guide ↗</a>',
+      '<h1>Studio guide</h1><p>Use Presets to mix artwork, edge lights, animation and finishes. Select a chip in Your mix to fine-tune it. Use Create to generate a palette, choose a backdrop and name your theme. Choose Quick edits for quick decisions or Advanced for independent colours, layers, typography, motion and CSS. Switch at any time to keep editing the same theme. Save stores a version under My themes in this browser.</p><p>Choose a base in Library. Use the arrows or swipe the preview on a phone to browse all themes. Searches and filters narrow the selection. The editor keeps your adjustments as you switch themes. Compare splits the preview between the original and your version. Drag the divider to reveal either side.</p><p>Hearts save base themes on this device. Copy a link to keep a mix. Links leave out custom CSS and local images. Use Get theme to include them in the JSON. My themes can export an editable project to use on another device.</p><p><kbd>/</kbd> Search · <kbd>← →</kbd> Previous / next theme · <kbd>F</kbd> Focus · <kbd>C</kbd> Compare · <kbd>⌘ / Ctrl Z</kbd> Undo</p><p>Previews use a mock T3 Code window. Text, code and terminal ratios use the foreground and background colours before artwork.</p><a href="https://github.com/mako-code/t3code-themes" target="_blank" rel="noopener">Repository and installation guide ↗</a>',
     ),
 }
 for (let [id, fn] of Object.entries(actions)) $('#' + id).onclick = fn
@@ -1448,7 +1477,10 @@ document.addEventListener('keydown', (e) => {
     if (document.body.dataset.panel !== 'library') actions.library()
     $(artOpen ? '#findArt' : '#query').focus()
   }
-  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') cycle(e.key === 'ArrowRight' ? 1 : -1)
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    e.preventDefault()
+    cycle(e.key === 'ArrowRight' ? 1 : -1)
+  }
   if (e.key === 'f') actions.expand()
   if (e.key === 'c' && ready) toggleCompare()
 })
@@ -2649,7 +2681,7 @@ function openLink() {
   render()
 }
 // Keep the same editor state and controls across rotations and tablet breakpoints.
-// Swiping the preview cycles the family. Leave Compare and pinch-to-zoom alone.
+// Swiping the preview follows the library results. Leave Compare and pinch-to-zoom alone.
 let swipe
 $('#stage').addEventListener(
   'touchstart',

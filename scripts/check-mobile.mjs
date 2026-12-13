@@ -9,6 +9,7 @@ import { resolve, sep } from 'node:path';
 
 const { chromium, webkit } = createRequire(new URL('../film/kinetic/package.json', import.meta.url))('playwright-core');
 const root = resolve('.');
+const catalogue = JSON.parse(readFileSync(resolve(root, 'themes.json'), 'utf8'));
 const site = 'https://studio.test/t3code-themes/';
 const sizes = [[320, 568], [360, 640], [390, 844], [412, 765], [448, 874], [768, 1024], [844, 390], [568, 320], [820, 1180], [1024, 768], [1280, 720], [1440, 900]];
 
@@ -62,12 +63,70 @@ async function check(browser, [width, height]) {
   }
 
   const tap = selector => desktop ? page.locator(selector).click() : page.locator(selector).tap();
+  async function checkNavigation() {
+    // Alpenglow starts Journeys, immediately after the last Diagnostics theme.
+    const start = catalogue.findIndex(t => t.id === 't3-alpenglow');
+    assert.notEqual(catalogue[start - 1].group, catalogue[start].group);
+    const selected = async (position, list = catalogue) => {
+      const id = list[position].id;
+      await page.locator('html[data-ready="' + id + '"]').waitFor();
+      assert.equal(await page.textContent('#pos'), (position + 1) + ' / ' + list.length);
+      assert.equal(await page.locator('#strip [aria-pressed=true]').getAttribute('data-theme'), id);
+      await page.waitForFunction(() => {
+        const rail = document.querySelector('#strip').getBoundingClientRect();
+        const img = document.querySelector('#strip [aria-pressed=true] img');
+        const rect = img.getBoundingClientRect();
+        return img.naturalWidth && rect.left >= rail.left - 1 && rect.right <= rail.right + 1;
+      });
+    };
+    const swipe = async direction => page.locator('#stage').evaluate((stage, direction) => {
+      for (const type of ['touchstart', 'touchend']) {
+        const x = type === 'touchstart' ? 180 : 180 - direction * 120;
+        const event = new Event(type, { bubbles: true });
+        event[type === 'touchstart' ? 'touches' : 'changedTouches'] = [{ clientX: x, clientY: 100 }];
+        stage.dispatchEvent(event);
+      }
+    }, direction);
+
+    await page.goto(site + 'studio/index.html#alpenglow');
+    await selected(start);
+    assert.deepEqual(await page.locator('#strip button').evaluateAll(nodes => nodes.map(n => n.dataset.theme)),
+      catalogue.map(t => t.id));
+    assert.ok(await page.locator('#strip img[src]').count() < 30, 'load only nearby previews');
+    if (desktop) await page.keyboard.press('ArrowLeft');
+    else await swipe(-1);
+    await selected(start - 1);
+    if (desktop) await tap('#right');
+    else await swipe(1);
+    await selected(start);
+
+    await page.goto(site + 'studio/index.html#hanami');
+    await selected(0);
+    if (desktop) await tap('#left');
+    else await swipe(-1);
+    await selected(catalogue.length - 1);
+    if (desktop) await page.keyboard.press('ArrowRight');
+    else await swipe(1);
+    await selected(0);
+    if (desktop) {
+      const results = catalogue.filter(t => t.group === 'Journeys');
+      await page.selectOption('#family', 'Journeys');
+      await tap('#left');
+      await selected(results.length - 1, results);
+      await tap('#right');
+      await selected(0, results);
+      await tap('#locate');
+      await selected(start);
+    }
+  }
+
   // Clipboard permission prompts differ between browser engines. Exercise the
   // generated link by loading it again, without writing to the system clipboard.
   await page.addInitScript(() => Object.defineProperty(navigator, 'clipboard', {
     value: { writeText: async value => { window.copied = value; } },
   }));
   try {
+    if (width === 390 || width === 1440) await checkNavigation();
     await page.goto(site + 'studio/index.html#classic');
     await page.locator('html[data-ready="t3-classic"]').waitFor();
     await layout('browse');
@@ -87,11 +146,15 @@ async function check(browser, [width, height]) {
     await tap('[data-filter=All]');
     await tap('#layout');
     await page.fill('#query', 'unmatched theme name');
+    assert.equal(await page.locator('#strip button').count(), 0);
+    assert.ok(await page.isDisabled('#right'));
     await tap('#showAll');
     assert.equal(await page.locator('#rows [data-theme]').count(), 500);
     await page.fill('#query', 'hanami');
     await tap('#rows [data-theme=t3-hanami]');
     await page.locator('html[data-ready="t3-hanami"]').waitFor();
+    assert.equal(await page.textContent('#pos'), '1 / 1');
+    assert.ok(await page.isDisabled('#left'));
     await tap('#light');
     await tap('#prefs');
     await tap('#surfaces [value=light]');
