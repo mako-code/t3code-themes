@@ -81,10 +81,50 @@ async function verify(b, [width, height]) {
     await tap('Round')
     await layout('style')
     await tap('Art')
-    await p.locator('.filter input').fill('moon')
-    await tap(p.locator('[data-scene=t3-hanami]'))
+    const filter = p.locator('.filter input')
+    await filter.fill('moon')
+    const tiles = p.locator('.artWall [data-scene]')
+    const first = tiles.first()
+    const last = tiles.last()
+    const settled = p.locator('.artWall[aria-busy=false]')
+    await tap(last)
+    await settled.waitFor()
+    await last.focus()
+    // Test the shortcut without triggering WebKit's native Back navigation.
+    const allowed = await last.evaluate((el) =>
+      el.dispatchEvent(
+        new KeyboardEvent('keydown', {
+          key: 'ArrowLeft',
+          ctrlKey: true,
+          bubbles: true,
+          cancelable: true,
+        }),
+      ),
+    )
+    assert.ok(allowed, 'Leave modified arrows to the browser')
+    assert.equal(await last.getAttribute('aria-pressed'), 'true')
+    for (const [key, target] of [
+      ['ArrowRight', first],
+      ['ArrowLeft', last],
+    ]) {
+      await p.keyboard.press(key)
+      await settled.waitFor()
+      assert.equal(await target.getAttribute('aria-pressed'), 'true', key + ' should wrap in filtered art')
+      assert.ok(await target.evaluate((el) => el === document.activeElement), key + ' should move focus')
+      const visible = await target.evaluate((el) => {
+        const tile = el.getBoundingClientRect()
+        const wall = el.parentElement.getBoundingClientRect()
+        const height = Math.min(tile.bottom, wall.bottom) - Math.max(tile.top, wall.top)
+        return height >= Math.min(tile.height, wall.height - 24) - 1
+      })
+      assert.ok(visible, 'Focused backdrop is clipped by the picker')
+    }
+    await tap('Undo')
+    assert.equal(await first.getAttribute('aria-pressed'), 'true')
+    await filter.press('ArrowLeft')
+    assert.equal(await first.getAttribute('aria-pressed'), 'true', 'Typing must not change the backdrop')
     await tap(p.locator('[data-scene=t3-moon-jelly]'))
-    assert.equal(await p.locator('.filter input').inputValue(), 'moon')
+    assert.equal(await filter.inputValue(), 'moon')
     await layout('backdrops')
     await tap('Colour')
     await tap('Deep')

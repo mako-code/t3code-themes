@@ -53,6 +53,12 @@ function Artwork() {
   const { s, scene, scenes, setScene, find, setFind, loading } = useStudio()
   const gallery = useRef(null)
   const previous = useRef(scene.id)
+  function browse(event) {
+    if (event.defaultPrevented || event.nativeEvent.isComposing) return
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+    const next = moveFocus(event)
+    if (next) setScene(next.dataset.scene)
+  }
   useLayoutEffect(() => {
     if (previous.current === scene.id && find) {
       gallery.current.scrollTop = 0
@@ -77,7 +83,7 @@ function Artwork() {
         set={setFind}
         enter={() => scenes.length && setScene(scenes[0].id)}
       />
-      <div className="artWall" ref={gallery} aria-busy={loading}>
+      <div className="artWall" ref={gallery} aria-busy={loading} onKeyDown={browse}>
         {scenes.map((t) => (
           <button
             key={t.id}

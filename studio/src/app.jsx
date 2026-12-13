@@ -116,7 +116,9 @@ export function moveFocus(event) {
   const index = options.indexOf(event.target)
   if (index < 0) return
   event.preventDefault()
-  options[(index + delta + options.length) % options.length].focus()
+  const next = options[(index + delta + options.length) % options.length]
+  next.focus()
+  return next
 }
 function Toggle({ title, value, onChange }) {
   return (
