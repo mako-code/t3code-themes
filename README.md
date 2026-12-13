@@ -70,6 +70,6 @@ Want your theme in the collection? [Submit your Studio project in a pull request
 
 [Installation and CLI](docs/install.md) · [Report a problem](https://github.com/mako-code/t3code-themes/issues/new/choose) · [Contributing](CONTRIBUTING.md) · [Licences](NOTICE.md)
 
-T3 Theme Studio is an independent community project, unaffiliated with T3 Code. The [themes are MIT licensed](LICENSE). [Studio uses PolyForm Noncommercial](studio/LICENSE.md). The themes you create are yours.
+T3 Theme Studio is an independent community project, unaffiliated with T3 Code. Studio and the themes are [MIT licensed](LICENSE). The themes you create are yours.
 
 [daydream]: https://mako-code.github.io/t3code-themes/studio/#apricot-jam?mode=dark&frame=draft&scene=mistral&create=1&advanced=1&name=Daydream&corners=1&font=serif&accent=%23f18158&accent2=%23db4796&tint=%23f18158&effects=rim-cold-front%3A72%3A70%3Afba586%3Afdadd0%3Aworking%2Crow-frost%3A100%3A64%3A%3A%3Aall%2Cinlay-afterimage%3A169%3A100%3A%3A%3Aall&layers=%5B%7B%22kind%22%3A%22Aurora%22%2C%22target%22%3A%22Conversation%22%2C%22mode%22%3A%22both%22%2C%22blend%22%3A%22normal%22%2C%22a%22%3A%22%23fdb297%22%2C%22b%22%3A%22%23db4796%22%2C%22x%22%3A22%2C%22y%22%3A24%2C%22angle%22%3A140%2C%22opacity%22%3A34%2C%22size%22%3A82%7D%5D

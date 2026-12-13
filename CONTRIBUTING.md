@@ -37,8 +37,6 @@ node studio/customize.mjs --check # every theme through the customizer
 shellcheck -s sh install.sh
 ```
 
-## Licences
+## Licence
 
-Contributions outside `studio/` are accepted under the [MIT licence](LICENSE). Contributions to `studio/` are
-accepted under the Studio's licence, [PolyForm Noncommercial 1.0.0](studio/LICENSE.md). By opening a pull request you
-agree to that for what you contribute.
+By opening a pull request, you agree to license your contributions under the [MIT licence](LICENSE).
