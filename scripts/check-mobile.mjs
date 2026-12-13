@@ -149,6 +149,8 @@ async function check(browser, [width, height]) {
     await page.goto(site + 'studio/index.html#classic');
     await page.locator('html[data-ready="t3-classic"]').waitFor();
     await layout('browse');
+    assert.equal(await page.textContent('#download span'), 'Export');
+    assert.equal(await page.textContent(phone ? '#library span' : '#browse span'), 'Discover');
     if (!desktop && !tablet && height > 500) {
       await tap('#allThemes');
       assert.equal(await page.isVisible('#stage'), false);
@@ -243,16 +245,34 @@ async function check(browser, [width, height]) {
       assert.equal(await page.textContent('#createSmall span'), 'Edit theme');
       await tap(height > 500 ? '#tune' : '#createSmall');
       await page.locator('#toolGrid').waitFor();
-    } else await tap('#create');
+    } else {
+      await tap('#create');
+      await tap('#useCurrent');
+      await page.waitForFunction(() => location.hash.includes('create=1'));
+      assert.equal(await page.inputValue('#projectName'), 'Hanami');
+      await checkSwitches('#maker');
+      await page.fill('#projectName', 'My Hanami');
+      await tap('#frosted');
+      await tap('#browse');
+      await page.waitForFunction(() => !location.hash.includes('create=1'));
+      await tap('#drafts');
+      assert.equal(await page.locator('#favourites button').count(), 1);
+      await tap('[data-load="0"]');
+      await page.waitForFunction(() => location.hash.includes('glass=true'));
+      assert.equal(await page.inputValue('#projectName'), 'My Hanami');
+      await tap('#browse');
+      await tap('#create');
+      await tap('#newProject');
+      await page.locator('html[data-ready="t3-plain"]').waitFor();
+      await layout('blank theme');
+    }
     await page.fill('#projectName', 'Long mobile project name for preview layout');
     await layout('name');
     await page.fill('#projectName', 'On the go');
-    if (phone) {
-      await tap('[data-tool=colours]');
-      await tap('[data-style=t3-plunge]');
-      await page.locator('html[data-ready="t3-plunge"]').waitFor();
-      await layout('colours');
-    }
+    if (phone) await tap('[data-tool=colours]');
+    await tap('[data-style=t3-plunge]');
+    await page.locator('html[data-ready="t3-plunge"]').waitFor();
+    await layout('colours');
     await tap('[data-seed="#f18158"]');
     await page.waitForFunction(() => location.hash.includes('f18158'));
     await tap('#undo');
@@ -322,12 +342,11 @@ async function check(browser, [width, height]) {
     if (!desktop && !tablet) await tap('#adjustMix');
     await layout('mix');
     await tap('#closeMix');
-    if (phone) {
-      await tap('#draftsSmall');
-      await layout('projects');
-      assert.equal(await page.locator('#versions [data-load]').count(), 2);
-      await tap('#saveCopy');
-    } else await tap('#keep');
+    await tap(phone ? '#draftsSmall' : '#drafts');
+    await layout('projects');
+    assert.equal(await page.locator('#versions [data-load]').count(), 2);
+    assert.equal(await page.textContent('#port'), 'Back up project');
+    await tap('#saveCopy');
     await tap('#saveForm button.primary');
     await tap(desktop || tablet ? '#drafts' : '#draftsSmall');
     await tap('[data-load="0"]');
@@ -344,6 +363,7 @@ async function check(browser, [width, height]) {
       });
     });
     await tap('#download');
+    assert.equal(await page.textContent('#dialogBody h1'), 'Export & share');
     await layout('download');
     if (width === 390) {
       await tap('#sendFile');
