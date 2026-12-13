@@ -36,6 +36,24 @@ async function check(browser, [width, height]) {
     await route.fulfill({ path, ...(/\.m?js$/.test(path) ? { contentType: 'text/javascript' } : {}) });
   });
 
+  async function checkSwitches(scope) {
+    const switches = await page.locator(scope + ' input[type=checkbox]:visible').evaluateAll(nodes =>
+      nodes.map(el => {
+        const {width, height} = el.getBoundingClientRect();
+        const thumb = getComputedStyle(el, '::before');
+        return {
+          name: el.labels[0].textContent.trim(),
+          size: [width, height, parseFloat(thumb.width), parseFloat(thumb.height)],
+          row: el.labels[0].getBoundingClientRect().height,
+        };
+      }));
+    assert.ok(switches.length, 'expected switches in ' + scope);
+    for (const {name, size, row} of switches) {
+      assert.deepEqual(size, [38, 22, 16, 16], name + ' track and thumb');
+      assert.ok(row >= (desktop ? 34 : 44), name + ' label target');
+    }
+  }
+
   async function layout(step) {
     // Desktop and tablet panels slide in. Measure them once their entrance has settled.
     if (desktop || tablet) await page.evaluate(async () => {
@@ -158,7 +176,9 @@ async function check(browser, [width, height]) {
     assert.ok(await page.isDisabled('#left'));
     await tap('#light');
     await tap('#prefs');
+    await checkSwitches('dialog');
     await tap('#surfaces [value=light]');
+    await checkSwitches('dialog');
     await tap('#close');
     await page.selectOption('#frame', 'program');
     await tap('#compare');
@@ -185,7 +205,13 @@ async function check(browser, [width, height]) {
       await layout('typography');
       await tap('#toolBack');
       await tap('[data-tool=look]');
+      await checkSwitches('#maker');
       await tap('#frosted');
+      await checkSwitches('#maker');
+      await tap('#animate');
+      await tap('#animate');
+      assert.ok(await page.isChecked('#frosted'));
+      assert.ok(await page.isChecked('#animate'));
       await tap('[data-set=shadows][data-pick="2"]');
       await layout('appearance');
       if (width === 390) {
@@ -279,6 +305,7 @@ async function check(browser, [width, height]) {
     for (const tab of ['Design', 'Colour', 'Type', 'Motion', 'CSS', 'Layers']) {
       await tap('#tabs button:text-is("' + tab + '")');
       await layout(tab);
+      if (['Design', 'Colour', 'Type', 'Motion'].includes(tab)) await checkSwitches('#controls');
     }
     await tap('[data-fill=Aurora]');
     if (!desktop && !tablet && height > 500) {
