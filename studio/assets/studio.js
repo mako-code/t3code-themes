@@ -27,13 +27,14 @@ import {
   contrast,
   parseColor,
   toHex,
-} from '../customize.mjs?v=115a44bb58d8'
-import { FRAMES, paint, stageDocument } from '../stage.js?v=115a44bb58d8'
+} from '../customize.mjs?v=8ecbd9317104'
+import { FRAMES, paint, stageDocument } from '../stage.js?v=8ecbd9317104'
 const $ = (s) => document.querySelector(s),
   all = (s) => [...document.querySelectorAll(s)]
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
 const paths = {
   image: 'M3 4H21V20H3ZM3 17L9 11L13 15L16 12L21 17M16 8H16.1',
+  settings: 'M10 2H14L14.8 4.7L17 6L19.7 5.3L21.7 8.7L19.7 10.7V13.3L21.7 15.3L19.7 18.7L17 18L14.8 19.3L14 22H10L9.2 19.3L7 18L4.3 18.7L2.3 15.3L4.3 13.3V10.7L2.3 8.7L4.3 5.3L7 6L9.2 4.7ZM15.5 12A3.5 3.5 0 1 1 8.5 12A3.5 3.5 0 1 1 15.5 12Z',
   sparkle: 'M10 3Q11 12 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 3ZM19 2V8M16 5H22',
   grid: 'M4 4H10V10H4ZM14 4H20V10H14ZM4 14H10V20H4ZM14 14H20V20H14Z',
   list: 'M3 5H5V7H3ZM3 11H5V13H3ZM3 17H5V19H3ZM9 6H21M9 12H21M9 18H21',
@@ -104,7 +105,7 @@ body{background:var(--canvas);color:var(--text);font:16px/1.5 system-ui}
 }
 
 $('#root').innerHTML =
-  `<header><div class="brand">${logo}<span>T3 Theme Studio</span><strong id="activeTitle"></strong></div><div class="tools">${btn('undo', 'Undo') + btn('redo', 'Redo')}<i></i>${btn('help', 'Shortcuts and help') + btn('share', 'Copy link') + btn('keep', 'Save project', 'save', 'Save') + btn('download', 'Get theme', 'download', 'Get theme')}</div></header>
+  `<header><div class="brand">${logo}<span>T3 Theme Studio</span><strong id="activeTitle"></strong></div><div class="tools">${btn('undo', 'Undo') + btn('redo', 'Redo')}<i></i>${btn('help', 'Shortcuts and help') + btn('share', 'Copy link') + btn('keep', 'Save a copy', 'save', 'Save a copy') + btn('download', 'Export or share theme', 'download', 'Export')}</div></header>
 <div id="space"><aside id="collection"><h2>Library <small id="count" aria-live="polite"></small>${btn('locate', 'Show current theme', 'target') + btn('layout', 'Show grid', 'grid') + btn('closeLib', 'Close library', 'close')}</h2>
 <label class="search">${icon('search')}<input type="search" placeholder="Search themes" aria-label="Search themes" id="query"><kbd>/</kbd></label>
 <div class="libraryTools"><select id="family" aria-label="Filter by family"></select>
@@ -447,6 +448,7 @@ function libraryView(art) {
   document.body.classList.toggle('artOpen', art)
   if (art) showArt()
   else list(true)
+  syncNavigation()
 }
 function openPanel(panel) {
   const repeat = innerWidth <= 1100 && document.body.dataset.panel === panel
@@ -461,7 +463,7 @@ function openPanel(panel) {
 }
 function select(id) {
   if (making && !leaveDraft()) return
-  if (phone.matches && making) returnTo = null
+  if (making) returnTo = null
   const browsing = phone.matches && document.body.dataset.panel === 'library' && !artOpen
   const expanded = document.body.classList.contains('expanded')
   if (!browsing) closePanels()
@@ -485,16 +487,31 @@ function select(id) {
   state.frame = dev.has(pal[id].group) ? 'program' : state.frame === 'program' ? 'draft' : state.frame
   render()
 }
+function nextIndex(n, direction, length) {
+  if (n < 0) return direction > 0 ? 0 : length - 1
+  return (n + direction + length) % length
+}
 function cycle(dir) {
+  if (artOpen && $('#gallery').clientWidth) {
+    const choices = all('#art [data-scene]')
+    if (!choices.length) return
+    const active = artFor.get(state.parts.scene || state.id).id
+    const n = choices.findIndex((button) => button.dataset.scene === active)
+    const next = choices[nextIndex(n, dir, choices.length)]
+    next.scrollIntoView({ block: 'nearest' })
+    if ($('#art').contains(document.activeElement)) next.focus({ preventScroll: true })
+    next.click()
+    return
+  }
   if (making) {
-    const p = scenes.indexOf(state.parts.scene)
-    setScene(scenes[(p + dir + scenes.length) % scenes.length])
+    const active = artFor.get(state.parts.scene || state.id).id
+    const n = orderedScenes.findIndex((s) => s.id === active)
+    setScene(orderedScenes[nextIndex(n, dir, orderedScenes.length)].id)
     return
   }
   if (!items.length) return
   const n = items.findIndex((t) => t.id === state.id)
-  // A new filter can leave the preview outside the results. Enter from either end.
-  const next = n < 0 ? (dir > 0 ? 0 : items.length - 1) : (n + dir + items.length) % items.length
+  const next = nextIndex(n, dir, items.length)
   if (next !== n) select(items[next].id)
 }
 function fit() {
@@ -1319,14 +1336,13 @@ function getTheme() {
     modified = Object.keys(changed(options)).length > 0
   const file = modified || mixed ? customId(mixed ? mixId(id, parts) : id, options, mixed) : id
   const mobile = phone.matches
-  show(`<h1>${mobile ? 'Export & share' : 'Get theme'}</h1>
+  show(`<h1>Export &amp; share</h1>
  <p>${mobile ? 'Send the JSON file to your computer to install both light and dark modes.' : 'One JSON file includes light and dark modes.'}</p>
  <label>Theme name<input id="exportName" maxlength="48" value="${esc(out.name)}"></label>
  <button class="primary" id="save">${icon('download')}Download JSON</button>
- ${mobile && navigator.share ? '<button id="sendFile">' + icon('share') + 'Share theme file</button>' : ''}
+ ${navigator.share ? '<button id="sendFile">' + icon('share') + 'Share theme file</button>' : ''}
  <button id="copyLink">${icon('share')}Copy Studio link</button>
- ${options.css || stack().some((l) => l.kind === 'Image') ? '<p>Links omit local images and custom CSS. Download the JSON to keep both.</p>' : ''}
- ${mobile ? '<p>Copy a Studio link to keep editing on another device.</p>' : ''}
+ ${options.css || stack().some((l) => l.kind === 'Image') ? '<p>Links omit local images and custom CSS. Use My themes → Back up project to keep editing with both.</p>' : '<p>Copy a Studio link to keep editing on another device.</p>'}
  <p class="guideText">In T3 Code on desktop, open <b>Settings → Appearance → Add theme</b> and choose the file.</p>
  <details><summary>Install from a terminal</summary><textarea readonly id="cmd" aria-label="Installation command"></textarea><button id="copyCmd">Copy command</button><p>T3 Code reads up to 32 theme files.</p></details>`)
   $('#copyLink').onclick = async () => {
@@ -1390,7 +1406,7 @@ const actions = {
   },
   reset: () => {
     remember()
-    state.options = phone.matches && making ? { name: state.options.name || name(state.id) } : {}
+    state.options = making ? { name: state.options.name || name(state.id) } : {}
     state.parts = {}
     state.own = false
     render()
@@ -1398,11 +1414,7 @@ const actions = {
   left: () => cycle(-1),
   right: () => cycle(1),
   shuffle: () => {
-    if (making) {
-      if (phone.matches) return randomProject()
-      generate()
-      return
-    }
+    if (making) return randomProject()
     const others = items.filter((t) => t.id !== state.id)
     if (others.length) select(others[Math.floor(Math.random() * others.length)].id)
     else notify('Try a broader filter')
@@ -1427,19 +1439,16 @@ const actions = {
     list()
     notify(saved.includes(id) ? 'Added to favourites' : 'Removed from favourites')
   },
-  help: () => {
-    if (phone.matches) {
-      show(`<h1>Studio guide</h1>
-      <p><b>Discover</b> themes by swiping the preview. Tap Discover again to search the library. Tap the heart to keep a favourite.</p>
-      <p><b>Customize this theme</b> edits a copy. Use Create to start from scratch. Tap a tool to edit, the up arrow for more space or the expand icon for a full preview.</p>
-      <p><b>My themes</b> keeps drafts and favourites in this browser. Download a project file to back up your work.</p>
-      <p><b>Export</b> lets you share a link or download a theme for T3 Code on desktop.</p>`)
-      return
-    }
-    show(
-      '<h1>Studio guide</h1><p>Use Presets to mix artwork, edge lights, animation and finishes. Select a chip in Your mix to fine-tune it. Use Create to generate a palette, choose a backdrop and name your theme. Choose Quick edits for quick decisions or Advanced for independent colours, layers, typography, motion and CSS. Switch at any time to keep editing the same theme. Save stores a version under My themes in this browser.</p><p>Choose a base in Library. Use the arrows or swipe the preview on a phone to browse all themes. Searches and filters narrow the selection. The editor keeps your adjustments as you switch themes. Compare splits the preview between the original and your version. Drag the divider to reveal either side.</p><p>Hearts save base themes on this device. Copy a link to keep a mix. Links leave out custom CSS and local images. Use Get theme to include them in the JSON. My themes can export an editable project to use on another device.</p><p><kbd>/</kbd> Search · <kbd>← →</kbd> Previous / next theme · <kbd>F</kbd> Focus · <kbd>C</kbd> Compare · <kbd>⌘ / Ctrl Z</kbd> Undo</p><p>Previews use a mock T3 Code window. Text, code and terminal ratios use the foreground and background colours before artwork.</p><a href="https://github.com/mako-code/t3code-themes" target="_blank" rel="noopener">Repository and installation guide ↗</a>',
-    )
-  },
+  help: () =>
+    show(`<h1>Studio guide</h1>
+      <p><b>Discover</b> shows the library. ${phone.matches ? 'Swipe the preview to change themes. Tap Discover again to search.' : 'Use the arrow keys to change themes.'} Searches and filters narrow the selection.</p>
+      <p><b>Create</b> lets you customize the current theme, start from scratch or try a random design. Try several backdrops without leaving the picker.</p>
+      <p><b>Effects</b> adds presets for components, backgrounds and motion. Select an effect in <b>Your mix</b> to adjust it.</p>
+      <p><b>My themes</b> keeps drafts, copies and favourites in this browser. Use <b>Back up project</b> to keep all editable settings on another device.</p>
+      <p><b>Export</b> downloads a theme for T3 Code on desktop. Studio links omit local images and custom CSS.</p>
+      ${phone.matches ? '<p>Use the up arrow for more space or the expand icon for a full preview.</p>' : '<p><kbd>/</kbd> Search · <kbd>← →</kbd> Previous or next · <kbd>F</kbd> Focus · <kbd>C</kbd> Compare · <kbd>⌘ / Ctrl Z</kbd> Undo</p>'}
+      <p>Previews use a mock T3 Code window. Contrast ratios exclude background artwork.</p>
+      <a href="https://github.com/mako-code/t3code-themes" target="_blank" rel="noopener">Repository and installation guide ↗</a>`),
 }
 for (let [id, fn] of Object.entries(actions)) $('#' + id).onclick = fn
 for (let m of ['light', 'dark'])
@@ -1554,6 +1563,10 @@ const scenes = [
   'longplay',
   'sea-turtle',
 ].map((x) => 't3-' + x)
+const orderedScenes = [
+  ...scenes.map((id) => artFor.get(id)),
+  ...sets.scene.filter((s) => !scenes.includes(s.id)),
+]
 let making = false,
   sceneQuery = '',
   drafts = []
@@ -1565,17 +1578,17 @@ function readDrafts() {
   }
 }
 drafts = readDrafts()
-const makeNav = `<nav class="workspace" aria-label="Workspace">${btn('browse', 'Browse', 'library', 'Browse') + btn('create', 'Create', 'plus', 'Create') + btn('presets', 'Presets', 'layers', 'Presets') + btn('drafts', 'My themes', 'folder', 'My themes')}</nav>`
+const makeNav = `<nav class="workspace" aria-label="Workspace">${btn('browse', 'Discover', 'library', 'Discover') + btn('create', 'Create', 'plus', 'Create') + btn('presets', 'Effects', 'layers', 'Effects') + btn('drafts', 'My themes', 'folder', 'My themes')}</nav>`
 $('.brand').insertAdjacentHTML('afterend', makeNav)
 $('.mobile').insertAdjacentHTML(
   'afterbegin',
   btn('createSmall', 'Create', 'plus', 'Create') +
-    btn('presetsSmall', 'Presets', 'layers', 'Presets') +
+    btn('presetsSmall', 'Effects', 'layers', 'Effects') +
     btn('draftsSmall', 'My themes', 'folder', 'My themes'),
 )
 $('#panel').insertAdjacentHTML(
   'afterend',
-  '<aside id="builder"><h2><span id="desktopTitle">Create a theme</span><button id="toolBack" aria-label="All editing tools" hidden>' +
+  '<aside id="builder"><h2><span id="desktopTitle">Create</span><button id="toolBack" aria-label="All editing tools" hidden>' +
     icon('left') +
     '</button><span id="toolTitle">Create</span><small role="status" id="draftStatus"></small><button id="closeBuild" aria-label="Close controls">' +
     icon('close') +
@@ -1625,7 +1638,6 @@ depthSwitch.onclick = (e) => {
   const b = e.target.closest('button')
   if (b) switchDepth(b.id)
 }
-// A mobile project keeps its own draft while Discover stays on the original theme.
 const newDraftId = () => crypto.getRandomValues(new Uint32Array(4)).join('-')
 let draftId = null,
   returnTo = null,
@@ -1675,7 +1687,13 @@ function leaveDraft() {
   return true
 }
 function syncNavigation() {
-  if (!phone.matches) return
+  if (!phone.matches) {
+    const label = artOpen ? 'Backdrops' : 'Library'
+    $('#library span').textContent = label
+    $('#library').title = label
+    $('#library').setAttribute('aria-label', label)
+    return
+  }
   pressed($('#library'), !making && !mixing)
   pressed($('#createSmall'), making || mixing)
   const resume = making && !mixing && !document.body.dataset.panel
@@ -1695,8 +1713,8 @@ function editorTool(tool = 'home') {
   switchDepth(tool === 'advanced' ? 'advanced' : 'simple')
   syncNavigation()
 }
-function startEditing(project) {
-  if (!ready || !leaveDraft()) return
+async function startEditing(project, page = 'Design') {
+  if (!ready || !leaveDraft()) return false
   if (!making) returnTo = structuredClone(state)
   // Undo stays inside the project. Discover restores the original separately.
   past = []
@@ -1705,11 +1723,19 @@ function startEditing(project) {
   if (mixing) toggleMix(false)
   if (project) state = structuredClone(project.state)
   state.options.name ||= name(state.id)
+  tab = page
   depth = project?.depth || 'simple'
+  roleFilter = ''
+  group = 'All'
+  both = false
+  activeLayer = 0
   draftId = project?.id || newDraftId()
   mode(true)
-  editorTool(depth === 'advanced' ? 'advanced' : 'home')
-  render()
+  if (phone.matches) editorTool(depth === 'advanced' ? 'advanced' : 'home')
+  else if (innerWidth <= 1100) openPanel('edit')
+  $('#controls').scrollTop = $('#maker').scrollTop = 0
+  await render()
+  return ready
 }
 function blankProject() {
   startEditing({
@@ -1725,7 +1751,7 @@ function blankProject() {
 }
 function chooseStart() {
   show(`<h1>Create a theme</h1>
-    <p>Start with the theme on screen or a plain canvas. Your edits save automatically in this browser.</p>
+    <p>Choose a starting point. Studio saves your draft automatically in this browser.</p>
     <button class="startChoice" id="useCurrent"><img alt="" src="${thumbnail(state.id)}"><span>Customize ${esc(state.options.name || name(state.id))}</span>${icon('right')}</button>
     <button class="startChoice" id="newProject"><i>${icon('plus')}</i>Start from scratch${icon('right')}</button>
     <button class="startChoice" id="randomProject"><i>${icon('shuffle')}</i>Surprise me${icon('right')}</button>`)
@@ -1741,15 +1767,6 @@ function chooseStart() {
     modal.close()
     randomProject()
   }
-}
-function randomProject() {
-  if (!ready || !leaveDraft()) return
-  if (!making) returnTo = structuredClone(state)
-  draftId = newDraftId()
-  depth = 'simple'
-  generate()
-  past = []
-  editorTool()
 }
 function discover() {
   if (making || mixing) {
@@ -1773,7 +1790,7 @@ function editorHome() {
   const tile = (key, label, art) => `<button data-tool="${key}"><span>${art}</span>${label}</button>`
   return `<div id="toolGrid">
     ${tile('colours', 'Colours', '<i class="swatchBook"><i></i><i></i><i></i></i>')}
-    ${tile('background', 'Background', scene && scene.id !== 't3-plain' ? '<img alt="" src="scenes/' + scene.id + '-' + state.mode + '.webp">' : icon('image'))}
+    ${tile('background', 'Backdrop', scene && scene.id !== 't3-plain' ? '<img alt="" src="scenes/' + scene.id + '-' + state.mode + '.webp">' : icon('image'))}
     ${tile('type', 'Typography', '<b>Aa</b>')}
     ${tile('look', 'Appearance', icon('sun'))}
     ${tile('effects', 'Effects', icon('sparkle'))}
@@ -1782,10 +1799,8 @@ function editorHome() {
 }
 function openTool(key) {
   if (key === 'background') {
-    sceneQuery = $('#findArt').value = ''
     artOpen = true
     openPanel('library')
-    $('#art').scrollTop = 0
   } else if (key === 'effects') toggleMix(true)
   else {
     if (key === 'type' && state.frame === 'draft') {
@@ -1827,8 +1842,8 @@ function harmony(hex, deg) {
       .join('')
   )
 }
-function useSeed(hex, turn) {
-  Object.assign(state.options, { accent: hex, accent2: harmony(hex, turn), tint: hex })
+function seedColours(hex, turn) {
+  return { accent: hex, accent2: harmony(hex, turn), tint: hex }
 }
 function mode(on) {
   if (mixing && base) toggleMix(false)
@@ -1847,37 +1862,33 @@ function mode(on) {
   dock.append(...shared)
   dock.querySelector('h2').insertBefore($('#reset'), dock.querySelector('.sheetSize'))
   setDepth(depth)
-  if (!on) $('#art').replaceChildren()
+  sceneQuery = $('#findArt').value = ''
+  $('#art').replaceChildren()
   if (switched) shiftMode(on)
 }
-function generate(first = false) {
-  remember()
+function randomProject() {
   const id = 't3-' + roll(styles)[1],
-    scene = first ? 't3-moon-jelly' : roll(scenes)
+    scene = roll(scenes),
+    accent = roll(seeds)
   const title =
     roll(['Velvet', 'Wild', 'Still', 'Northern', 'Blue', 'Silver', 'Summer', 'Soft', 'Quiet']) +
     ' ' +
     roll(['Tide', 'Sky', 'Orchid', 'Lake', 'Bloom', 'Hour', 'Light', 'Reef', 'Mist'])
-  state = {
-    id,
-    mode: state.mode,
-    frame: scene === 't3-plain' ? 'program' : 'draft',
-    parts: { scene },
-    own: false,
-    options: {
-      name: first ? 'Blue Lagoon' : title,
-      corners: first ? 1 : roll([0, 1, 1.6]),
-      font: first ? 'system' : roll(['system', 'serif', 'mono']),
+  startEditing({
+    state: {
+      id,
+      mode: state.mode,
+      frame: scene === 't3-plain' ? 'program' : 'draft',
+      parts: { scene },
+      own: false,
+      options: {
+        name: title,
+        corners: roll([0, 1, 1.6]),
+        font: roll(['system', 'serif', 'mono']),
+        ...seedColours(accent, roll([40, 65, 155, 205, 315])),
+      },
     },
-  }
-  if (first) state.id = 't3-plunge'
-  useSeed(first ? '#388aba' : roll(seeds), first ? 48 : roll([40, 65, 155, 205, 315]))
-  if (first) {
-    depth = 'simple'
-    tab = 'Design'
-  }
-  mode(true)
-  render()
+  })
 }
 function showArt() {
   const q = sceneQuery.trim().toLowerCase(),
@@ -1895,11 +1906,7 @@ function showArt() {
     return
   }
   grid.dataset.view = key
-  const sorted = [...sets.scene].sort(
-    (a, b) =>
-      (scenes.includes(a.id) ? scenes.indexOf(a.id) : 999) - (scenes.includes(b.id) ? scenes.indexOf(b.id) : 999),
-  )
-  const matches = sorted.filter((s) =>
+  const matches = orderedScenes.filter((s) =>
     (s.name + ' ' + s.group + ' ' + s.about + (s.id === 't3-plain' ? ' none blank' : ''))
       .toLowerCase()
       .includes(q),
@@ -2001,11 +2008,10 @@ function paintGuide() {
     const colors = [c.accent, c.text, c.surfaceRaised]
     all('#toolGrid .swatchBook i').forEach((el, i) => (el.style.background = colors[i]))
   }
-  if (making)
-    $('#about').textContent =
-      name(state.id) +
-      ' palette · ' +
-      (state.parts.scene === 't3-plain' ? 'No backdrop' : name(state.parts.scene || state.id) + ' backdrop')
+  if (making) {
+    const scene = artFor.get(state.parts.scene || state.id)
+    $('#about').textContent = name(state.id) + ' palette · ' + (scene.id === 't3-plain' ? 'No backdrop' : scene.name + ' backdrop')
+  }
 }
 function guide() {
   if (artOpen && (!phone.matches || document.body.dataset.panel === 'library')) showArt()
@@ -2017,8 +2023,9 @@ function guide() {
   const scene = artFor.get(state.parts.scene || state.id)
   const seed = o.accent || roles(base)[state.mode].accent.slice(0, 7)
   const mobile = making && phone.matches
+  const hexOpen = $('#showHex')?.getAttribute('aria-expanded') === 'true'
   const extraChoices = (title, key, values, fallback) =>
-    mobile ? '<h3>' + title + '</h3>' + choice(key, values, o[key] ?? fallback) : ''
+    '<h3>' + title + '</h3>' + choice(key, values, o[key] ?? fallback)
   el.innerHTML = `<div class="guideHome"><label class="caption">Name<input id="projectName" maxlength="48" value="${esc(o.name || '')}" placeholder="${esc(name(state.id))}"></label>
  ${mobile ? editorHome() : ''}</div>
  <div class="guideColours">
@@ -2027,7 +2034,7 @@ function guide() {
  ${mobile ? '<div class="pickerRow"><label for="customSeed">Main</label>' : ''}
  <div class="hex"><input id="customSeed" type="color" aria-label="Pick an accent" value="${seed}"><input id="hexSeed" aria-label="Accent hex" maxlength="7" spellcheck="false" value="${seed}">${mobile ? '' : '<button id="pair">New pairing</button>'}</div>
  <div class="field color"><label for="second">${mobile ? 'Second' : 'Second accent'}</label><input id="secondHex" aria-label="Second accent hex" maxlength="7" spellcheck="false"><input id="second" type="color"></div>
- ${mobile ? '<button id="pair">New pairing</button></div><button id="showHex" aria-expanded="false">Edit hex codes</button>' : ''}
+ ${mobile ? `<button id="pair">New pairing</button></div><button id="showHex" aria-expanded="${hexOpen}">${hexOpen ? 'Hide' : 'Edit'} hex codes</button>` : ''}
  </div><div class="guideBackground"><h3>Backdrop</h3>
  <button id="chooseArt">${scene.id === 't3-plain' ? '<span class="plain">∅</span>' : '<img alt="" src="scenes/' + scene.id + '-' + state.mode + '.webp">'}<span>${scene.id === 't3-plain' ? 'None' : esc(scene.name)}</span>${icon('right')}</button>
  </div><div class="guideType"><h3>Typeface</h3>${choice(
@@ -2068,7 +2075,7 @@ function guide() {
    ],
    1,
  )}
- ${mobile ? '<label class="field boolean">Frosted glass<input id="frosted" type="checkbox" ' + (o.glass ? 'checked' : '') + '></label>' : ''}
+ <label class="field boolean">Frosted glass<input id="frosted" type="checkbox" ${o.glass ? 'checked' : ''}></label>
  <label class="field boolean">Motion<input id="animate" type="checkbox" ${o.motion === false ? '' : 'checked'}></label>
  </div>${making && !mobile ? '<button class="primary" id="surprise">' + icon('shuffle') + ' Generate another</button>' : ''}`
   el.scrollTop = top
@@ -2078,20 +2085,16 @@ function guide() {
     o.accent2 = e.target.value
     update()
   }
-  if ($('#frosted'))
-    $('#frosted').onchange = (e) => {
+  for (const [selector, key] of [['#frosted', 'glass'], ['#animate', 'motion']]) {
+    $(selector).onchange = (e) => {
       remember()
-      o.glass = e.target.checked
+      o[key] = e.target.checked
       update()
     }
-  $('#animate').onchange = (e) => {
-    remember()
-    o.motion = e.target.checked
-    update()
   }
   $('#customSeed').oninput = (e) => {
     remember('seed')
-    useSeed(e.target.value, 55)
+    Object.assign(o, seedColours(e.target.value, 55))
     $('#hexSeed').value = e.target.value
     all('[data-seed]').forEach((x) => pressed(x, x.dataset.seed === e.target.value))
     update()
@@ -2139,15 +2142,15 @@ function guide() {
       return
     }
     if (x.id === 'surprise') {
-      generate()
+      randomProject()
       return
     }
     remember()
     if (d.style) {
-      if (mobile && !state.parts.scene) state.parts.scene = state.id
+      if (!state.parts.scene) state.parts.scene = state.id
       state.id = d.style
     }
-    if (d.seed) useSeed(d.seed, d.seed === '#f18158' ? -48 : 55)
+    if (d.seed) Object.assign(o, seedColours(d.seed, d.seed === '#f18158' ? -48 : 55))
     if (d.set) o[d.set] = d.set === 'font' ? d.pick : +d.pick
     if (x.id === 'pair') {
       const colour = $('#customSeed').value
@@ -2162,16 +2165,15 @@ function persist(list) {
     drafts = list
     return true
   } catch {
-    notify('Unable to save in this browser. Download the JSON instead.')
+    notify('Couldn’t save here. Use My themes → Back up project to keep your edits.')
     return false
   }
 }
 function saveDraft() {
   if (!ready) return
   flushDraft()
-  drafts = readDrafts()
   show(
-    `<h1>Save project</h1><p>Stored in this browser, including both appearances and your local CSS.</p><form id="saveForm"><label>Name<input id="versionName" maxlength="48" required value="${esc(state.options.name || name(state.id))}"></label><button class="primary">Save to My themes</button></form>`,
+    `<h1>Save a copy</h1><p>Keep this version in My themes. Further edits will leave the copy unchanged.</p><form id="saveForm"><label>Name<input id="versionName" maxlength="48" required value="${esc(state.options.name || name(state.id))}"></label><button class="primary">Save to My themes</button></form>`,
   )
   $('#versionName').select()
   $('#saveForm').onsubmit = (e) => {
@@ -2188,16 +2190,7 @@ function saveDraft() {
       colors: ['canvas', 'surfaceRaised', 'accent', 'text'].map((k) => roles(out)[state.mode][k]),
     }
     modal.close()
-    if (persist([saved, ...drafts])) {
-      if (phone.matches) {
-        notify('Copy saved to My themes')
-        return
-      }
-      remember()
-      state = structuredClone(copy)
-      render()
-      notify('Saved to My themes')
-    }
+    if (persist([saved, ...readDrafts()])) notify('Copy saved to My themes')
   }
 }
 function exportProject() {
@@ -2275,26 +2268,7 @@ async function openProject(file) {
     )
     if (!modal.open || !status.isConnected) return
     modal.close()
-    if (!leaveDraft()) return
-    if (phone.matches) {
-      if (!making) returnTo = structuredClone(state)
-      if (mixing) toggleMix(false)
-      past = []
-      future = []
-      last = ''
-      draftId = newDraftId()
-    } else remember()
-    state = next
-    tab = page
-    depth = view
-    roleFilter = ''
-    group = 'All'
-    both = false
-    activeLayer = 0
-    mode(true)
-    if (phone.matches) editorTool(depth === 'advanced' ? 'advanced' : 'home')
-    await render()
-    $('#controls').scrollTop = 0
+    if (!(await startEditing({ state: next, depth: view }, page))) return
     notify(src.format === 't3studio' ? 'Opened project' : 'Imported palette')
   } catch (e) {
     status.textContent = e.name === 'SyntaxError' ? 'This file could not be read as JSON.' : e.message
@@ -2306,7 +2280,6 @@ async function openProject(file) {
 function versions() {
   flushDraft()
   drafts = readDrafts()
-  const mobile = phone.matches
   const favourites = saved
     .map(
       (id) =>
@@ -2316,10 +2289,12 @@ function versions() {
   show(
     `<h1>My themes</h1><p>Drafts and saved versions stay in this browser.</p>
     <div id="versions"></div>
-    ${mobile ? '<h2>Favourites</h2><div id="favourites">' + (favourites || '<p>Tap the heart on a theme to find it here.</p>') + '</div>' : ''}
+    <h2>Favourites</h2><div id="favourites">${favourites || '<p>Tap the heart on a theme to find it here.</p>'}</div>
     <h2>Current theme</h2>
-    ${mobile ? '<div class="projectTools"><button id="saveCopy">Save a copy</button><button id="shareDraft">Export theme</button></div>' : ''}
-    <div class="projectTools"><button id="openFile">Open file</button><button id="port" ${ready ? '' : 'disabled'}>${mobile ? 'Back up project' : 'Export project'}</button><input id="openProject" type="file" accept=".t3studio,.json" hidden></div><p id="fileStatus" role="status">${mobile ? 'A project file keeps all your editable settings, images and CSS. Open it in Studio on any device.' : 'Open a Studio project or use a T3 theme JSON as a palette.'}</p><button id="fresh" class="primary">Create a theme</button>`,
+    <div class="projectTools"><button id="saveCopy">Save a copy</button><button id="shareDraft">Export theme</button></div>
+    <div class="projectTools"><button id="openFile">Open file</button><button id="port" ${ready ? '' : 'disabled'}>Back up project</button><input id="openProject" type="file" accept=".t3studio,.json" hidden></div>
+    <p id="fileStatus" role="status">A project file keeps your editable settings, images and CSS. Open it in Studio on any device.</p>
+    <button id="fresh" class="primary">Create a theme</button>`,
   )
   const draw = () =>
     ($('#versions').innerHTML =
@@ -2328,41 +2303,35 @@ function versions() {
           ({ title, time, state: s, colors, id }, i) =>
             `<div><button data-load="${i}"><span class="sample">${colors?.every((x) => /^#[0-9a-f]{6}$/i.test(x)) ? colors.map((c) => `<i style="background:${c}"></i>`).join('') : chips(s.id, s.mode)}</span><span>${esc(title)}<small>${id ? 'Draft' : 'Version'} · ${new Date(time).toLocaleString()}</small></span></button><button data-delete="${i}">Delete</button></div>`,
         )
-        .join('') ||
-      (mobile
-        ? '<p>Customize a theme or create one to start your first draft.</p>'
-        : '<p>Choose Save in the toolbar to keep your first project here.</p>'))
+        .join('') || '<p>Use Create to start your first draft.</p>')
   draw()
-  if (mobile) {
-    $('#shareDraft').disabled = $('#saveCopy').disabled = !ready
-    $('#saveCopy').onclick = () => {
-      modal.close()
-      saveDraft()
+  $('#shareDraft').disabled = $('#saveCopy').disabled = !ready
+  $('#saveCopy').onclick = () => {
+    modal.close()
+    saveDraft()
+  }
+  $('#shareDraft').onclick = () => {
+    modal.close()
+    getTheme()
+  }
+  $('#favourites').onclick = (e) => {
+    const hit = e.target.closest('[data-favourite]')
+    if (!hit) return
+    modal.close()
+    if (making || mixing) {
+      discover()
+      if (making || mixing) return
     }
-    $('#shareDraft').onclick = () => {
-      modal.close()
-      getTheme()
-    }
-    $('#favourites').onclick = (e) => {
-      const hit = e.target.closest('[data-favourite]')
-      if (!hit) return
-      modal.close()
-      if (making || mixing) {
-        discover()
-        if (making || mixing) return
-      }
-      clearFilters()
-      select(hit.dataset.favourite)
-      closePanels()
-    }
+    clearFilters()
+    select(hit.dataset.favourite)
+    closePanels()
   }
   $('#port').onclick = exportProject
   $('#openFile').onclick = () => $('#openProject').click()
   $('#openProject').onchange = (e) => openProject(e.target.files[0])
   $('#fresh').onclick = () => {
     modal.close()
-    if (mobile) blankProject()
-    else generate(true)
+    chooseStart()
   }
   $('#versions').onclick = (e) => {
     const hit = e.target.closest('button')
@@ -2370,14 +2339,7 @@ function versions() {
     if (hit.dataset.load) {
       const d = drafts[+hit.dataset.load]
       modal.close()
-      if (mobile) return startEditing(d)
-      if (!leaveDraft()) return
-      remember()
-      depth = d.depth || 'advanced'
-      mode(true)
-      state = structuredClone(d.state)
-      render()
-      return
+      return startEditing(d)
     }
     if (hit.dataset.delete) {
       if (hit.textContent !== 'Confirm') {
@@ -2398,12 +2360,9 @@ function versions() {
 $('#keep').onclick = saveDraft
 $('#drafts').onclick = $('#draftsSmall').onclick = versions
 $('#browse').onclick = () => {
-  if (making) {
-    if (!leaveDraft()) return
-    mode(false)
-    render()
-  } else libraryView(false)
-  if (innerWidth <= 1100) openPanel('library')
+  if (making) discover()
+  else libraryView(false)
+  if (!making && innerWidth <= 1100 && document.body.dataset.panel !== 'library') openPanel('library')
 }
 $('#allThemes').onclick = () => {
   artOpen = false
@@ -2411,25 +2370,11 @@ $('#allThemes').onclick = () => {
   clearFilters()
   if (phone.matches && innerHeight > 500) setExpanded(true)
 }
-$('#create').onclick = () => {
-  if (!making) $('#createSmall').click()
+$('#create').onclick = $('#createSmall').onclick = () => {
+  if (!making) chooseStart()
+  else if (phone.matches) editorTool()
+  else if (innerWidth <= 1100 && document.body.dataset.panel !== 'edit') openPanel('edit')
 }
-$('#createSmall').onclick = () => {
-  if (phone.matches) {
-    if (making) editorTool()
-    else chooseStart()
-    return
-  }
-  if (!making) {
-    if (!Object.keys(changed(state.options)).length && !Object.keys(state.parts).length) generate(true)
-    else {
-      mode(true)
-      render()
-    }
-  }
-  if (innerWidth <= 1100) openPanel('edit')
-}
-
 $('#customizeTheme').onclick = () => startEditing()
 $('#toolBack').onclick = () => editorTool()
 $('#closeBuild').onclick = closePanels
@@ -2455,18 +2400,17 @@ function surface() {
   root.dataset.surface = preference
   root.classList.toggle('still', !motionOK())
   if (document.body.classList.contains('mixing')) filterMix(false)
-  $('#prefs').innerHTML = icon(preference === 'light' ? 'sun' : 'moon')
   try {
     localStorage.studioSurface = preference
     localStorage.studioMotion = calm ? 'off' : 'on'
   } catch {}
 }
-$('#help').insertAdjacentHTML('beforebegin', btn('prefs', 'Studio appearance', 'moon'))
+$('#help').insertAdjacentHTML('beforebegin', btn('prefs', 'Studio settings', 'settings'))
 surface()
 reduced.onchange = surface
 $('#prefs').onclick = () => {
   show(
-    `<h1>Appearance</h1><p>Change the Studio interface. Your theme and export stay the same.</p><div class="seg" id="surfaces"><button value="dark">Dark</button><button value="light">Light</button><button value="auto">System</button></div><label class="field boolean">Studio animations<input id="animateStudio" type="checkbox" ${motionOK() ? 'checked' : ''} ${reduced.matches ? 'disabled' : ''}></label>${reduced.matches ? '<p>Reduced motion is enabled on this device.</p>' : ''}`,
+    `<h1>Studio settings</h1><p>These settings only change the editor. Use the sun and moon below the preview to switch theme modes.</p><div class="seg" id="surfaces"><button value="dark">Dark</button><button value="light">Light</button><button value="auto">System</button></div><label class="field boolean">Studio animations<input id="animateStudio" type="checkbox" ${motionOK() ? 'checked' : ''} ${reduced.matches ? 'disabled' : ''}></label>${reduced.matches ? '<p>Reduced motion is enabled on this device.</p>' : ''}`,
   )
   const sync = () => all('#surfaces button').forEach((x) => pressed(x, x.value === preference))
   sync()
@@ -3020,7 +2964,7 @@ function openLink() {
   returnTo = null
   state = read()
   draftId = null
-  if (making && phone.matches) {
+  if (making) {
     const current = history.state?.draftId && readDrafts().find((d) => d.id === history.state.draftId)
     if (current) state = current.state
     draftId = current?.id || newDraftId()
@@ -3123,13 +3067,9 @@ function placeTools() {
   $('#closeBuild').setAttribute('aria-label', phone.matches ? 'Preview theme' : 'Close controls')
   $('#closeBuild').innerHTML = phone.matches ? 'Preview' : icon('close')
   $('#backThemes').setAttribute('aria-label', phone.matches ? 'Back to editing tools' : 'Back to themes')
-  $('#library span').textContent = phone.matches ? 'Discover' : 'Library'
-  $('#library').title = phone.matches ? 'Discover themes' : 'Library'
-  $('#download').title = phone.matches ? 'Export or share theme' : 'Get theme'
-  $('#library').setAttribute('aria-label', phone.matches ? 'Discover' : 'Library')
-  $('#download span').textContent = phone.matches ? 'Export' : 'Get theme'
-  $('#download').setAttribute('aria-label', $('#download').title)
   if (phone.matches) {
+    $('#library span').textContent = 'Discover'
+    $('#library').title = 'Discover themes'
     $('#root').append(dock)
     presetsPanel.append(shelf)
     dock.prepend($('#library'), $('#edit'))
@@ -3146,9 +3086,7 @@ phone.onchange = () => {
   setDepth(depth)
   if (ready) {
     if (making && phone.matches && !mixing) {
-      draftId ||= newDraftId()
       editorTool(depth === 'advanced' ? 'advanced' : 'home')
-      scheduleDraft()
     }
     list(true)
     guide()

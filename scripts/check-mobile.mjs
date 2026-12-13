@@ -11,7 +11,7 @@ const { chromium, webkit } = createRequire(new URL('../film/kinetic/package.json
 const root = resolve('.');
 const catalogue = JSON.parse(readFileSync(resolve(root, 'themes.json'), 'utf8'));
 const site = 'https://studio.test/t3code-themes/';
-const sizes = [[320, 568], [360, 640], [390, 844], [412, 765], [448, 874], [768, 1024], [844, 390], [568, 320], [820, 1180], [1024, 768], [1280, 720], [1440, 900]];
+const sizes = [[320, 568], [360, 640], [390, 844], [412, 765], [448, 874], [768, 1024], [844, 390], [568, 320], [801, 900], [820, 1180], [1024, 768], [1100, 768], [1101, 720], [1251, 768], [1280, 720], [1440, 900]];
 
 async function check(browser, [width, height]) {
   const desktop = width > 1100;
@@ -149,6 +149,7 @@ async function check(browser, [width, height]) {
     await page.goto(site + 'studio/index.html#classic');
     await page.locator('html[data-ready="t3-classic"]').waitFor();
     await layout('browse');
+    assert.ok(await page.isVisible('#download span'));
     assert.equal(await page.textContent('#download span'), 'Export');
     assert.equal(await page.textContent(phone ? '#library span' : '#browse span'), 'Discover');
     if (!desktop && !tablet && height > 500) {
@@ -179,7 +180,9 @@ async function check(browser, [width, height]) {
     await tap('#light');
     await tap('#prefs');
     await checkSwitches('dialog');
+    await page.emulateMedia({ colorScheme: 'dark' });
     await tap('#surfaces [value=light]');
+    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).colorScheme), 'light');
     await checkSwitches('dialog');
     await tap('#close');
     await page.selectOption('#frame', 'program');
@@ -193,9 +196,9 @@ async function check(browser, [width, height]) {
       assert.match(await page.evaluate(() => window.copied), /^#[a-f0-9]{6}$/i);
       await tap('#close');
     }
+    await tap('#help');
+    await tap('#close');
     if (phone) {
-      await tap('#help');
-      await tap('#close');
       await tap('#customizeTheme');
       await page.locator('#toolGrid').waitFor();
       assert.equal(await page.textContent('#activeTitle'), 'Hanami');
@@ -308,14 +311,24 @@ async function check(browser, [width, height]) {
     }
     await page.fill('#findArt', 'moon');
     await previewBackdrop('moon-jelly');
-    await previewBackdrop('hanami');
+    if (desktop) {
+      await page.focus('[data-scene=t3-moon-jelly]');
+      await page.keyboard.press('ArrowRight');
+      await page.locator('#art [data-scene=t3-hanami][aria-pressed=true]').waitFor();
+    } else await previewBackdrop('hanami');
     assert.equal(await page.inputValue('#findArt'), 'moon');
     await tap('#undo');
     await page.locator('#art [data-scene=t3-moon-jelly][aria-pressed=true]').waitFor();
     assert.equal(await page.inputValue('#findArt'), 'moon');
     await page.fill('#findArt', 'Mistral');
     await previewBackdrop('mistral');
-    if (phone) await tap('#backThemes');
+    if (phone) {
+      await tap('#backThemes');
+      await tap('[data-tool=background]');
+      assert.equal(await page.inputValue('#findArt'), 'Mistral');
+      assert.ok(await page.isVisible('#art [data-scene=t3-mistral][aria-pressed=true]'));
+      await tap('#backThemes');
+    }
     if (tablet) await tap('#edit');
     await tap('#expand');
     assert.equal(await page.isVisible('#maker'), false);
@@ -392,16 +405,16 @@ async function check(browser, [width, height]) {
     const restored = JSON.parse(readFileSync(await reopened.path(), 'utf8'));
     assert.deepEqual(restored.colors, theme.colors);
     assert.ok(restored.css === theme.css, 'shared design should export the same CSS');
-    if (width === 390) {
+    if (width === 390 || width === 1440) {
       // A full browser store must leave the design open and exportable.
       await page.evaluate(() => {
         Storage.prototype.setItem = () => { throw new Error('Storage full'); };
         window.confirm = () => false;
       });
-      await tap('#createSmall');
+      await tap(phone ? '#createSmall' : '#simple');
       await page.fill('#projectName', 'Still here');
       await page.waitForFunction(() => document.querySelector('#draftStatus').textContent === 'Unsaved');
-      await tap('#library');
+      await tap(phone ? '#library' : '#browse');
       assert.equal(await page.inputValue('#projectName'), 'Still here');
       assert.ok(await page.isEnabled('#download'));
     }

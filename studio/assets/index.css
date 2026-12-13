@@ -385,7 +385,7 @@ header .brand .logo{margin:0 3px 0 0;width:31px;height:31px}
  #stats{max-height:52px;padding:4px 0 8px}
 }
 
-.projectTools{display:flex;gap:8px}.projectTools button{background:var(--hover);flex:1}#fileStatus{font-size:12px}#stats strong.low{color:var(--red)}
+.projectTools{display:flex;gap:8px;margin:8px 0}.projectTools button{background:var(--hover);flex:1;min-height:40px;font-size:13px}#fileStatus{font-size:12px}#stats strong.low{color:var(--red)}
 #positionPad{height:112px;margin:9px 1px 15px;position:relative;touch-action:none;cursor:crosshair;border-radius:12px;box-shadow:inset 0 0 0 1px var(--line);user-select:none;--sx-canvas:var(--bg)}
 #positionPad i{position:absolute;transform:translate(-50%,-50%);width:15px;height:15px;border:2px solid white;box-shadow:0 1px 4px #0008,inset 0 1px 4px #0005;border-radius:50%;pointer-events:none}
 .position-label{display:flex;align-items:center;justify-content:space-between;font-size:12px}
@@ -454,7 +454,7 @@ body.mixing:not(.focus) #space{display:grid;grid-template-columns:minmax(0,1fr) 
 #ruleBuilder code{display:block;font:11px/1.5 Mono;color:var(--faint);overflow-wrap:anywhere;white-space:pre-wrap;padding:5px 0 9px}
 #ruleBuilder .primary{height:34px}
 @media(min-width:801px) and (max-width:1040px){
- .workspace{margin-left:10px;gap:0}.workspace button{padding-inline:7px}#download span,#help,header i{display:none}
+ .workspace{margin-left:10px;gap:0}.workspace button{padding-inline:7px}#download svg,header i{display:none}
  .mixing main{padding-inline:13px}
  body.mixing:not(.focus) #space{grid-template-columns:minmax(0,1fr) min(42vw,398px)}
 }
@@ -713,6 +713,8 @@ aside h2 svg{width:17px;height:17px}
 #rows .noResults button{margin:auto;color:var(--red);background:var(--hover)}
 #art{gap:12px 9px}
 #art button span{font-size:13px;margin:6px 1px 2px}
+#art [aria-pressed=true] .plain{outline:2px solid var(--signal);outline-offset:-2px}
+#art>p{grid-column:1/-1;text-align:center}
 #title>div:first-child{display:flex;align-items:center;gap:18px}
 #title h1{font-size:clamp(35px,3.55vw,66px);font-weight:490;line-height:1.06;letter-spacing:-.047em}
 #tones{display:flex;padding-left:4px}
@@ -767,7 +769,7 @@ aside h2 svg{width:17px;height:17px}
 #chooseArt:hover{border-color:var(--red)}
 #maker .field.boolean{padding-block:12px;margin:0;border-top:1px solid var(--line)}
 #maker .seg+.field.boolean{margin-top:14px}
-#maker .field.boolean:has(+#surprise){margin-bottom:10px}
+#maker #surprise{margin-top:10px}
 #styles [aria-pressed=true]{background:var(--hover)}
 #stats strong{font-size:12px}
 #depth{border:1px solid var(--line);background:var(--bg)}
@@ -796,7 +798,7 @@ dialog p b{color:var(--ink);font-weight:550}
  header .tools{gap:1px}
  .workspace{gap:0;margin-left:4px}
  .workspace button,.workspace #create,.workspace #browse{padding-inline:9px}
- header #help,header .tools i,#keep span{display:none}
+ header .tools i,#keep span{display:none}
  #keep{margin-left:2px;padding:0}
 }
 @media(max-width:1100px){
@@ -1014,7 +1016,10 @@ dialog p b{color:var(--ink);font-weight:550}
 }
 
 /* The phone editor keeps the preview above one focused tool at a time. */
-#customizeTheme,#toolTitle,#toolBack,#draftStatus{display:none}
+#customizeTheme,#toolTitle,#toolBack{display:none}
+#draftStatus{font:500 11px Inter;white-space:nowrap;letter-spacing:0}
+#builder h2 #draftStatus{margin-left:auto}
+#space #builder h2 #reset{margin-left:0}
 #maker :is(.guideHome,.guideColours,.guideType,.guideLook,.guideBackground){display:contents}
 #sendFile{margin-top:9px;width:100%}
 #root dialog .startChoice{width:100%;margin-top:10px;padding:10px;justify-content:start;gap:14px;font-size:15px;white-space:normal;text-align:left;background:var(--hover);border-radius:14px}
@@ -1039,9 +1044,8 @@ dialog p b{color:var(--ink);font-weight:550}
  #root header .tools button{min-width:40px}
  #root #customizeTheme{display:flex;flex:none;margin:0 0 8px;width:100%;height:44px;font-size:14px;border-radius:12px}
  body:is(.mixing,.focus,.creating,[data-panel]) #root #customizeTheme{display:none}
- #root #space #toolTitle,#root #space #draftStatus{display:block}
+ #root #space #toolTitle{display:block}
  #root #space #toolBack:not([hidden]){display:flex;margin-left:-7px}
- #root #space #draftStatus{margin-left:auto;font:500 11px Inter;white-space:nowrap;letter-spacing:0}
  #root #builder #reset{display:none}
  #root #builder #closeBuild{margin-left:0}
  #root #builder #maker>div{display:none}
@@ -1068,8 +1072,6 @@ dialog p b{color:var(--ink);font-weight:550}
  #root #space #maker #hexSeed{width:70px}
  #root #space #gallery #backThemes{display:flex}
  #root #space #gallery #closeArt{display:none}
- #root .projectTools{gap:7px;margin:7px 0}
- #root .projectTools button{flex:1;font-size:13px}
  #root dialog #versions>div{padding:5px}
 }
 @media(max-width:800px) and (min-height:501px){
