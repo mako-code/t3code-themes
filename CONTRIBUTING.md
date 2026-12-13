@@ -15,7 +15,7 @@ Problems with the app belong with [its own repository](https://github.com/pingdo
 ## Submit a theme
 
 1. In [Studio](https://mako-code.github.io/t3code-themes/studio/), check your theme in light and dark. Try a conversation and a code review.
-2. Choose **My themes → Export project** and add the resulting file to your branch as `submissions/your-theme.t3studio`. The [Daydream project](film/kinetic/daydream.t3studio) is an example.
+2. Choose **Export → Back up project** and add the resulting file to your branch as `submissions/your-theme.t3studio`. The [Daydream project](film/kinetic/daydream.t3studio) is an example.
 3. Open a pull request with the theme name, a short description and a preview. Include only artwork you have permission to share. Check the project for private images and custom CSS before publishing it.
 
 The maintainer imports accepted projects into the collection and generates the theme files and screenshots. Leave `themes/`, `screenshots/` and the generated lists unchanged. For fixes to an existing theme, [open an issue](https://github.com/mako-code/t3code-themes/issues/new/choose) so the change can be made in the private generator.
@@ -28,11 +28,31 @@ Pull requests are welcome for everything written by hand:
 - `install.sh` (POSIX `sh`, no bashisms; it must stay within T3 Code's limit of 32 theme files)
 - `scripts/`
 - `studio/customize.mjs`, the customizer
-- `studio/index.html`, `studio/assets/studio.js` and `studio/assets/index.css`, the Studio interface
+- `studio/index.html` and `studio/src/`, the Studio interface
+- `studio/tests/`, the catalogue and browser checks
 
-Edit the interface files directly. Run `node scripts/stamp-studio.mjs` after changes to refresh the cache key for GitHub Pages. To exercise the phone, tablet and desktop workflows, follow the setup instructions at the top of `scripts/check-mobile.mjs`.
+## Working on Studio
 
-Before you open one, run what the checks run:
+Use Node.js 22 or newer and run the following from the repository root.
+
+```sh
+npm ci --prefix studio
+npm run build --prefix studio
+npm run validate --prefix studio
+```
+
+Serve the repository root over HTTP and open `/studio/`. The gallery requests themes and screenshots from its parent directory. Edit the source and rerun the build after changes. Commit the generated JavaScript, stylesheet, font, notices and cache keys alongside the source so GitHub Pages serves the same files you tested. The Somnus controls ship as a [compiled dependency](studio/vendor/README.md).
+
+For phone, tablet and desktop regression tests, install the Playwright browsers once and run the checks.
+
+```sh
+(cd studio && npx playwright-core install chromium webkit)
+node scripts/check-mobile.mjs
+```
+
+The runner uses a temporary loopback site and writes results to `studio/verification/latest/`. Pass suite names to run a subset, for example `node scripts/check-mobile.mjs loading-check migration-check`. Set `STUDIO_OLD_ROOT` to an earlier checkout to create migration inputs in that version. By default the test uses representative saved records.
+
+Before opening a pull request, also check the collection and installer.
 
 ```sh
 node scripts/check.mjs            # themes, lists, pictures and Studio parts
