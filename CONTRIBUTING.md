@@ -27,7 +27,10 @@ Pull requests are welcome for everything written by hand:
 - `README.md` and the other documents
 - `install.sh` (POSIX `sh`, no bashisms; it must stay within T3 Code's limit of 32 theme files)
 - `scripts/`
-- `studio/customize.mjs`, the customizer (the Studio's page, `studio/index.html` and `studio/assets/`, is built from a source that is not in this repository: open an issue and say what you would change)
+- `studio/customize.mjs`, the customizer
+- `studio/index.html`, `studio/assets/studio.js` and `studio/assets/index.css`, the Studio interface
+
+Edit the interface files directly. Run `node scripts/stamp-studio.mjs` after changes to refresh the cache key for GitHub Pages. To exercise the phone, tablet and desktop workflows, follow the setup instructions at the top of `scripts/check-mobile.mjs`.
 
 Before you open one, run what the checks run:
 
