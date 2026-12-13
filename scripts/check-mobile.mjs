@@ -240,8 +240,36 @@ async function check(browser, [width, height]) {
       await tap('#toolBack');
       await tap('[data-tool=background]');
     } else await tap('#chooseArt');
+    const previewBackdrop = async id => {
+      await tap('[data-scene=t3-' + id + ']');
+      await page.waitForFunction(id => new URLSearchParams(location.hash.split('?')[1]).get('scene') === id, id);
+      assert.ok(await page.isVisible('#stage'));
+      assert.ok(await page.isVisible('#gallery'));
+      assert.equal(await page.locator('#art [aria-pressed=true]').getAttribute('data-scene'), 't3-' + id);
+    };
+    if (phone && height > 500) {
+      await tap('#gallery .sheetSize');
+      assert.equal(await page.isVisible('#stage'), false);
+    }
+    await previewBackdrop('moon-jelly');
+    if (width === 390 || width === 1440) {
+      const deep = page.locator('#art [data-scene]').nth(90);
+      await deep.evaluate(el => el.scrollIntoView({ block: 'center' }));
+      const top = await page.locator('#art').evaluate(el => el.scrollTop);
+      assert.ok(top > 0);
+      await previewBackdrop((await deep.getAttribute('data-scene')).slice(3));
+      assert.equal(await page.locator('#art').evaluate(el => el.scrollTop), top);
+    }
+    await page.fill('#findArt', 'moon');
+    await previewBackdrop('moon-jelly');
+    await previewBackdrop('hanami');
+    assert.equal(await page.inputValue('#findArt'), 'moon');
+    await tap('#undo');
+    await page.locator('#art [data-scene=t3-moon-jelly][aria-pressed=true]').waitFor();
+    assert.equal(await page.inputValue('#findArt'), 'moon');
     await page.fill('#findArt', 'Mistral');
-    await tap('[data-scene=t3-mistral]');
+    await previewBackdrop('mistral');
+    if (phone) await tap('#backThemes');
     if (tablet) await tap('#edit');
     await tap('#expand');
     assert.equal(await page.isVisible('#maker'), false);
