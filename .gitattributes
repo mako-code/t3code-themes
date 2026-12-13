@@ -6,3 +6,7 @@ studio/stage.js linguist-generated
 *.webp binary
 *.jpg binary
 *.mp4 binary
+studio/assets/studio.js linguist-generated
+studio/assets/index.css linguist-generated
+studio/vendor/somnus.js linguist-vendored
+studio/NOTICES.txt linguist-generated
