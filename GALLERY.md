@@ -2,18 +2,25 @@
 
 [Open T3 Theme Studio](https://mako-code.github.io/t3code-themes/studio/) · [Installation guide](docs/install.md) · [Back to the README](README.md)
 
-The latest collection adds **80 professional themes**. Try [Satin Silver](https://mako-code.github.io/t3code-themes/studio/#satin-silver) for a light editor, [Plainspoken](https://mako-code.github.io/t3code-themes/studio/#plainspoken) for quiet conversations or [Shell Blue](https://mako-code.github.io/t3code-themes/studio/#shell-blue) for terminal work.
+**60 new themes in ten families.** Try [Dispatch](https://mako-code.github.io/t3code-themes/studio/#dispatch) for code review, [Hotel Regent](https://mako-code.github.io/t3code-themes/studio/#hotel-regent) for Art Deco, [Pocket Park](https://mako-code.github.io/t3code-themes/studio/#pocket-park) for a miniature garden, or [Save Point](https://mako-code.github.io/t3code-themes/studio/#save-point) for pixel art. In Studio, choose **Explore → New** to see all 60.
 
 For a simpler palette, try [Coal Dust](https://mako-code.github.io/t3code-themes/studio/#coal-dust) for a charcoal editor. Explore [Torii](https://mako-code.github.io/t3code-themes/studio/#torii) for a mountain lake or [Moon Jelly](https://mako-code.github.io/t3code-themes/studio/#moon-jelly) for a deep blue workspace.
 
 | Start with | Families |
 | --- | --- |
-| [Developer themes](#developer-themes) · 176 | [Workbench](#family-workbench) · [Nightshift](#family-nightshift) · [Daybook](#family-daybook) · [Console](#family-console) · [Review](#family-review) · [Reading](#family-reading) · [Unison](#family-unison) · [Clarity](#family-clarity) · [Lowlight](#family-lowlight) · [Manuscript](#family-manuscript) · [Switchboard](#family-switchboard) · [Changeset](#family-changeset) · [Monotype](#family-monotype) · [Sunroom](#family-sunroom) · [Beacon](#family-beacon) · [Mineral](#family-mineral) · [Alloy](#family-alloy) · [Lucent](#family-lucent) · [Dialogue](#family-dialogue) · [Keystroke](#family-keystroke) · [Margin](#family-margin) · [Duplex](#family-duplex) · [Optical](#family-optical) · [Stillwater](#family-stillwater) · [Drafting](#family-drafting) · [Diagnostics](#family-diagnostics) |
-| [Illustrations](#illustrations) · 124 | [Journeys](#family-journeys) · [Workshop](#family-workshop) · [Arcade](#family-arcade) · [Observatory](#family-observatory) · [Botanica](#family-botanica) · [Tessera](#family-tessera) · [Contour](#family-contour) · [Signal](#family-signal) · [Paperfold](#family-paperfold) · [Kiln](#family-kiln) · [Neon](#family-neon) · [Bookplate](#family-bookplate) · [Kinetic](#family-kinetic) · [Postcards](#family-postcards) · [Pelagic](#family-pelagic) · [Optics](#family-optics) |
+| [Developer themes](#developer-themes) · 188 | [Office](#family-office) · [Bindery](#family-bindery) · [Workbench](#family-workbench) · [Nightshift](#family-nightshift) · [Daybook](#family-daybook) · [Console](#family-console) · [Review](#family-review) · [Reading](#family-reading) · [Unison](#family-unison) · [Clarity](#family-clarity) · [Lowlight](#family-lowlight) · [Manuscript](#family-manuscript) · [Switchboard](#family-switchboard) · [Changeset](#family-changeset) · [Monotype](#family-monotype) · [Sunroom](#family-sunroom) · [Beacon](#family-beacon) · [Mineral](#family-mineral) · [Alloy](#family-alloy) · [Lucent](#family-lucent) · [Dialogue](#family-dialogue) · [Keystroke](#family-keystroke) · [Margin](#family-margin) · [Duplex](#family-duplex) · [Optical](#family-optical) · [Stillwater](#family-stillwater) · [Drafting](#family-drafting) · [Diagnostics](#family-diagnostics) |
+| [Illustrations](#illustrations) · 172 | [Deco](#family-deco) · [Panorama](#family-panorama) · [Bitmaps](#family-bitmaps) · [Diorama](#family-diorama) · [Fieldwork](#family-fieldwork) · [Glass](#family-glass) · [Papercraft](#family-papercraft) · [Screenprint](#family-screenprint) · [Journeys](#family-journeys) · [Workshop](#family-workshop) · [Arcade](#family-arcade) · [Observatory](#family-observatory) · [Botanica](#family-botanica) · [Tessera](#family-tessera) · [Contour](#family-contour) · [Signal](#family-signal) · [Paperfold](#family-paperfold) · [Kiln](#family-kiln) · [Neon](#family-neon) · [Bookplate](#family-bookplate) · [Kinetic](#family-kinetic) · [Postcards](#family-postcards) · [Pelagic](#family-pelagic) · [Optics](#family-optics) |
 | Scenes and experiments | [Scenes](#family-scenes) · [Festive](#family-festive) · [Pixel](#family-pixel) · [Lab](#family-lab) · [Wonders](#family-wonders) |
 | More families | [Insomnia](#family-insomnia) · [Nocturne](#family-nocturne) · [Obsidian](#family-obsidian) · [Carbon](#family-carbon) · [Vellum](#family-vellum) · [Porcelain](#family-porcelain) · [Classic](#family-classic) · [Luminous](#family-luminous) · [Pebble](#family-pebble) · [Candor](#family-candor) · [Orchard](#family-orchard) · [Strata](#family-strata) · [Jubilee](#family-jubilee) · [Sticker](#family-sticker) · [Atelier](#family-atelier) · [Plain](#family-plain) · [Quiet](#family-quiet) |
 
-<p align="center"><img src="assets/all-themes.webp" alt="All 500 themes, by family" width="100%"></p>
+[![Sixty new themes, one row per family](assets/new-themes.webp)](assets/new-themes.webp)
+
+<details>
+<summary>All 560 themes in one picture</summary>
+
+[![All 560 themes, by family](assets/all-themes.webp)](assets/all-themes.webp)
+
+</details>
 
 The install script starts with these twelve. Each picture shows dark on the left and light on the right. Open **New thread** under an illustrated theme to see the full drawing.
 
@@ -138,9 +145,39 @@ Backdrops that answer you instead of a clock: two follow your place in the chat,
 
 ## Developer themes
 
-176 themes with still backgrounds. The previews include a diff and a terminal. Try [Night Ferry](screenshots/t3-night-ferry/dark.webp) in low light, [Oat Paper](screenshots/t3-oat-paper/light.webp) in daylight or [Side by Side](screenshots/t3-side-by-side/light.webp) for code review.
+188 themes with still backgrounds. The previews include a diff and a terminal. Try [Night Ferry](screenshots/t3-night-ferry/dark.webp) in low light, [Oat Paper](screenshots/t3-oat-paper/light.webp) in daylight or [Side by Side](screenshots/t3-side-by-side/light.webp) for code review.
 
-The ten new professional families have eight themes each. The other developer families have six each. From a clone, `./install.sh --group nightshift` installs all six in Nightshift.
+From a clone, `./install.sh --group office` installs the six Office themes. Each family fits within the 32-file limit.
+
+<a name="family-office"></a>
+
+### Office · 6
+
+Six desks for long working sessions, from the charcoal and amber of Solder to the red rules of Swiss Grid.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-dispatch/preview.webp" alt="Dispatch in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#dispatch">Dispatch</a></b> · <code>dispatch</code><br><sub><a href="screenshots/t3-dispatch/dark.webp">Dark</a> · <a href="screenshots/t3-dispatch/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-swiss-grid/preview.webp" alt="Swiss Grid in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#swiss-grid">Swiss Grid</a></b> · <code>swiss-grid</code><br><sub><a href="screenshots/t3-swiss-grid/dark.webp">Dark</a> · <a href="screenshots/t3-swiss-grid/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-borough/preview.webp" alt="Borough in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#borough">Borough</a></b> · <code>borough</code><br><sub><a href="screenshots/t3-borough/dark.webp">Dark</a> · <a href="screenshots/t3-borough/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-carbonless/preview.webp" alt="Carbonless in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#carbonless">Carbonless</a></b> · <code>carbonless</code><br><sub><a href="screenshots/t3-carbonless/dark.webp">Dark</a> · <a href="screenshots/t3-carbonless/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-solder/preview.webp" alt="Solder in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#solder">Solder</a></b> · <code>solder</code><br><sub><a href="screenshots/t3-solder/dark.webp">Dark</a> · <a href="screenshots/t3-solder/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-iris-desk/preview.webp" alt="Iris Desk in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#iris-desk">Iris Desk</a></b> · <code>iris-desk</code><br><sub><a href="screenshots/t3-iris-desk/dark.webp">Dark</a> · <a href="screenshots/t3-iris-desk/light.webp">Light</a></sub></td></tr>
+</table>
+
+<a name="family-bindery"></a>
+
+### Bindery · 6
+
+Linen, cotton and clothbound books inspired these six writing and review themes.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-letterpress/preview.webp" alt="Letterpress in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#letterpress">Letterpress</a></b> · <code>letterpress</code><br><sub><a href="screenshots/t3-letterpress/dark.webp">Dark</a> · <a href="screenshots/t3-letterpress/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-oxford-blue/preview.webp" alt="Oxford Blue in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#oxford-blue">Oxford Blue</a></b> · <code>oxford-blue</code><br><sub><a href="screenshots/t3-oxford-blue/dark.webp">Dark</a> · <a href="screenshots/t3-oxford-blue/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-library-card/preview.webp" alt="Library Card in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#library-card">Library Card</a></b> · <code>library-card</code><br><sub><a href="screenshots/t3-library-card/dark.webp">Dark</a> · <a href="screenshots/t3-library-card/light.webp">Light</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-burgundy/preview.webp" alt="Burgundy in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#burgundy">Burgundy</a></b> · <code>burgundy</code><br><sub><a href="screenshots/t3-burgundy/dark.webp">Dark</a> · <a href="screenshots/t3-burgundy/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-palm-leaf/preview.webp" alt="Palm Leaf in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#palm-leaf">Palm Leaf</a></b> · <code>palm-leaf</code><br><sub><a href="screenshots/t3-palm-leaf/dark.webp">Dark</a> · <a href="screenshots/t3-palm-leaf/light.webp">Light</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-paperback/preview.webp" alt="Paperback in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#paperback">Paperback</a></b> · <code>paperback</code><br><sub><a href="screenshots/t3-paperback/dark.webp">Dark</a> · <a href="screenshots/t3-paperback/light.webp">Light</a></sub></td></tr>
+</table>
 
 <a name="family-workbench"></a>
 
@@ -564,7 +601,127 @@ Clear commands and distinct status colours for inspecting tests, logs and build 
 
 ## Illustrations
 
-These 124 scenes fill an empty thread and fade behind the conversation. In Contour, Signal, Bookplate and Kinetic, the drawings move as a reply comes in and settle when it finishes. All 124 have still versions for reduced motion.
+These 172 scenes fill an empty thread and fade behind the conversation. In Contour, Signal, Bookplate and Kinetic, the drawings move as a reply comes in and settle when it finishes. All 172 have still versions for reduced motion.
+
+<a name="family-deco"></a>
+
+### Deco · 6
+
+Brass, lacquer and inlaid wood frame six geometric studies inspired by architecture and furniture.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-hotel-regent/preview.webp" alt="Hotel Regent in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#hotel-regent">Hotel Regent</a></b> · <code>hotel-regent</code><br><sub><a href="screenshots/t3-hotel-regent/dark.webp">Dark</a> · <a href="screenshots/t3-hotel-regent/light.webp">Light</a> · <a href="screenshots/t3-hotel-regent/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-peacock-hall/preview.webp" alt="Peacock Hall in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#peacock-hall">Peacock Hall</a></b> · <code>peacock-hall</code><br><sub><a href="screenshots/t3-peacock-hall/dark.webp">Dark</a> · <a href="screenshots/t3-peacock-hall/light.webp">Light</a> · <a href="screenshots/t3-peacock-hall/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-rose-quartz/preview.webp" alt="Rose Quartz in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#rose-quartz">Rose Quartz</a></b> · <code>rose-quartz</code><br><sub><a href="screenshots/t3-rose-quartz/dark.webp">Dark</a> · <a href="screenshots/t3-rose-quartz/light.webp">Light</a> · <a href="screenshots/t3-rose-quartz/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-marquetry/preview.webp" alt="Marquetry in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#marquetry">Marquetry</a></b> · <code>marquetry</code><br><sub><a href="screenshots/t3-marquetry/dark.webp">Dark</a> · <a href="screenshots/t3-marquetry/light.webp">Light</a> · <a href="screenshots/t3-marquetry/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-midnight-lift/preview.webp" alt="Midnight Lift in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#midnight-lift">Midnight Lift</a></b> · <code>midnight-lift</code><br><sub><a href="screenshots/t3-midnight-lift/dark.webp">Dark</a> · <a href="screenshots/t3-midnight-lift/light.webp">Light</a> · <a href="screenshots/t3-midnight-lift/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-black-lacquer/preview.webp" alt="Black Lacquer in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#black-lacquer">Black Lacquer</a></b> · <code>black-lacquer</code><br><sub><a href="screenshots/t3-black-lacquer/dark.webp">Dark</a> · <a href="screenshots/t3-black-lacquer/light.webp">Light</a> · <a href="screenshots/t3-black-lacquer/new-thread.webp">New thread</a></sub></td></tr>
+</table>
+
+<a name="family-panorama"></a>
+
+### Panorama · 6
+
+Wide landscapes, from a train above the water to a polar field station. The subjects keep their proportions as the pane changes shape.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-pacific-line/preview.webp" alt="Pacific Line in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#pacific-line">Pacific Line</a></b> · <code>pacific-line</code><br><sub><a href="screenshots/t3-pacific-line/dark.webp">Dark</a> · <a href="screenshots/t3-pacific-line/light.webp">Light</a> · <a href="screenshots/t3-pacific-line/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-caldera/preview.webp" alt="Caldera in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#caldera">Caldera</a></b> · <code>caldera</code><br><sub><a href="screenshots/t3-caldera/dark.webp">Dark</a> · <a href="screenshots/t3-caldera/light.webp">Light</a> · <a href="screenshots/t3-caldera/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-monsoon-walk/preview.webp" alt="Monsoon Walk in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#monsoon-walk">Monsoon Walk</a></b> · <code>monsoon-walk</code><br><sub><a href="screenshots/t3-monsoon-walk/dark.webp">Dark</a> · <a href="screenshots/t3-monsoon-walk/light.webp">Light</a> · <a href="screenshots/t3-monsoon-walk/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-polar-station/preview.webp" alt="Polar Station in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#polar-station">Polar Station</a></b> · <code>polar-station</code><br><sub><a href="screenshots/t3-polar-station/dark.webp">Dark</a> · <a href="screenshots/t3-polar-station/light.webp">Light</a> · <a href="screenshots/t3-polar-station/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-canopy-walk/preview.webp" alt="Canopy Walk in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#canopy-walk">Canopy Walk</a></b> · <code>canopy-walk</code><br><sub><a href="screenshots/t3-canopy-walk/dark.webp">Dark</a> · <a href="screenshots/t3-canopy-walk/light.webp">Light</a> · <a href="screenshots/t3-canopy-walk/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-high-atlas/preview.webp" alt="High Atlas in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#high-atlas">High Atlas</a></b> · <code>high-atlas</code><br><sub><a href="screenshots/t3-high-atlas/dark.webp">Dark</a> · <a href="screenshots/t3-high-atlas/light.webp">Light</a> · <a href="screenshots/t3-high-atlas/new-thread.webp">New thread</a></sub></td></tr>
+</table>
+
+<a name="family-bitmaps"></a>
+
+### Bitmaps · 6
+
+Hand-drawn sprites, tiny storefronts and a few very small adventurers on a square pixel grid.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-save-point/preview.webp" alt="Save Point in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#save-point">Save Point</a></b> · <code>save-point</code><br><sub><a href="screenshots/t3-save-point/dark.webp">Dark</a> · <a href="screenshots/t3-save-point/light.webp">Light</a> · <a href="screenshots/t3-save-point/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-mushroom-vale/preview.webp" alt="Mushroom Vale in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#mushroom-vale">Mushroom Vale</a></b> · <code>mushroom-vale</code><br><sub><a href="screenshots/t3-mushroom-vale/dark.webp">Dark</a> · <a href="screenshots/t3-mushroom-vale/light.webp">Light</a> · <a href="screenshots/t3-mushroom-vale/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-orbital-dock/preview.webp" alt="Orbital Dock in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#orbital-dock">Orbital Dock</a></b> · <code>orbital-dock</code><br><sub><a href="screenshots/t3-orbital-dock/dark.webp">Dark</a> · <a href="screenshots/t3-orbital-dock/light.webp">Light</a> · <a href="screenshots/t3-orbital-dock/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-crab-cove/preview.webp" alt="Crab Cove in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#crab-cove">Crab Cove</a></b> · <code>crab-cove</code><br><sub><a href="screenshots/t3-crab-cove/dark.webp">Dark</a> · <a href="screenshots/t3-crab-cove/light.webp">Light</a> · <a href="screenshots/t3-crab-cove/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-night-market/preview.webp" alt="Night Market in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#night-market">Night Market</a></b> · <code>night-market</code><br><sub><a href="screenshots/t3-night-market/dark.webp">Dark</a> · <a href="screenshots/t3-night-market/light.webp">Light</a> · <a href="screenshots/t3-night-market/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-potion-shop/preview.webp" alt="Potion Shop in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#potion-shop">Potion Shop</a></b> · <code>potion-shop</code><br><sub><a href="screenshots/t3-potion-shop/dark.webp">Dark</a> · <a href="screenshots/t3-potion-shop/light.webp">Light</a> · <a href="screenshots/t3-potion-shop/new-thread.webp">New thread</a></sub></td></tr>
+</table>
+
+<a name="family-diorama"></a>
+
+### Diorama · 6
+
+Six isometric models, including a listening room, a solar farm and an island of server racks.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-pocket-park/preview.webp" alt="Pocket Park in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#pocket-park">Pocket Park</a></b> · <code>pocket-park</code><br><sub><a href="screenshots/t3-pocket-park/dark.webp">Dark</a> · <a href="screenshots/t3-pocket-park/light.webp">Light</a> · <a href="screenshots/t3-pocket-park/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-listening-room/preview.webp" alt="Listening Room in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#listening-room">Listening Room</a></b> · <code>listening-room</code><br><sub><a href="screenshots/t3-listening-room/dark.webp">Dark</a> · <a href="screenshots/t3-listening-room/light.webp">Light</a> · <a href="screenshots/t3-listening-room/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-solar-works/preview.webp" alt="Solar Works in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#solar-works">Solar Works</a></b> · <code>solar-works</code><br><sub><a href="screenshots/t3-solar-works/dark.webp">Dark</a> · <a href="screenshots/t3-solar-works/light.webp">Light</a> · <a href="screenshots/t3-solar-works/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-lagoon-house/preview.webp" alt="Lagoon House in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#lagoon-house">Lagoon House</a></b> · <code>lagoon-house</code><br><sub><a href="screenshots/t3-lagoon-house/dark.webp">Dark</a> · <a href="screenshots/t3-lagoon-house/light.webp">Light</a> · <a href="screenshots/t3-lagoon-house/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-data-vault/preview.webp" alt="Data Vault in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#data-vault">Data Vault</a></b> · <code>data-vault</code><br><sub><a href="screenshots/t3-data-vault/dark.webp">Dark</a> · <a href="screenshots/t3-data-vault/light.webp">Light</a> · <a href="screenshots/t3-data-vault/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-ice-quarry/preview.webp" alt="Ice Quarry in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#ice-quarry">Ice Quarry</a></b> · <code>ice-quarry</code><br><sub><a href="screenshots/t3-ice-quarry/dark.webp">Dark</a> · <a href="screenshots/t3-ice-quarry/light.webp">Light</a> · <a href="screenshots/t3-ice-quarry/new-thread.webp">New thread</a></sub></td></tr>
+</table>
+
+<a name="family-fieldwork"></a>
+
+### Fieldwork · 6
+
+Natural history plates with a small field mark above the prompt. Look for the kingfisher’s feather and the otter’s shell.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-kingfisher/preview.webp" alt="Kingfisher in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#kingfisher">Kingfisher</a></b> · <code>kingfisher</code><br><sub><a href="screenshots/t3-kingfisher/dark.webp">Dark</a> · <a href="screenshots/t3-kingfisher/light.webp">Light</a> · <a href="screenshots/t3-kingfisher/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-monarch/preview.webp" alt="Monarch in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#monarch">Monarch</a></b> · <code>monarch</code><br><sub><a href="screenshots/t3-monarch/dark.webp">Dark</a> · <a href="screenshots/t3-monarch/light.webp">Light</a> · <a href="screenshots/t3-monarch/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-tree-frog/preview.webp" alt="Tree Frog in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#tree-frog">Tree Frog</a></b> · <code>tree-frog</code><br><sub><a href="screenshots/t3-tree-frog/dark.webp">Dark</a> · <a href="screenshots/t3-tree-frog/light.webp">Light</a> · <a href="screenshots/t3-tree-frog/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-sea-otter/preview.webp" alt="Sea Otter in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#sea-otter">Sea Otter</a></b> · <code>sea-otter</code><br><sub><a href="screenshots/t3-sea-otter/dark.webp">Dark</a> · <a href="screenshots/t3-sea-otter/light.webp">Light</a> · <a href="screenshots/t3-sea-otter/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-bumblebee/preview.webp" alt="Bumblebee in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#bumblebee">Bumblebee</a></b> · <code>bumblebee</code><br><sub><a href="screenshots/t3-bumblebee/dark.webp">Dark</a> · <a href="screenshots/t3-bumblebee/light.webp">Light</a> · <a href="screenshots/t3-bumblebee/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-red-panda/preview.webp" alt="Red Panda in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#red-panda">Red Panda</a></b> · <code>red-panda</code><br><sub><a href="screenshots/t3-red-panda/dark.webp">Dark</a> · <a href="screenshots/t3-red-panda/light.webp">Light</a> · <a href="screenshots/t3-red-panda/new-thread.webp">New thread</a></sub></td></tr>
+</table>
+
+<a name="family-glass"></a>
+
+### Glass · 6
+
+Polished marbles, iridescent stones, optical plates and hand-blown vessels catch the light.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-sea-marble/preview.webp" alt="Sea Marble in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#sea-marble">Sea Marble</a></b> · <code>sea-marble</code><br><sub><a href="screenshots/t3-sea-marble/dark.webp">Dark</a> · <a href="screenshots/t3-sea-marble/light.webp">Light</a> · <a href="screenshots/t3-sea-marble/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-opal/preview.webp" alt="Opal in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#opal">Opal</a></b> · <code>opal</code><br><sub><a href="screenshots/t3-opal/dark.webp">Dark</a> · <a href="screenshots/t3-opal/light.webp">Light</a> · <a href="screenshots/t3-opal/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-prism-stack/preview.webp" alt="Prism Stack in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#prism-stack">Prism Stack</a></b> · <code>prism-stack</code><br><sub><a href="screenshots/t3-prism-stack/dark.webp">Dark</a> · <a href="screenshots/t3-prism-stack/light.webp">Light</a> · <a href="screenshots/t3-prism-stack/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-helix/preview.webp" alt="Helix in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#helix">Helix</a></b> · <code>helix</code><br><sub><a href="screenshots/t3-helix/dark.webp">Dark</a> · <a href="screenshots/t3-helix/light.webp">Light</a> · <a href="screenshots/t3-helix/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-newton-rings/preview.webp" alt="Newton Rings in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#newton-rings">Newton Rings</a></b> · <code>newton-rings</code><br><sub><a href="screenshots/t3-newton-rings/dark.webp">Dark</a> · <a href="screenshots/t3-newton-rings/light.webp">Light</a> · <a href="screenshots/t3-newton-rings/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-murano/preview.webp" alt="Murano in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#murano">Murano</a></b> · <code>murano</code><br><sub><a href="screenshots/t3-murano/dark.webp">Dark</a> · <a href="screenshots/t3-murano/light.webp">Light</a> · <a href="screenshots/t3-murano/new-thread.webp">New thread</a></sub></td></tr>
+</table>
+
+<a name="family-papercraft"></a>
+
+### Papercraft · 6
+
+Layered paper landscapes and small theatres with cut edges, cast shadows and a sleeping fox.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-sleeping-giant/preview.webp" alt="Sleeping Giant in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#sleeping-giant">Sleeping Giant</a></b> · <code>sleeping-giant</code><br><sub><a href="screenshots/t3-sleeping-giant/dark.webp">Dark</a> · <a href="screenshots/t3-sleeping-giant/light.webp">Light</a> · <a href="screenshots/t3-sleeping-giant/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-bramble-den/preview.webp" alt="Bramble Den in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#bramble-den">Bramble Den</a></b> · <code>bramble-den</code><br><sub><a href="screenshots/t3-bramble-den/dark.webp">Dark</a> · <a href="screenshots/t3-bramble-den/light.webp">Light</a> · <a href="screenshots/t3-bramble-den/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-star-sailor/preview.webp" alt="Star Sailor in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#star-sailor">Star Sailor</a></b> · <code>star-sailor</code><br><sub><a href="screenshots/t3-star-sailor/dark.webp">Dark</a> · <a href="screenshots/t3-star-sailor/light.webp">Light</a> · <a href="screenshots/t3-star-sailor/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-snow-globe/preview.webp" alt="Snow Globe in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#snow-globe">Snow Globe</a></b> · <code>snow-globe</code><br><sub><a href="screenshots/t3-snow-globe/dark.webp">Dark</a> · <a href="screenshots/t3-snow-globe/light.webp">Light</a> · <a href="screenshots/t3-snow-globe/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-lunar-theatre/preview.webp" alt="Lunar Theatre in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#lunar-theatre">Lunar Theatre</a></b> · <code>lunar-theatre</code><br><sub><a href="screenshots/t3-lunar-theatre/dark.webp">Dark</a> · <a href="screenshots/t3-lunar-theatre/light.webp">Light</a> · <a href="screenshots/t3-lunar-theatre/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-dinosaur-club/preview.webp" alt="Dinosaur Club in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#dinosaur-club">Dinosaur Club</a></b> · <code>dinosaur-club</code><br><sub><a href="screenshots/t3-dinosaur-club/dark.webp">Dark</a> · <a href="screenshots/t3-dinosaur-club/light.webp">Light</a> · <a href="screenshots/t3-dinosaur-club/new-thread.webp">New thread</a></sub></td></tr>
+</table>
+
+<a name="family-screenprint"></a>
+
+### Screenprint · 6
+
+Retro posters in bold, flat inks. Look for halftone dots, offset colours and a bow-tied cat on a matchbook.
+
+<table>
+<tr><td width="33%" align="center"><img src="screenshots/t3-sun-press/preview.webp" alt="Sun Press in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#sun-press">Sun Press</a></b> · <code>sun-press</code><br><sub><a href="screenshots/t3-sun-press/dark.webp">Dark</a> · <a href="screenshots/t3-sun-press/light.webp">Light</a> · <a href="screenshots/t3-sun-press/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-overprint/preview.webp" alt="Overprint in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#overprint">Overprint</a></b> · <code>overprint</code><br><sub><a href="screenshots/t3-overprint/dark.webp">Dark</a> · <a href="screenshots/t3-overprint/light.webp">Light</a> · <a href="screenshots/t3-overprint/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-matchbook/preview.webp" alt="Matchbook in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#matchbook">Matchbook</a></b> · <code>matchbook</code><br><sub><a href="screenshots/t3-matchbook/dark.webp">Dark</a> · <a href="screenshots/t3-matchbook/light.webp">Light</a> · <a href="screenshots/t3-matchbook/new-thread.webp">New thread</a></sub></td></tr>
+<tr><td width="33%" align="center"><img src="screenshots/t3-counterpoint/preview.webp" alt="Counterpoint in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#counterpoint">Counterpoint</a></b> · <code>counterpoint</code><br><sub><a href="screenshots/t3-counterpoint/dark.webp">Dark</a> · <a href="screenshots/t3-counterpoint/light.webp">Light</a> · <a href="screenshots/t3-counterpoint/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-air-mail/preview.webp" alt="Air Mail in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#air-mail">Air Mail</a></b> · <code>air-mail</code><br><sub><a href="screenshots/t3-air-mail/dark.webp">Dark</a> · <a href="screenshots/t3-air-mail/light.webp">Light</a> · <a href="screenshots/t3-air-mail/new-thread.webp">New thread</a></sub></td>
+<td width="33%" align="center"><img src="screenshots/t3-grand-prix/preview.webp" alt="Grand Prix in dark and light"><br><b><a href="https://mako-code.github.io/t3code-themes/studio/#grand-prix">Grand Prix</a></b> · <code>grand-prix</code><br><sub><a href="screenshots/t3-grand-prix/dark.webp">Dark</a> · <a href="screenshots/t3-grand-prix/light.webp">Light</a> · <a href="screenshots/t3-grand-prix/new-thread.webp">New thread</a></sub></td></tr>
+</table>
 
 <a name="family-journeys"></a>
 
@@ -798,7 +955,7 @@ Small desktop machines and moving sculptures. They come to life as a reply is wr
 
 ### Postcards · 8
 
-Eight distant horizons drawn in layers of cut paper. Birds cross the sky above the hills.
+Eight travel prints, from a lakeside gate to a listening station on Mars. Each has a matching emblem above the prompt.
 
 <table>
 <tr><td width="33%" align="center"><img src="screenshots/t3-torii/preview.webp" alt="Torii: dark and light"><br><b>Torii</b> · <code>torii</code><br><sub><a href="screenshots/t3-torii/dark.webp">Dark</a> · <a href="screenshots/t3-torii/light.webp">Light</a> · <a href="screenshots/t3-torii/new-thread.webp">New thread</a></sub></td>

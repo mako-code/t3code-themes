@@ -1,4 +1,5 @@
 const assert = require('node:assert/strict')
+const paletteCount = require('../parts.json').palettes.length
 const { chromium, webkit } = require('playwright-core')
 const base = process.env.STUDIO_URL
 const shots = process.env.STUDIO_SHOTS
@@ -72,20 +73,20 @@ async function run(b, width, height) {
     await combo('Palette').tap()
     await rotate(true, 'palette')
     const list = p.getByRole('listbox')
-    const bad = await list.evaluate(async (node) => {
+    const bad = await list.evaluate(async (node, count) => {
       const frame = () => new Promise(requestAnimationFrame)
       const failures = []
       const sheet = node.querySelector('.paletteRows')
-      const stride = sheet.offsetHeight / 500
+      const stride = sheet.offsetHeight / count
       const seen = new Set()
       const step = Math.max(1, Math.floor(node.clientHeight / stride))
-      for (let pos = 0; pos <= 500; pos += step) {
+      for (let pos = 0; pos <= count; pos += step) {
         node.scrollTop = pos * stride
         await frame()
         await frame()
         const box = node.getBoundingClientRect()
         const first = Math.floor(node.scrollTop / stride)
-        const end = Math.min(500, Math.ceil((node.scrollTop + node.clientHeight) / stride))
+        const end = Math.min(count, Math.ceil((node.scrollTop + node.clientHeight) / stride))
         for (let i = first; i < end; i++) {
           const el = sheet.querySelector('[aria-posinset="' + (i + 1) + '"]')
           if (!el || el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1)
@@ -95,9 +96,9 @@ async function run(b, width, height) {
         const target = document.elementFromPoint(box.x + box.width / 2, box.y + box.height / 2)
         if (!sheet.contains(target)) failures.push('empty')
       }
-      if (seen.size !== 500) failures.push('reached ' + seen.size + ' palettes')
+      if (seen.size !== count) failures.push('reached ' + seen.size + ' palettes')
       return failures
-    })
+    }, paletteCount)
     assert.deepEqual(bad, [], 'fast scroll ' + JSON.stringify(bad.slice(0, 20)))
     await combo('Search palette').fill('porcelain high')
     await rotate(false, 'search')

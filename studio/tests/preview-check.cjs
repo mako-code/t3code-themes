@@ -22,12 +22,21 @@ const url = process.env.STUDIO_URL
         await p.goto(url + 'index.html')
         const btn = (name) => p.getByRole('button', { name, exact: true }).first()
         const click = (name) => btn(name).click()
+        async function settle(container) {
+          // A busy renderer can delay the first paint. Check the duration on
+          // the animation clock, then require the outgoing frame to be removed.
+          const durations = await p.locator(container + ' iframe').evaluateAll((els) =>
+            els.flatMap((el) => el.getAnimations().map((a) => a.effect.getComputedTiming().endTime)),
+          )
+          assert.ok(durations.every((ms) => ms <= 335), 'preview crossfade exceeds 335 ms')
+          await p.locator(container + ' iframe[aria-hidden=true]').first().waitFor({ state: 'detached' })
+        }
         async function reverse(first, second, container, count) {
           for (const name of [first, second]) {
             await btn(name).evaluate((el) => el.click())
             await p.evaluate(() => new Promise(requestAnimationFrame))
           }
-          await p.waitForTimeout(335)
+          await settle(container)
           const visible = await p.locator(container + ' iframe').evaluateAll(
             (frames) =>
               frames.filter((frame) => {
@@ -70,10 +79,16 @@ const url = process.env.STUDIO_URL
         })
         assert.deepEqual(painted, [], 'blank or extra transition frames')
         const iframe = p.locator('.screen iframe')
+        await settle('.screen')
         assert.equal(await iframe.count(), 1)
         await p.locator('.filter input').fill('')
         for (let i = 0; i < 5; i++) await btn('Next backdrop').evaluate((el) => el.click())
-        await p.waitForTimeout(335)
+        // The last backdrop is fetched on demand. Check that the five
+        // requests reached the right scene, then time its crossfade.
+        await p.locator('.artWall[aria-busy=false] [data-scene=t3-sea-star][aria-pressed=true]').waitFor({
+          state: 'attached',
+        })
+        await settle('.screen')
         assert.equal(await iframe.count(), 1)
         await click('Compare')
         await p.locator('input[aria-label="Comparison position"]').fill('30')
@@ -92,6 +107,16 @@ const url = process.env.STUDIO_URL
           ),
           0,
         )
+        const artwork = await iframe.evaluate((el) => {
+          const doc = el.contentDocument
+          const conversation = doc.querySelector('[data-workspace-area="conversation"]')
+          return doc.defaultView.getComputedStyle(conversation, '::after').backgroundImage
+        })
+        assert.doesNotMatch(artwork, /%3Canimate/i, 'SVG still moving after disabling Studio animations')
+        await click('Back to gallery')
+        assert.equal(await p.locator('.panorama').evaluateAll(slides =>
+          slides.some(slide => /%3Canimate/i.test(getComputedStyle(slide).backgroundImage))
+        ), false, 'animated artwork in a still carousel')
         assert.deepEqual(errs, [])
         await p.close()
         console.log(engine.name(), width, 'passed')

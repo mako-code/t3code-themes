@@ -13,16 +13,22 @@
 
 <a href="https://mako-code.github.io/t3code-themes/studio/"><img src="assets/studio.webp" alt="Daydream in T3 Theme Studio with palette controls and a live preview of a new thread in T3 Code" width="100%"></a>
 
+**Explore 60 new themes.** Choose **Explore → New** in Studio or [see all ten new families](assets/new-themes.webp). Start with [Office](GALLERY.md#family-office) for code review, [Bindery](GALLERY.md#family-bindery) for writing, [Bitmaps](GALLERY.md#family-bitmaps) for pixel art or [Diorama](GALLERY.md#family-diorama) for isometric scenes.
+
+[Download the 60 additions](https://mako-code.github.io/t3code-themes/downloads/560/New-Themes.zip) · [Get all 560 themes and the offline viewer](https://mako-code.github.io/t3code-themes/downloads/560/T3-Themes.zip)
+
+The [theme audit](docs/theme-audit.md) covers the original 500 themes. [Compare versions in the viewer](https://mako-code.github.io/t3code-themes/downloads/560/showcase.html) or [see before and after examples](assets/theme-comparison.webp).
+
 ## Make your first theme
 
 1. **Choose a starting point.** Pick a theme in [Explore](https://mako-code.github.io/t3code-themes/studio/), or choose **New theme** (**New** on a phone) and **Start from scratch**.
-2. **Make it yours.** Name your theme at the top. In **Colour**, pick an accent or try **New pairing**. Open **Art** to audition 194 backdrops without leaving the picker.
+2. **Make it yours.** Name your theme at the top. In **Colour**, pick an accent or try **New pairing**. Open **Art** to audition 242 backdrops without leaving the picker.
 3. **Check the preview.** Switch between light and dark, open **Code review** and drag the **Compare** divider to see your changes beside the original.
 4. **Install in T3 Code.** Choose **Export → Download JSON**. On your computer, open **Settings → Appearance → Add theme → Choose files** in T3 Code, select the JSON and click **Add theme**.
 
-Before your first edit, the arrows beside the preview browse all 500 themes. Search or filter in **Explore** to narrow the results. On a phone, drag the handle above the tools to give the preview or controls more room.
+Before your first edit, the arrows beside the preview browse all 560 themes. Search or filter in **Explore** to narrow the results. On a phone, drag the handle above the tools to give the preview or controls more room.
 
-Prefer a ready-made theme? [Browse all 500 themes](https://mako-code.github.io/t3code-themes/studio/), [see the screenshot gallery](GALLERY.md) or [install the starter set](docs/install.md#the-install-script-macos-linux).
+Prefer a ready-made theme? [Browse all 560 themes](https://mako-code.github.io/t3code-themes/studio/), [see the screenshot gallery](GALLERY.md) or [install the starter set](docs/install.md#the-install-script-macos-linux).
 
 ## Make it yours
 

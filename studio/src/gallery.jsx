@@ -28,17 +28,15 @@ const panoramas = features.flatMap((id) =>
     const layers = Object.fromEntries(
       [...(source || '').matchAll(/--sx-(art|actor|still):(url\(".*?"\))/g)].map((t) => [t[1], t[2]]),
     )
-    return {
-      key: id + mode,
-      style: {
-        '--sky': palettes.get(id)[mode][0],
-        backgroundImage: [layers.actor || layers.still, layers.art].filter(Boolean).join(','),
-      },
-    }
+    const style = foreground => ({
+      '--sky': palettes.get(id)[mode][0],
+      backgroundImage: [foreground, layers.art].filter(Boolean).join(','),
+    })
+    return { key: id + mode, moving: style(layers.actor || layers.still), quiet: style(layers.still) }
   }),
 )
 function Feature() {
-  const { feature, setFeature, choose, phone, star, stars, featureMode: dir, setFeatureMode } = useStudio()
+  const { feature, setFeature, choose, phone, star, stars, featureMode: dir, setFeatureMode, still } = useStudio()
   const id = features[feature]
   const light = dir === 'light'
   const shift = (n) => setFeature((i) => (i + n + features.length) % features.length)
@@ -61,9 +59,10 @@ function Feature() {
         if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.5) shift(dx < 0 ? 1 : -1)
       }}
     >
-      {panoramas.map(({ key, style }) => (
-        <div key={key} className="panorama" style={style} data-active={key === id + dir} />
-      ))}
+      {panoramas.map(({ key, moving, quiet }) => {
+        const active = key === id + dir
+        return <div key={key} className="panorama" style={active && !still ? moving : quiet} data-active={active} />
+      })}
       <div className="story">
         <div className="eyebrow">
           <i />

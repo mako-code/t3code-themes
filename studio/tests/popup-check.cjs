@@ -1,4 +1,5 @@
 const assert = require('node:assert/strict')
+const paletteCount = require('../parts.json').palettes.length
 const fs = require('node:fs/promises')
 const { chromium, webkit } = require('playwright-core')
 const base = process.env.STUDIO_URL
@@ -235,7 +236,7 @@ async function run(browser, [width, height, available], scenario) {
     await act(combo('Palette'))
     const search = combo('Search palette')
     await bounds('palette', '.pickerFilter')
-    assert.equal(await top.getByRole('option').first().getAttribute('aria-setsize'), '500')
+    assert.equal(await top.getByRole('option').first().getAttribute('aria-setsize'), String(paletteCount))
     if (touch) assert.ok(await search.evaluate((node) => document.activeElement !== node))
     await act(search)
     await keyboard(true)
@@ -251,7 +252,7 @@ async function run(browser, [width, height, available], scenario) {
     await act(combo('Palette'))
     await p.locator('.pickerList').focus()
     await p.keyboard.press('End')
-    await p.locator('[aria-posinset="500"][data-active]').waitFor()
+    await p.locator(`[aria-posinset="${paletteCount}"][data-active]`).waitFor()
     await bounds('end', '.pickerList [role=option]:last-child')
     await p.keyboard.press('Home')
     await p.locator('[aria-posinset="1"][data-active]').waitFor()

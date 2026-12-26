@@ -20,14 +20,26 @@ async function verify(b, w, h) {
     if (phone) {
       const before = await p.locator('.tray').boundingBox()
       const resize = async () => {
+        // Observe the actual CSS transition from the click. On a busy WebKit
+        // worker the tap may return after all 235 ms have already elapsed.
+        await p.locator('.desk').evaluate((desk) => {
+          window.sheetHeights = []
+          document.addEventListener('click', () => {
+            const slide = desk.getAnimations().find(a => a.transitionProperty === 'grid-template-rows')
+            if (!slide) return
+            const { duration } = slide.effect.getComputedTiming()
+            const now = slide.currentTime
+            for (let i = 0; i < 10; i++) {
+              slide.currentTime = duration * i / 10
+              window.sheetHeights.push(desk.querySelector('.tray').getBoundingClientRect().height)
+            }
+            slide.currentTime = now
+          }, { once: true })
+        })
         await act('Resize tools')
         return p.locator('.desk').evaluate(async (desk) => {
-          const samples = []
-          do {
-            await new Promise(requestAnimationFrame)
-            samples.push(desk.querySelector('.tray').getBoundingClientRect().height)
-          } while (desk.getAnimations().some((a) => a.playState === 'running') && samples.length < 100)
-          return samples
+          await Promise.all(desk.getAnimations().map(a => a.finished))
+          return [...window.sheetHeights, desk.querySelector('.tray').getBoundingClientRect().height]
         })
       }
       const heights = await resize()
@@ -106,7 +118,8 @@ async function verify(b, w, h) {
   for (const engine of [chromium, webkit]) {
     const b = await engine.launch()
     try {
-      await Promise.all([verify(b, 390, 844), verify(b, 1440, 900)])
+      await verify(b, 390, 844)
+      await verify(b, 1440, 900)
     } finally {
       await b.close()
     }

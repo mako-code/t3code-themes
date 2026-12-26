@@ -21,7 +21,10 @@ jobs:
         with:
           node-version: 22
       - name: The themes, the lists, the pictures
-        run: node scripts/check.mjs
+        run: |
+          node scripts/collection/refine.mjs --check
+          node scripts/collection/build.mjs --check
+          node scripts/check.mjs
       - name: Every theme through the customizer
         run: node studio/customize.mjs --check
       - name: Build and verify the published Studio
@@ -38,6 +41,12 @@ jobs:
         run: |
           npx --no-install playwright-core install --only-shell chromium
           npm test -- check migration-check loading-check
+          node tests/render-themes.mjs --scan --no-images --mobile --frames working,program swiss-grid carbon oxford-blue pixel-express
+          node tests/render-themes.mjs --scan --no-images --reduced --viewport 585x440 --frames draft torii save-point dinosaur-club
+          node tests/render-themes.mjs --scan --no-images --mobile --typing --frames draft,working hanami blue-note
+          node tests/render-themes.mjs --scan --no-images --mobile --long-code swiss-grid carbon
+          node tests/render-themes.mjs --scan --no-images --fields strata strata-sand
+          node tests/tracks.mjs
       - name: The install script
         run: |
           shellcheck -s sh install.sh

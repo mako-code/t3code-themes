@@ -16,18 +16,10 @@ import {
 } from '../customize.mjs'
 import { FRAMES, roll, seedColours } from './fixtures'
 import { all, kit, byId, getTheme as load, ensureThemes } from './catalogue'
-export { all, kit, byId }
+import { code } from './families.mjs'
+export { all, kit, byId, code }
 export const palettes = new Map(kit.palettes.map((p) => [p.id, p]))
 export const art = new Map(kit.backdrops.flatMap((b) => b.all.map((id) => [id, b])))
-export const pro = new Set(
-  'Alloy Lucent Dialogue Keystroke Margin Duplex Optical Stillwater Drafting Diagnostics'.split(' '),
-)
-export const code = new Set([
-  ...pro,
-  ...'Workbench Nightshift Daybook Console Review Reading Unison Clarity Lowlight Manuscript Switchboard Changeset Monotype Sunroom Beacon Mineral'.split(
-    ' ',
-  ),
-])
 export const name = (id) => palettes.get(id)?.name
 export const thumbnail = (id, mode) =>
   '../screenshots/' +

@@ -4498,5 +4498,545 @@
     "about": "Quiet with stronger lines and brighter secondary text.",
     "file": "themes/t3-quiet-high-contrast.json",
     "preview": "screenshots/t3-quiet-high-contrast/preview.webp"
+  },
+  {
+    "id": "t3-dispatch",
+    "name": "T3 Themes · Dispatch",
+    "group": "Office",
+    "appearance": "dark",
+    "about": "Deep navy panels with electric blue focus and a copper terminal cursor.",
+    "file": "themes/t3-dispatch.json",
+    "preview": "screenshots/t3-dispatch/preview.webp"
+  },
+  {
+    "id": "t3-swiss-grid",
+    "name": "T3 Themes · Swiss Grid",
+    "group": "Office",
+    "appearance": "light",
+    "about": "Red index marks, black type and a square grid for code.",
+    "file": "themes/t3-swiss-grid.json",
+    "preview": "screenshots/t3-swiss-grid/preview.webp"
+  },
+  {
+    "id": "t3-borough",
+    "name": "T3 Themes · Borough",
+    "group": "Office",
+    "appearance": "dark",
+    "about": "A dark pine desk with sea-glass blue highlights and softly lifted menus.",
+    "file": "themes/t3-borough.json",
+    "preview": "screenshots/t3-borough/preview.webp"
+  },
+  {
+    "id": "t3-carbonless",
+    "name": "T3 Themes · Carbonless",
+    "group": "Office",
+    "appearance": "light",
+    "about": "Pale copy paper, cobalt ink and crisp borders on details and diffs.",
+    "file": "themes/t3-carbonless.json",
+    "preview": "screenshots/t3-carbonless/preview.webp"
+  },
+  {
+    "id": "t3-solder",
+    "name": "T3 Themes · Solder",
+    "group": "Office",
+    "appearance": "dark",
+    "about": "Amber on a near-black bench, with cold blue for the terminal and a quiet focus line.",
+    "file": "themes/t3-solder.json",
+    "preview": "screenshots/t3-solder/preview.webp"
+  },
+  {
+    "id": "t3-iris-desk",
+    "name": "T3 Themes · Iris Desk",
+    "group": "Office",
+    "appearance": "light",
+    "about": "Clean violet accents and rounded controls on a silvery grey workspace.",
+    "file": "themes/t3-iris-desk.json",
+    "preview": "screenshots/t3-iris-desk/preview.webp"
+  },
+  {
+    "id": "t3-letterpress",
+    "name": "T3 Themes · Letterpress",
+    "group": "Bindery",
+    "appearance": "light",
+    "about": "Ink-black headings on warm cotton stock with an oxblood proof mark.",
+    "file": "themes/t3-letterpress.json",
+    "preview": "screenshots/t3-letterpress/preview.webp"
+  },
+  {
+    "id": "t3-oxford-blue",
+    "name": "T3 Themes · Oxford Blue",
+    "group": "Bindery",
+    "appearance": "dark",
+    "about": "A deep blue cloth cover, brass furniture and a narrow ruled edge.",
+    "file": "themes/t3-oxford-blue.json",
+    "preview": "screenshots/t3-oxford-blue/preview.webp"
+  },
+  {
+    "id": "t3-library-card",
+    "name": "T3 Themes · Library Card",
+    "group": "Bindery",
+    "appearance": "light",
+    "about": "An oat-coloured catalog card with fir ink and little terracotta accents.",
+    "file": "themes/t3-library-card.json",
+    "preview": "screenshots/t3-library-card/preview.webp"
+  },
+  {
+    "id": "t3-burgundy",
+    "name": "T3 Themes · Burgundy",
+    "group": "Bindery",
+    "appearance": "dark",
+    "about": "Wine and bone with a pale rose cursor and softly embossed rows.",
+    "file": "themes/t3-burgundy.json",
+    "preview": "screenshots/t3-burgundy/preview.webp"
+  },
+  {
+    "id": "t3-palm-leaf",
+    "name": "T3 Themes · Palm Leaf",
+    "group": "Bindery",
+    "appearance": "light",
+    "about": "A green-grey page with moss-coloured headings, fine rules and quiet menus.",
+    "file": "themes/t3-palm-leaf.json",
+    "preview": "screenshots/t3-palm-leaf/preview.webp"
+  },
+  {
+    "id": "t3-paperback",
+    "name": "T3 Themes · Paperback",
+    "group": "Bindery",
+    "appearance": "light",
+    "about": "Faded indigo and orange on pulp paper, set for long reading sessions.",
+    "file": "themes/t3-paperback.json",
+    "preview": "screenshots/t3-paperback/preview.webp"
+  },
+  {
+    "id": "t3-hotel-regent",
+    "name": "T3 Themes · Hotel Regent",
+    "group": "Deco",
+    "appearance": "dark",
+    "about": "Brass fans and an engraved border on deep navy or warm ivory.",
+    "file": "themes/t3-hotel-regent.json",
+    "preview": "screenshots/t3-hotel-regent/preview.webp"
+  },
+  {
+    "id": "t3-peacock-hall",
+    "name": "T3 Themes · Peacock Hall",
+    "group": "Deco",
+    "appearance": "dark",
+    "about": "Overlapping jewelled feathers in emerald, blue and gold.",
+    "file": "themes/t3-peacock-hall.json",
+    "preview": "screenshots/t3-peacock-hall/preview.webp"
+  },
+  {
+    "id": "t3-rose-quartz",
+    "name": "T3 Themes · Rose Quartz",
+    "group": "Deco",
+    "appearance": "light",
+    "about": "Mirrored pink facets and glints of champagne around a cut stone.",
+    "file": "themes/t3-rose-quartz.json",
+    "preview": "screenshots/t3-rose-quartz/preview.webp"
+  },
+  {
+    "id": "t3-marquetry",
+    "name": "T3 Themes · Marquetry",
+    "group": "Deco",
+    "appearance": "dark",
+    "about": "A walnut cabinet with inlaid corners, radial dials and a fine brass needle.",
+    "file": "themes/t3-marquetry.json",
+    "preview": "screenshots/t3-marquetry/preview.webp"
+  },
+  {
+    "id": "t3-midnight-lift",
+    "name": "T3 Themes · Midnight Lift",
+    "group": "Deco",
+    "appearance": "dark",
+    "about": "A stepped skyline seen through a brass elevator grille.",
+    "file": "themes/t3-midnight-lift.json",
+    "preview": "screenshots/t3-midnight-lift/preview.webp"
+  },
+  {
+    "id": "t3-black-lacquer",
+    "name": "T3 Themes · Black Lacquer",
+    "group": "Deco",
+    "appearance": "dark",
+    "about": "Gilt ginkgo leaves and rippling arches on vermilion lacquer.",
+    "file": "themes/t3-black-lacquer.json",
+    "preview": "screenshots/t3-black-lacquer/preview.webp"
+  },
+  {
+    "id": "t3-pacific-line",
+    "name": "T3 Themes · Pacific Line",
+    "group": "Panorama",
+    "appearance": "dark",
+    "about": "A cream and vermilion train runs above the bay on a long arched viaduct.",
+    "file": "themes/t3-pacific-line.json",
+    "preview": "screenshots/t3-pacific-line/preview.webp"
+  },
+  {
+    "id": "t3-caldera",
+    "name": "T3 Themes · Caldera",
+    "group": "Panorama",
+    "appearance": "light",
+    "about": "Whitewashed houses and blue domes above the water, framed by bougainvillea.",
+    "file": "themes/t3-caldera.json",
+    "preview": "screenshots/t3-caldera/preview.webp"
+  },
+  {
+    "id": "t3-monsoon-walk",
+    "name": "T3 Themes · Monsoon Walk",
+    "group": "Panorama",
+    "appearance": "dark",
+    "about": "Strings of lanterns light the wet pavement of a narrow shopping street.",
+    "file": "themes/t3-monsoon-walk.json",
+    "preview": "screenshots/t3-monsoon-walk/preview.webp"
+  },
+  {
+    "id": "t3-polar-station",
+    "name": "T3 Themes · Polar Station",
+    "group": "Panorama",
+    "appearance": "light",
+    "about": "An orange field station looks out over a family of penguins on the ice.",
+    "file": "themes/t3-polar-station.json",
+    "preview": "screenshots/t3-polar-station/preview.webp"
+  },
+  {
+    "id": "t3-canopy-walk",
+    "name": "T3 Themes · Canopy Walk",
+    "group": "Panorama",
+    "appearance": "dark",
+    "about": "A macaw guards the far end of a rope bridge beside a tropical waterfall.",
+    "file": "themes/t3-canopy-walk.json",
+    "preview": "screenshots/t3-canopy-walk/preview.webp"
+  },
+  {
+    "id": "t3-high-atlas",
+    "name": "T3 Themes · High Atlas",
+    "group": "Panorama",
+    "appearance": "dark",
+    "about": "A lantern-lit arch opens onto ochre rooftops and a distant mountain range.",
+    "file": "themes/t3-high-atlas.json",
+    "preview": "screenshots/t3-high-atlas/preview.webp"
+  },
+  {
+    "id": "t3-save-point",
+    "name": "T3 Themes · Save Point",
+    "group": "Bitmaps",
+    "appearance": "dark",
+    "about": "A little knight rests near a floating crystal below the castle.",
+    "file": "themes/t3-save-point.json",
+    "preview": "screenshots/t3-save-point/preview.webp"
+  },
+  {
+    "id": "t3-mushroom-vale",
+    "name": "T3 Themes · Mushroom Vale",
+    "group": "Bitmaps",
+    "appearance": "light",
+    "about": "A spotted cottage among the firs, drifting spores and tiny mushroom neighbours.",
+    "file": "themes/t3-mushroom-vale.json",
+    "preview": "screenshots/t3-mushroom-vale/preview.webp"
+  },
+  {
+    "id": "t3-orbital-dock",
+    "name": "T3 Themes · Orbital Dock",
+    "group": "Bitmaps",
+    "appearance": "dark",
+    "about": "A shuttle hovers over a floodlit spaceport beneath a banded planet.",
+    "file": "themes/t3-orbital-dock.json",
+    "preview": "screenshots/t3-orbital-dock/preview.webp"
+  },
+  {
+    "id": "t3-crab-cove",
+    "name": "T3 Themes · Crab Cove",
+    "group": "Bitmaps",
+    "appearance": "light",
+    "about": "Two red crabs cross a sunlit beach beneath pixel palms.",
+    "file": "themes/t3-crab-cove.json",
+    "preview": "screenshots/t3-crab-cove/preview.webp"
+  },
+  {
+    "id": "t3-night-market",
+    "name": "T3 Themes · Night Market",
+    "group": "Bitmaps",
+    "appearance": "dark",
+    "about": "A white cat waits beside the supper stalls under a string of lanterns.",
+    "file": "themes/t3-night-market.json",
+    "preview": "screenshots/t3-night-market/preview.webp"
+  },
+  {
+    "id": "t3-potion-shop",
+    "name": "T3 Themes · Potion Shop",
+    "group": "Bitmaps",
+    "appearance": "dark",
+    "about": "Bottles of emerald tonic, crescent windows and a bubbling cauldron.",
+    "file": "themes/t3-potion-shop.json",
+    "preview": "screenshots/t3-potion-shop/preview.webp"
+  },
+  {
+    "id": "t3-pocket-park",
+    "name": "T3 Themes · Pocket Park",
+    "group": "Diorama",
+    "appearance": "light",
+    "about": "Tiny trees shade a tiled path, a wooden bench and a square lily pond.",
+    "file": "themes/t3-pocket-park.json",
+    "preview": "screenshots/t3-pocket-park/preview.webp"
+  },
+  {
+    "id": "t3-listening-room",
+    "name": "T3 Themes · Listening Room",
+    "group": "Diorama",
+    "appearance": "dark",
+    "about": "An open-sided listening room with a lit floor lamp, a rust armchair and a turntable.",
+    "file": "themes/t3-listening-room.json",
+    "preview": "screenshots/t3-listening-room/preview.webp"
+  },
+  {
+    "id": "t3-solar-works",
+    "name": "T3 Themes · Solar Works",
+    "group": "Diorama",
+    "appearance": "light",
+    "about": "A white turbine turns above rows of blue photovoltaic panels.",
+    "file": "themes/t3-solar-works.json",
+    "preview": "screenshots/t3-solar-works/preview.webp"
+  },
+  {
+    "id": "t3-lagoon-house",
+    "name": "T3 Themes · Lagoon House",
+    "group": "Diorama",
+    "appearance": "light",
+    "about": "A sunlit modern villa, a striped umbrella and a drifting pool float.",
+    "file": "themes/t3-lagoon-house.json",
+    "preview": "screenshots/t3-lagoon-house/preview.webp"
+  },
+  {
+    "id": "t3-data-vault",
+    "name": "T3 Themes · Data Vault",
+    "group": "Diorama",
+    "appearance": "dark",
+    "about": "An island of indigo server racks and a floating processor core.",
+    "file": "themes/t3-data-vault.json",
+    "preview": "screenshots/t3-data-vault/preview.webp"
+  },
+  {
+    "id": "t3-ice-quarry",
+    "name": "T3 Themes · Ice Quarry",
+    "group": "Diorama",
+    "appearance": "dark",
+    "about": "Faceted crystals and turquoise meltwater on stepped permafrost.",
+    "file": "themes/t3-ice-quarry.json",
+    "preview": "screenshots/t3-ice-quarry/preview.webp"
+  },
+  {
+    "id": "t3-kingfisher",
+    "name": "T3 Themes · Kingfisher",
+    "group": "Fieldwork",
+    "appearance": "dark",
+    "about": "An ink-blue kingfisher watches the water from a low branch above the reeds.",
+    "file": "themes/t3-kingfisher.json",
+    "preview": "screenshots/t3-kingfisher/preview.webp"
+  },
+  {
+    "id": "t3-monarch",
+    "name": "T3 Themes · Monarch",
+    "group": "Fieldwork",
+    "appearance": "light",
+    "about": "A monarch traced in tangerine and charcoal over a bank of daisies.",
+    "file": "themes/t3-monarch.json",
+    "preview": "screenshots/t3-monarch/preview.webp"
+  },
+  {
+    "id": "t3-tree-frog",
+    "name": "T3 Themes · Tree Frog",
+    "group": "Fieldwork",
+    "appearance": "dark",
+    "about": "A red-eyed tree frog grips a rain-dappled leaf with its bright orange toes.",
+    "file": "themes/t3-tree-frog.json",
+    "preview": "screenshots/t3-tree-frog/preview.webp"
+  },
+  {
+    "id": "t3-sea-otter",
+    "name": "T3 Themes · Sea Otter",
+    "group": "Fieldwork",
+    "appearance": "dark",
+    "about": "A floating otter cradles a shell in a circle of sea foam.",
+    "file": "themes/t3-sea-otter.json",
+    "preview": "screenshots/t3-sea-otter/preview.webp"
+  },
+  {
+    "id": "t3-bumblebee",
+    "name": "T3 Themes · Bumblebee",
+    "group": "Fieldwork",
+    "appearance": "light",
+    "about": "A pollen-laden bee visits pink coneflowers under a honey-coloured sun.",
+    "file": "themes/t3-bumblebee.json",
+    "preview": "screenshots/t3-bumblebee/preview.webp"
+  },
+  {
+    "id": "t3-red-panda",
+    "name": "T3 Themes · Red Panda",
+    "group": "Fieldwork",
+    "appearance": "light",
+    "about": "A red panda curls its striped tail over a branch among falling leaves.",
+    "file": "themes/t3-red-panda.json",
+    "preview": "screenshots/t3-red-panda/preview.webp"
+  },
+  {
+    "id": "t3-sea-marble",
+    "name": "T3 Themes · Sea Marble",
+    "group": "Glass",
+    "appearance": "dark",
+    "about": "Polished blue marbles with clear curling ribbons and a pool of turquoise light.",
+    "file": "themes/t3-sea-marble.json",
+    "preview": "screenshots/t3-sea-marble/preview.webp"
+  },
+  {
+    "id": "t3-opal",
+    "name": "T3 Themes · Opal",
+    "group": "Glass",
+    "appearance": "light",
+    "about": "Iridescent cabochons suspended in a wash of lilac, apricot and mint.",
+    "file": "themes/t3-opal.json",
+    "preview": "screenshots/t3-opal/preview.webp"
+  },
+  {
+    "id": "t3-prism-stack",
+    "name": "T3 Themes · Prism Stack",
+    "group": "Glass",
+    "appearance": "dark",
+    "about": "Suspended optical plates split a narrow beam into cyan, violet and rose.",
+    "file": "themes/t3-prism-stack.json",
+    "preview": "screenshots/t3-prism-stack/preview.webp"
+  },
+  {
+    "id": "t3-helix",
+    "name": "T3 Themes · Helix",
+    "group": "Glass",
+    "appearance": "light",
+    "about": "Two sculpted ribbons of pink and blue glass twist across the corners.",
+    "file": "themes/t3-helix.json",
+    "preview": "screenshots/t3-helix/preview.webp"
+  },
+  {
+    "id": "t3-newton-rings",
+    "name": "T3 Themes · Newton Rings",
+    "group": "Glass",
+    "appearance": "dark",
+    "about": "Thin films of colour shimmer on brass-rimmed lenses.",
+    "file": "themes/t3-newton-rings.json",
+    "preview": "screenshots/t3-newton-rings/preview.webp"
+  },
+  {
+    "id": "t3-murano",
+    "name": "T3 Themes · Murano",
+    "group": "Glass",
+    "appearance": "light",
+    "about": "A still life of hand-blown glass in amber, garnet and lagoon green.",
+    "file": "themes/t3-murano.json",
+    "preview": "screenshots/t3-murano/preview.webp"
+  },
+  {
+    "id": "t3-sleeping-giant",
+    "name": "T3 Themes · Sleeping Giant",
+    "group": "Papercraft",
+    "appearance": "light",
+    "about": "A snowcap slips over a sleeping mountain, with a folded forest below.",
+    "file": "themes/t3-sleeping-giant.json",
+    "preview": "screenshots/t3-sleeping-giant/preview.webp"
+  },
+  {
+    "id": "t3-bramble-den",
+    "name": "T3 Themes · Bramble Den",
+    "group": "Papercraft",
+    "appearance": "dark",
+    "about": "A napping fox curls around a white-tipped tail in a little woodland theatre.",
+    "file": "themes/t3-bramble-den.json",
+    "preview": "screenshots/t3-bramble-den/preview.webp"
+  },
+  {
+    "id": "t3-star-sailor",
+    "name": "T3 Themes · Star Sailor",
+    "group": "Papercraft",
+    "appearance": "dark",
+    "about": "Folded coral boats bob over lilac waves, guided by a paper moon.",
+    "file": "themes/t3-star-sailor.json",
+    "preview": "screenshots/t3-star-sailor/preview.webp"
+  },
+  {
+    "id": "t3-snow-globe",
+    "name": "T3 Themes · Snow Globe",
+    "group": "Papercraft",
+    "appearance": "light",
+    "about": "Flakes float above a tiny red cottage in a wooden snow globe.",
+    "file": "themes/t3-snow-globe.json",
+    "preview": "screenshots/t3-snow-globe/preview.webp"
+  },
+  {
+    "id": "t3-lunar-theatre",
+    "name": "T3 Themes · Lunar Theatre",
+    "group": "Papercraft",
+    "appearance": "dark",
+    "about": "A crescent moon and gilt stars take a bow between berry-coloured curtains.",
+    "file": "themes/t3-lunar-theatre.json",
+    "preview": "screenshots/t3-lunar-theatre/preview.webp"
+  },
+  {
+    "id": "t3-dinosaur-club",
+    "name": "T3 Themes · Dinosaur Club",
+    "group": "Papercraft",
+    "appearance": "light",
+    "about": "A long-necked green dinosaur, spotted eggs and a jungle of cut leaves.",
+    "file": "themes/t3-dinosaur-club.json",
+    "preview": "screenshots/t3-dinosaur-club/preview.webp"
+  },
+  {
+    "id": "t3-sun-press",
+    "name": "T3 Themes · Sun Press",
+    "group": "Screenprint",
+    "appearance": "light",
+    "about": "A striped tangerine sun and a single sail on a turquoise sea.",
+    "file": "themes/t3-sun-press.json",
+    "preview": "screenshots/t3-sun-press/preview.webp"
+  },
+  {
+    "id": "t3-overprint",
+    "name": "T3 Themes · Overprint",
+    "group": "Screenprint",
+    "appearance": "light",
+    "about": "Offset inks, registration marks and halftone dots in process colours.",
+    "file": "themes/t3-overprint.json",
+    "preview": "screenshots/t3-overprint/preview.webp"
+  },
+  {
+    "id": "t3-matchbook",
+    "name": "T3 Themes · Matchbook",
+    "group": "Screenprint",
+    "appearance": "dark",
+    "about": "A black cat in a bow tie guards a book of matches on a teal counter.",
+    "file": "themes/t3-matchbook.json",
+    "preview": "screenshots/t3-matchbook/preview.webp"
+  },
+  {
+    "id": "t3-counterpoint",
+    "name": "T3 Themes · Counterpoint",
+    "group": "Screenprint",
+    "appearance": "dark",
+    "about": "An upright bass and a spinning label on a violet and persimmon jazz poster.",
+    "file": "themes/t3-counterpoint.json",
+    "preview": "screenshots/t3-counterpoint/preview.webp"
+  },
+  {
+    "id": "t3-air-mail",
+    "name": "T3 Themes · Air Mail",
+    "group": "Screenprint",
+    "appearance": "light",
+    "about": "A swallow stamp, a wavy postmark and a red paper plane between striped edges.",
+    "file": "themes/t3-air-mail.json",
+    "preview": "screenshots/t3-air-mail/preview.webp"
+  },
+  {
+    "id": "t3-grand-prix",
+    "name": "T3 Themes · Grand Prix",
+    "group": "Screenprint",
+    "appearance": "dark",
+    "about": "A scarlet open-wheel racer, a chequered flag and a sweep of teal.",
+    "file": "themes/t3-grand-prix.json",
+    "preview": "screenshots/t3-grand-prix/preview.webp"
   }
 ]

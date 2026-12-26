@@ -12,11 +12,15 @@ const catalog = json("../../themes.json"),
   parts = json("../../studio/parts.json");
 const ids = (a) => new Set(a.map((e) => e.id));
 equal(ids(catalog), ids(parts.palettes));
+// The film ends with the original 500-theme release. Later collections are
+// appended after Quiet. Check the on-screen figures against the filmed set.
+const recorded = catalog.slice(0, catalog.findIndex((t) => t.id === "t3-quiet-high-contrast") + 1);
+const recordedIds = ids(recorded);
 equal(
   [
-    catalog.length,
-    ids(catalog).size,
-    parts.backdrops.length,
+    recorded.length,
+    recordedIds.size,
+    parts.backdrops.filter((part) => recordedIds.has(part.id)).length,
     ids(EFFECTS).size,
     Object.keys(EFFECT_SLOTS).length,
   ],
@@ -24,12 +28,12 @@ equal(
 );
 const total = Object.keys(EFFECT_SLOTS).reduce(
   (n, k) => n * BigInt(EFFECTS.filter((e) => e.slot === k).length + 1),
-  BigInt(catalog.length),
+  BigInt(recorded.length),
 );
 equal(total, 5437830680260653674993500n);
 console.log(
-  catalog.length,
-  "themes,",
+  recorded.length,
+  "themes in the film,",
   EFFECTS.length,
   "presets,",
   total.toLocaleString("en-US"),

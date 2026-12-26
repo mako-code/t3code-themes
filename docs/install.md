@@ -34,6 +34,8 @@ From a clone the same script also lists, updates and removes:
 
 ```sh
 ./install.sh --list             # every theme by family; the ones you have are marked
+./install.sh --group diorama    # all six isometric scenes
+./install.sh dispatch save-point kingfisher
 ./install.sh --update           # fetch the latest copy of the themes you have
 ./install.sh --remove hanami    # remove one   (--remove-all: every theme from here)
 ```
@@ -42,8 +44,8 @@ It needs `curl` and touches only its own theme files.
 
 ## In the app (any system)
 
-1. Download the files you want from [`themes/`](../themes) (open a file, then **Download raw file**).
-2. In T3 Code open **Settings → Appearance → Add theme → Choose files** and select them.
+1. Extract the [60 new themes](https://mako-code.github.io/t3code-themes/downloads/560/New-Themes.zip) or the [full collection](https://mako-code.github.io/t3code-themes/downloads/560/T3-Themes.zip) outside your themes folder. You can also choose individual files in [`themes/`](../themes) using **Download raw file**.
+2. In T3 Code open **Settings → Appearance → Add theme → Choose files** and select the JSON files you want.
 3. Check the filename and click **Add theme** to apply it.
 
 ## Make a custom theme

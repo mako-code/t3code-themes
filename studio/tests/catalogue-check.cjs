@@ -1,5 +1,6 @@
 const assert = require('node:assert/strict')
 const { chromium, webkit } = require('playwright-core')
+const catalogue = require('../../themes.json')
 const base = process.env.STUDIO_URL + 'index.html'
 
 async function verify(b, width, height) {
@@ -50,6 +51,32 @@ async function verify(b, width, height) {
     await p.goto(base)
     await p.locator('.galleryCard').first().waitFor()
     const count = await p.locator('.sectionTitle>span').innerText()
+    assert.equal(Number(count), catalogue.length)
+    const { latest, code } = await import('../src/families.mjs')
+    const filter = (name) => act(p.getByRole('group', { name: 'Collection' }).locator('button').filter({ hasText: name }))
+    const search = p.getByRole('group', { name: 'Search themes' }).locator('input')
+    const families = () => p.locator('.galleryCard .cardFamily').allTextContents()
+    const expectCount = n => p.locator('.sectionTitle>span').filter({ hasText: new RegExp('^' + n + '$') }).waitFor()
+    await filter('New')
+    await expectCount(catalogue.filter(t => latest.has(t.group)).length)
+    assert.deepEqual(new Set((await families()).slice(0, latest.size)), latest)
+    await search.fill('pixel art')
+    await expectCount(catalogue.filter(t => t.group === 'Bitmaps').length)
+    assert.deepEqual([...new Set(await families())], ['Bitmaps'])
+    await search.fill('3D')
+    await p.locator('.cardFamily').filter({ hasText: 'Diorama' }).first().waitFor()
+    assert.deepEqual(new Set(await families()), new Set(['Glass', 'Diorama']))
+    await search.fill('')
+    await filter('Code')
+    await expectCount(catalogue.filter(t => code.has(t.group)).length)
+    await search.fill('Office')
+    await p.locator('.cardFamily').filter({ hasText: 'Office' }).first().waitFor()
+    await filter('Art')
+    await search.fill('isometric')
+    await p.locator('.cardFamily').filter({ hasText: 'Diorama' }).first().waitFor()
+    await search.fill('')
+    await filter('All')
+    await expectCount(catalogue.length)
     await p.evaluate(async () => {
       let n = 0
       while (document.querySelector('.load') && n++ < 30) {
@@ -84,6 +111,25 @@ async function verify(b, width, height) {
     await act('Art')
     const art = await inspect('[data-scene]', '[data-scene] > span')
     assert.equal(art, Number(await p.locator('.panelTitle small').innerText()))
+    const findArt = p.getByRole('group', { name: 'Find a backdrop' }).locator('input')
+    await findArt.fill('3D')
+    const models = catalogue.filter(t => ['Diorama', 'Glass'].includes(t.group))
+    await p.locator('[data-scene=t3-torii]').waitFor({ state: 'detached' })
+    assert.deepEqual(await p.locator('[data-scene]').evaluateAll(els => els.map(el => el.dataset.scene)),
+      models.map(t => t.id))
+    // At the old, much wider ratio, object-fit:cover cut off the park and
+    // other subjects drawn near the sides of each preview.
+    const tile = p.locator('[data-scene=t3-pocket-park] img')
+    await tile.scrollIntoViewIfNeeded()
+    const crop = await tile.evaluate(async img => {
+      await img.decode()
+      const { width, height } = img.getBoundingClientRect()
+      const scale = width * img.naturalHeight / (height * img.naturalWidth)
+      return 1 - Math.min(scale, 1 / scale)
+    })
+    assert.ok(crop < .02, 'Backdrop preview crops ' + Math.round(crop * 100) + '%')
+    await findArt.fill('')
+    await p.locator('[data-scene=t3-torii]').waitFor({ state: 'attached' })
     await act(p.locator('[data-scene]').last())
     const lastScene = await p.locator('[data-scene]').last().getAttribute('data-scene')
     await act('Next backdrop')
