@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join, extname } from 'node:path';
+import { checks } from './collection/contrast.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const CSS_LIMIT = 100_000;              // T3 Code ignores a theme's CSS beyond this
@@ -24,7 +25,8 @@ for (const file of ['studio/index.html', 'studio/assets/studio.js', 'studio/cust
 
 // ---- the themes -----------------------------------------------------------------------------------------------------
 const files = readdirSync(join(ROOT, 'themes')).filter((f) => f.endsWith('.json')).sort();
-let roles = null, largest = 0;
+const themes = new Map();
+let roles = null, largest = 0, pairs = 0, vectors = 0;
 for (const f of files) {
   const where = `themes/${f}`, text = read(where), size = Buffer.byteLength(text);
   largest = Math.max(largest, size);
@@ -37,13 +39,40 @@ for (const f of files) {
   if (typeof t.name !== 'string' || !t.name.startsWith('T3 Themes · ')) fail(where, `the name must begin "T3 Themes · " (it is "${t.name}")`);
   const other = t.appearance === 'dark' ? 'light' : 'dark';
   if (!t.variants?.[other]) fail(where, `no ${other} side`);
+  themes.set(f.slice(0, -5), t);
+  if (t.canvas !== t.colors?.canvas || t.accent !== t.colors?.accent) fail(where, 'canvas or accent disagrees with preferred appearance');
   for (const [side, colours] of [[t.appearance, t.colors || {}], [other, t.variants?.[other] || {}]]) {
     const keys = Object.keys(colours).sort().join(',');
     roles ??= keys;
     if (keys !== roles) fail(where, `the ${side} side does not have the same colour roles as the other themes`);
     for (const [k, v] of Object.entries(colours)) if (!COLOUR.test(v)) fail(where, `${side} ${k} is not a colour: ${v}`);
+    try {
+      for (const { ink, surface, score, target } of checks(colours)) {
+        pairs++;
+        if (!(score >= target)) fail(where, `${side} ${ink} on ${surface} scores ${score.toFixed(3)}, needs ${target}`);
+      }
+    } catch (e) { fail(where, `cannot measure ${side} contrast: ${e.message}`); }
   }
   const css = String(t.css || '');
+  // An unresolved custom property drops the whole declaration, including
+  // every other layer of a background. Host variables have their own scope.
+  const tokens = new Set([...css.matchAll(/(--(?:sx|ts)-[\w-]+)\s*:/g)].map(m => m[1]));
+  for (const [, token] of css.matchAll(/var\(\s*(--(?:sx|ts)-[\w-]+)\s*\)/g)) {
+    if (!tokens.has(token)) fail(where, `undefined theme variable ${token}`);
+  }
+  // An ID must be unique within its SVG, even when two layers draw the same
+  // object. A duplicate lets the browser silently pick the first gradient.
+  for (const [, uri] of css.matchAll(/url\("data:image\/svg\+xml,([^"]+)"\)/g)) {
+    let svg;
+    try { svg = decodeURIComponent(uri); } catch { fail(where, 'invalid SVG encoding'); continue; }
+    vectors++;
+    const ids = [...svg.matchAll(/\bid=["']([^"']+)["']/g)].map(m => m[1]);
+    const defined = new Set(ids);
+    if (defined.size !== ids.length) fail(where, 'duplicate SVG ID');
+    for (const [, id] of svg.matchAll(/(?:href=["']|url\()#([\w.-]+)/g)) {
+      if (!defined.has(id)) fail(where, `missing SVG reference #${id}`);
+    }
+  }
   if (css.length > CSS_LIMIT) fail(where, `the CSS is ${css.length} characters: T3 Code reads ${CSS_LIMIT}`);
   if (/@import|<script|javascript:|expression\(/i.test(css)) fail(where, 'the CSS holds something a theme must not');
   // a theme may only point at pictures it carries itself (data:) or at parts of them (#id): nothing from a network
@@ -59,13 +88,36 @@ if (index.map((t) => t.id).sort().join() !== ids.join()) fail('themes.json', 'do
 for (const t of index) {
   for (const k of ['id', 'name', 'group', 'appearance', 'about', 'file', 'preview']) if (!t[k]) fail('themes.json', `${t.id} has no ${k}`);
   if (!existsSync(join(ROOT, t.file))) fail('themes.json', `${t.id}: ${t.file} is missing`);
+  const source = themes.get(t.id);
+  if (t.file !== `themes/${t.id}.json` || t.preview !== `screenshots/${t.id}/preview.webp` ||
+      t.name !== source?.name || t.appearance !== source?.appearance) fail('themes.json', `${t.id} has mismatched metadata`);
+  // A hover colour alone left both Candor previews looking identical.
+  const standard = t.id.replace(/-high-contrast$/, '');
+  const base = standard !== t.id && themes.get(standard);
+  if (base && source) for (const mode of ['dark', 'light']) {
+    const palette = theme => theme.appearance === mode ? theme.colors : theme.variants?.[mode];
+    const visible = ['textMuted', 'mutedForeground', 'secondaryLabel', 'sidebarMutedForeground',
+      'placeholder', 'border', 'sidebarBorder', 'toolbarBorder'];
+    if (!visible.some(k => palette(base)?.[k] !== palette(source)?.[k])) {
+      fail(t.id, `${mode} high contrast needs distinct text or dividers`);
+    }
+  }
   for (const shot of ['preview', 'dark', 'light', 'new-thread']) if (!existsSync(join(ROOT, 'screenshots', t.id, `${shot}.webp`))) fail('screenshots', `${t.id}/${shot}.webp is missing`);
 }
-const tsv = read('themes.tsv').trimEnd().split('\n').map((l) => l.split('\t'));
-if (tsv.length !== index.length || tsv.some((r, i) => r.length !== 5 || r[0] !== index[i].id || r[1] !== index[i].group)) fail('themes.tsv', 'does not match themes.json');
+const tsv = index.map(t => [t.id, t.group, t.appearance, t.name, t.about].join('\t')).join('\n') + '\n';
+if (read('themes.tsv') !== tsv) fail('themes.tsv', 'does not match themes.json');
 
 // Each theme supplies one palette and belongs to one set of each of the other parts.
 const kit = JSON.parse(read('studio/parts.json'));
+for (const p of kit.palettes) {
+  const t = themes.get(p.id);
+  if (!t) continue;
+  for (const mode of ['dark', 'light']) {
+    const c = mode === t.appearance ? t.colors : t.variants?.[mode];
+    if (!c || p[mode]?.length !== 5 || p[mode][0] !== c.canvas || p[mode][1] !== c.surfaceRaised ||
+        p[mode][2] !== c.accent || p[mode][4] !== c.text) fail('studio/parts.json', `${p.id} has stale ${mode} swatches`);
+  }
+}
 for (const part of ['palettes', 'backdrops', 'feels', 'shapes']) {
   const members = kit[part].flatMap((p) => part === 'palettes' ? [p.id] : p.all);
   if (members.sort().join() !== ids.join()) fail('studio/parts.json', `${part} must cover every theme exactly once`);
@@ -91,6 +143,11 @@ for (const shot of ['preview', 'dark', 'light']) {
   const pictured = new Set(links.filter((m) => m[2] === shot).map((m) => m[1]));
   if ([...pictured].sort().join() !== ids.join()) fail('GALLERY.md', `the ${shot} pictures do not match themes.json`);
 }
+const plain = new Set(kit.backdrops.find((p) => p.id === 't3-plain').all);
+const drafts = new Set(links.filter((m) => m[2] === 'new-thread').map((m) => m[1]));
+for (const id of ids) {
+  if (!plain.has(id) && !drafts.has(id)) fail('GALLERY.md', `missing new thread view for ${id}`);
+}
 
 // ---- nothing private: no paths of anyone's machine in any text file -----------------------------------------------------
 const TEXT = new Set(['.md', '.json', '.tsv', '.sh', '.mjs', '.js', '.jsx', '.cjs', '.css', '.html', '.yml', '.yaml', '.txt', '']);
@@ -101,5 +158,5 @@ for (const f of walk('.')) {
   if (m && !/^(\/Users\/you|\/home\/you\/)$/.test(m[0])) fail(f, `holds a path of somebody's machine: ${m[0]}`);
 }
 
-console.log(bad ? `\n${bad} problem(s)` : `${files.length} themes, the lists, ${index.length * 4} pictures, the install script: all sound (largest theme file ${(largest / 1024).toFixed(0)} KB of ${(FILE_LIMIT / 1024).toFixed(0)} KB)`);
+console.log(bad ? `\n${bad} problem(s)` : `${files.length} themes, ${pairs} contrast pairs, ${vectors} embedded SVGs, the lists, ${index.length * 4} pictures, the install script: all sound (largest theme file ${(largest / 1024).toFixed(0)} KB of ${(FILE_LIMIT / 1024).toFixed(0)} KB)`);
 process.exit(bad ? 1 : 0);

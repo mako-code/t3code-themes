@@ -23,6 +23,17 @@ async function check(browser, width, height) {
   const mode = width === 390 || width === 1024 ? 'Light' : 'Dark'
   const tag = browser.browserType().name() + ' ' + width
   p.setDefaultTimeout(5800)
+  // The viewport handler runs on the next animation frame. A ResizeObserver
+  // then scrolls the first match into view. Wait for that layout to finish.
+  const keyboard = async (height) => {
+    await p.evaluate(async (height) => {
+      if (height) Object.defineProperty(visualViewport, 'height', { value: height, configurable: true })
+      else delete visualViewport.height
+      visualViewport.dispatchEvent(new Event('resize'))
+      await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+    }, height)
+    assert.equal(await p.evaluate(() => document.documentElement.classList.contains('typing')), !!height)
+  }
   async function change(target, code) {
     await act(target)
     await role('textbox', 'Hex color').fill(code)
@@ -77,14 +88,7 @@ async function check(browser, width, height) {
     assert.equal(await border.innerText(), '#FFFBFE11')
     if (phone) {
       await filter.focus()
-      await p.evaluate(
-        (height) => {
-          Object.defineProperty(visualViewport, 'height', { value: height, configurable: true })
-          visualViewport.dispatchEvent(new Event('resize'))
-        },
-        width === 320 ? 293 : width === 844 ? 210 : height - 340,
-      )
-      await p.waitForTimeout(140)
+      await keyboard(width === 320 ? 293 : width === 844 ? 210 : height - 340)
       assert.ok(await reachable(), 'Keyboard hid the matching role')
       await filter.press('Enter')
       await p.waitForFunction(() => document.activeElement?.classList.contains('spk-trigger'))
@@ -93,11 +97,7 @@ async function check(browser, width, height) {
         'false',
         'Enter should focus the first match without opening it',
       )
-      await p.evaluate(() => {
-        delete visualViewport.height
-        visualViewport.dispatchEvent(new Event('resize'))
-      })
-      await p.waitForTimeout(140)
+      await keyboard(null)
     }
     await change(border, '#01234580')
     const data = await download()

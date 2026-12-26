@@ -1,0 +1,380 @@
+T3 Theme Studio • Verification • 26 December 2026
+Node v24.24.0  •  Playwright 1.66.0  •  Chromium 160.0.8195.19, WebKit 27.2
+
+The interface under test was the preview in T3 Theme Studio. Results describe
+the tested content, sizes and animation states. They cannot cover every
+conversation, custom theme mix, or version of the installed T3 Code app.
+
+Desktop and phone before and after
+
+Commit 47eaac8 supplied the original files. The same Studio layout and system
+fonts were used in both passes. Each row below counts text samples.
+Desktop  Original  127,000 samples  806 below 4.5  3.146 minimum
+Desktop  Updated   127,000 samples    0 below 4.5  4.608 minimum
+Phone    Original   67,000 samples  713 below 4.5  3.201 minimum
+Phone    Updated    67,000 samples    0 below 4.5  4.636 minimum
+
+Expanded checks by test name
+
+The names match the audit runner in studio/tests/audit-themes.mjs.
+Each test covers 560 themes in both dark and light appearances.
+
+desktop           5,600 views  217,280 samples  4.591 minimum
+phone             5,600 views  132,160 samples  4.591 minimum
+small             5,600 views  108,928 samples  4.591 minimum
+webkit-desktop    5,600 views  217,280 samples  4.591 minimum
+webkit-phone      5,600 views  132,160 samples  4.591 minimum
+compact           1,120 views    8,960 samples  4.707 minimum
+typing            2,240 views   46,104 samples  4.707 minimum
+wrap              1,120 views   38,048 samples  4.707 minimum
+wrap-small        1,120 views   24,468 samples  4.701 minimum
+webkit-wrap-small 1,120 views   24,468 samples  4.695 minimum
+fields            2,240 views   79,520 samples  4.591 minimum
+fields-small      1,120 views   20,160 samples  4.591 minimum
+
+38,080 views, 1,049,536 samples, minimum 4.591 to 1.
+All measured labels met 4.5 to 1. No layout issues were flagged in these views.
+
+I also ran the new audit command on all 60 additions and 20 originals.
+The repeat passed 5,440 views and 149,928 samples, minimum 4.694.
+The repeat is separate from the totals above.
+
+Build and export checks
+
+60 designs across 10 families, 0 files changed
+560 themes, 81760 contrast pairs, 4861 embedded SVGs, the lists, 2240 pictures, the install script: all sound (largest theme file 72 KB of 602 KB)
+Studio cache key 19c0b6a8d9d0
+560 themes in both modes with exact and custom JSON round trips, 242 backdrops, 302 effects passed
+68320 role values in both appearances, including RGB in 164 themes passed
+1672 backdrop layers at full, half and zero strength, 271 composer inlays passed
+Installer checks passed.
+560 themes × 17 settings, and 560 built from parts: all sound (largest brightness drift 1.97%)
+5820 positions checked, maximum deviation 0.71 CSS pixels
+
+A clean rebuild matched 560 theme files and all three catalogue files.
+Every family was installed in a temporary directory. Personal files were preserved.
+The 32-theme limit, earlier filenames, updates and removal were also tested.
+
+Desktop Chromium • chromium 60 JSON exports, 60 byte matches, 2604970 total bytes
+Phone layout WebKit • webkit 60 JSON exports, 60 byte matches, 2604970 total bytes
+The revised Candor High Contrast also matched in four separate exports.
+Its selected project label “web” improved from 4.465 to 7.090 in the light view.
+
+Offline viewer
+
+I opened all 560 records at 320 px in both Chromium and WebKit. Each pass
+included all 500 version switches, 1,510 swatch pairs and 540 label close-ups.
+The high-resolution captures and compressed images matched pixel for pixel.
+I also checked all 60 picture links, nine comparisons, filters and exports
+with network access turned off.
+
+Artwork and motion
+
+All 2,724 WebPs decoded correctly. Each of the 560 split previews is unique.
+Each high-contrast variant now differs in its secondary text or lines in both modes.
+375x667 484 backdrops checked
+430x932 484 backdrops checked
+390x760 484 backdrops checked
+768x1024 484 backdrops checked
+1200x750 484 backdrops checked
+0 text placement checks failed
+Pacific Line • minimum gap between composer and train 10.65 px in 62 layouts.
+
+Studio suites
+
+Each suite passed. These are the latest results from separate runs.
+The following suites needed a rerun during the audit.
+check, extras, overlays, preview-check, projects-check, roles-check
+I retested slow browser interactions and fixed a virtual keyboard timing check.
+A delayed thumbnail paint also led to a pixel check before saving the gallery image.
+
+Detailed output from all 21 suites
+
+[ validate ]
+560 themes in both modes with exact and custom JSON round trips, 242 backdrops, 302 effects passed
+68320 role values in both appearances, including RGB in 164 themes passed
+1672 backdrop layers at full, half and zero strength, 271 composer inlays passed
+
+[ check ]
+chromium 1440 900 passed
+chromium 390 844 passed
+chromium 320 568 passed
+chromium 844 390 passed
+chromium 1024 768 passed
+chromium 768 1024 passed
+chromium 1280 720 passed
+chromium 448 874 passed
+webkit 390 844 passed
+webkit 1440 900 passed
+webkit 844 390 passed
+webkit 320 568 passed
+webkit 768 1024 passed
+webkit 1024 768 passed
+webkit 448 874 passed
+webkit 1280 720 passed
+
+[ extras ]
+chromium 390 passed
+chromium 1440 passed
+webkit 390 passed
+webkit 1440 passed
+
+[ overlays ]
+chromium 568 320 passed
+chromium 320 568 passed
+chromium 390 844 passed
+chromium 852 393 passed
+chromium 1440 900 passed
+chromium 844 390 passed
+webkit 320 568 passed
+webkit 568 320 passed
+webkit 390 844 passed
+webkit 852 393 passed
+webkit 844 390 passed
+webkit 1440 900 passed
+
+[ keyboard ]
+chromium 320 visible results height 131
+chromium 390 visible results height 176
+chromium 568 visible results height 94
+chromium 844 visible results height 149
+chromium 852 visible results height 152
+webkit 320 visible results height 131
+webkit 390 visible results height 176
+webkit 568 visible results height 94
+webkit 844 visible results height 149
+webkit 852 visible results height 152
+
+[ gestures ]
+chromium reduce passed
+chromium no-preference passed
+webkit reduce passed
+webkit no-preference passed
+
+[ motion ]
+chromium 568 passed
+chromium 320 passed
+chromium 390 passed
+chromium 844 passed
+chromium 851 passed
+chromium 1024 passed
+chromium 1440 passed
+webkit 568 passed
+webkit 320 passed
+webkit 390 passed
+webkit 844 passed
+webkit 851 passed
+webkit 1024 passed
+webkit 1440 passed
+
+[ preview-check ]
+chromium 320 passed
+chromium 390 passed
+chromium 568 passed
+chromium 1440 passed
+webkit 320 passed
+webkit 390 passed
+webkit 568 passed
+webkit 1440 passed
+
+[ popup-check ]
+chromium 1440 900 fonts passed
+chromium 568 320 fonts passed
+chromium 448 874 fonts passed
+chromium 320 568 fonts passed
+chromium 844 390 fonts passed
+chromium 1440 900 colours passed
+chromium 568 320 colours passed
+chromium 448 874 colours passed
+chromium 320 568 colours passed
+chromium 844 390 colours passed
+chromium 1440 900 lists passed
+chromium 568 320 lists passed
+chromium 448 874 lists passed
+chromium 320 568 lists passed
+chromium 844 390 lists passed
+chromium 1440 900 dialogs passed
+chromium 448 874 dialogs passed
+chromium 568 320 dialogs passed
+chromium 320 568 dialogs passed
+chromium 844 390 dialogs passed
+chromium 1440 900 menus passed
+chromium 448 874 menus passed
+chromium 568 320 menus passed
+chromium 320 568 menus passed
+chromium 844 390 menus passed
+webkit 568 320 fonts passed
+webkit 448 874 fonts passed
+webkit 1440 900 fonts passed
+webkit 320 568 fonts passed
+webkit 844 390 fonts passed
+webkit 568 320 colours passed
+webkit 448 874 colours passed
+webkit 1440 900 colours passed
+webkit 320 568 colours passed
+webkit 844 390 colours passed
+webkit 568 320 lists passed
+webkit 448 874 lists passed
+webkit 1440 900 lists passed
+webkit 320 568 lists passed
+webkit 844 390 lists passed
+webkit 568 320 dialogs passed
+webkit 448 874 dialogs passed
+webkit 1440 900 dialogs passed
+webkit 320 568 dialogs passed
+webkit 844 390 dialogs passed
+webkit 568 320 menus passed
+webkit 448 874 menus passed
+webkit 1440 900 menus passed
+webkit 320 568 menus passed
+webkit 844 390 menus passed
+
+[ popup-resize ]
+chromium 390 844 passed
+chromium 430 932 passed
+chromium 320 568 passed
+webkit 320 568 passed
+webkit 390 844 passed
+webkit 430 932 passed
+
+[ projects-check ]
+chromium 1440 navigation passed
+chromium 1440 sharing passed
+chromium 390 navigation passed
+chromium 390 sharing passed
+webkit 1440 navigation passed
+webkit 1440 sharing passed
+webkit 390 navigation passed
+webkit 390 sharing passed
+
+[ controls-check ]
+chromium desktop passed
+chromium phone passed
+webkit desktop passed
+webkit phone passed
+
+[ import-check ]
+chromium OK library and custom JSON, edits, reload, backups, rejected files
+webkit OK library and custom JSON, edits, reload, backups, rejected files
+
+[ migration-check ]
+chromium desktop previous-format project passed
+chromium phone previous-format project passed
+webkit desktop previous-format project passed
+webkit phone previous-format project passed
+
+[ loading-check ]
+chromium phone delayed and failed requests, old links and Daydream passed
+chromium desktop delayed and failed requests, old links and Daydream passed
+webkit phone delayed and failed requests, old links and Daydream passed
+webkit desktop delayed and failed requests, old links and Daydream passed
+
+[ workflow-check ]
+chromium 390 844 passed
+chromium 1440 900 passed
+chromium 320 568 passed
+chromium 844 390 passed
+chromium 956 440 passed
+chromium 768 1024 passed
+webkit 390 844 passed
+webkit 1440 900 passed
+webkit 320 568 passed
+webkit 844 390 passed
+webkit 956 440 passed
+webkit 768 1024 passed
+
+[ layout-check ]
+chromium-390x844 passed
+chromium-320x568 passed
+chromium-360x640 passed
+chromium-448x874 passed
+chromium-667x375 passed
+chromium-568x320 passed
+chromium-844x390 passed
+chromium-956x440 passed
+chromium-852x393 passed
+chromium-851x650 passed
+chromium-1024x768 passed
+chromium-768x1024 passed
+chromium-375x667 passed
+chromium-1280x720 passed
+chromium-1440x900 passed
+chromium-393x852-safe passed
+chromium-812x375-safe passed
+chromium-430x932-safe passed
+chromium-852x393-safe passed
+chromium-1024x1366-safe passed
+chromium-932x430-safe passed
+chromium-1280x480 passed
+chromium-1366x1024-safe passed
+chromium-600x960 passed
+chromium-667x320 passed
+chromium-768x540 passed
+chromium-1180x820 passed
+chromium-1280x800 passed
+chromium-1920x1080 passed
+webkit-360x640 passed
+webkit-320x568 passed
+webkit-390x844 passed
+webkit-568x320 passed
+webkit-448x874 passed
+webkit-667x375 passed
+webkit-852x393 passed
+webkit-844x390 passed
+webkit-956x440 passed
+webkit-851x650 passed
+webkit-1024x768 passed
+webkit-768x1024 passed
+webkit-375x667 passed
+webkit-1280x720 passed
+webkit-1440x900 passed
+webkit-812x375-safe passed
+webkit-430x932-safe passed
+webkit-393x852-safe passed
+webkit-852x393-safe passed
+webkit-932x430-safe passed
+webkit-1024x1366-safe passed
+webkit-1280x480 passed
+webkit-600x960 passed
+webkit-1366x1024-safe passed
+webkit-667x320 passed
+webkit-768x540 passed
+webkit-1180x820 passed
+webkit-1280x800 passed
+webkit-1920x1080 passed
+
+[ accessibility-check ]
+chromium-390-Light 23 screens, 0 rules with findings
+chromium-1440-Dark 23 screens, 0 rules with findings
+chromium-320-Dark 23 screens, 0 rules with findings
+chromium-1024-Light 23 screens, 0 rules with findings
+
+[ catalogue-check ]
+chromium 320 560 themes 242 backdrops 302 effects passed
+chromium 390 560 themes 242 backdrops 302 effects passed
+chromium 844 560 themes 242 backdrops 302 effects passed
+chromium 1440 560 themes 242 backdrops 302 effects passed
+webkit 320 560 themes 242 backdrops 302 effects passed
+webkit 390 560 themes 242 backdrops 302 effects passed
+webkit 844 560 themes 242 backdrops 302 effects passed
+webkit 1440 560 themes 242 backdrops 302 effects passed
+
+[ roles-check ]
+chromium 390 61 roles, RGB, opacity, reset, undo and export passed
+chromium 320 61 roles, RGB, opacity, reset, undo and export passed
+chromium 448 61 roles, RGB, opacity, reset, undo and export passed
+chromium 844 61 roles, RGB, opacity, reset, undo and export passed
+chromium 1024 61 roles, RGB, opacity, reset, undo and export passed
+chromium 1440 61 roles, RGB, opacity, reset, undo and export passed
+webkit 320 61 roles, RGB, opacity, reset, undo and export passed
+webkit 390 61 roles, RGB, opacity, reset, undo and export passed
+webkit 844 61 roles, RGB, opacity, reset, undo and export passed
+webkit 448 61 roles, RGB, opacity, reset, undo and export passed
+webkit 1024 61 roles, RGB, opacity, reset, undo and export passed
+webkit 1440 61 roles, RGB, opacity, reset, undo and export passed
+
+[ burst-check ]
+webkit 390 rapid edits, project switch and reload passed
+webkit 1440 rapid edits, project switch and reload passed
+chromium 390 rapid edits, project switch and reload passed
+chromium 1440 rapid edits, project switch and reload passed

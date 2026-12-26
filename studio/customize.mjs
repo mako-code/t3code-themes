@@ -262,7 +262,8 @@ function restrength(css, k) {
   const alpha = (s) => s.replace(/(rgb\(\d+ \d+ \d+ \/ )([\d.]+)\)/g, (m, a, v) => `${a}${num(Math.min(1, v * k))})`);
   const picture = (s) => {
     if (k === 0) return 'none';
-    const root = s.match(/%3Csvg[^%]*?%3E/);
+    // Responsive drawings can have encoded percentages (width='100%25') before the closing tag.
+    const root = s.match(/%3Csvg\b.*?%3E/);
     if (!root) return s;
     const has = root[0].match(/ opacity='([\d.]+)'/);
     if (k <= 1 || has) { const was = has ? +has[1] : 1, now = Math.min(1, was * k); return s.replace(root[0], has ? root[0].replace(has[0], now >= 1 ? '' : ` opacity='${num(now)}'`) : root[0].replace('%3Csvg', `%3Csvg opacity='${num(now)}'`)); }
@@ -693,7 +694,16 @@ const finishes=[
  ['Linen','background-image:repeating-linear-gradient(0deg,transparent 0 3px,var(--ts-wash) 3px 4px)'],
  ['Pressed','box-shadow:inset 0 2px 5px #0002,0 1px #fff1'],
 ];
-for(const slot of ['code','print','glass'])for(const [label,body] of finishes)addEffect(slot,label,body,'','paper texture style');
+// Scrolling code can touch the edge of its box. Keep the two vertical
+// strokes outside the scrollport, even when only half a letter is visible.
+const codeFinishes = {
+  Squared: 'border-radius:0;box-shadow:0 0 0 1px var(--ts-tint)',
+  Bookplate: 'outline:3px double var(--ts-tint);outline-offset:0;box-shadow:none',
+  Pressed: 'background-image:linear-gradient(#0002,transparent 6px);box-shadow:0 1px #fff1',
+};
+for(const slot of ['code','print','glass'])for(const [label,body] of finishes){
+  addEffect(slot,label,slot==='code' ? codeFinishes[label] ?? body : body,'','paper texture style');
+}
 for(const [label,read,heading,spacing] of [
  ['Proofreader','serif','serif',1.72],['Product','geometric','humanist',1.52],['Blueprint','mono','mono',1.57],
  ['Library','humanist','serif',1.68],['Field guide','serif','mono',1.62],['Slate','system','geometric',1.54],
@@ -730,21 +740,30 @@ export function effectCSS(pick, options={}) {
     const index=weatherPaths.findIndex(p=>p[1]===art);
     const inner=fog?series(21,i=>fxGroup(14+Math.round(292*fxRand(11*i)),12+Math.round(103*fxRand(i+5)),fxPath(art,i%3?a:b),`scale(${(0.36+fxRand(i+8)*.58).toFixed(2)})`)):panorama(art,a,b,sceneRecipes.findIndex(r=>r[1]===art));
     const image=fxImage(inner,undefined,alpha(sample ? .95 : inlay ? .26 : (fog ? .44 : .43) * (options.backdrop ?? 1)),!fog);
-    const dimension=fog?'320px 128px':'200% 100%';
-    const finish=fog?['-320px 256px','320px 256px','0 256px','-320px 1024px','0 -256px','0 -384px','320px -128px','320px -128px','-320px 256px','320px 256px','0 512px','320px 0','320px -128px','320px 0','0 256px','320px 0','0 -256px','320px -128px'][index]:'100% 0';
-    const shape='content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:'+image+';background-size:'+dimension+';background-position:0 0;background-repeat:repeat';
-    const box=inlay?'border-radius:inherit':'width:auto;height:auto;opacity:'+(sample?1:'.19')+';mask:none;filter:none;background-color:transparent;transform:none;translate:none;scale:none;rotate:none';
+    // Keep the 640 × 128 artwork at its drawn proportions as the composer grows.
+    // Two copies share one tile, so moving half its width closes the loop.
+    const print=inlay&&!sample;
+    const dimension=print?'480px 96px':fog?'320px 128px':'200% 100%';
+    const start=print?'right 24px bottom':'0 0';
+    const finish=print?'right 264px bottom':fog?['-320px 256px','320px 256px','0 256px','-320px 1024px','0 -256px','0 -384px','320px -128px','320px -128px','-320px 256px','320px 256px','0 512px','320px 0','320px -128px','320px 0','0 256px','320px 0','0 -256px','320px -128px'][index]:'100% 0';
+    const shape='content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background-image:'+image+';background-size:'+dimension+';background-repeat:'+(print?'repeat-x':'repeat');
+    // Reserve room for the full hint on a narrow phone or split pane as well.
+    const box=print?'border-radius:inherit;mask-image:linear-gradient(105deg,transparent max(26%,100px),#0001 max(44%,184px),#000c max(73%,243px),#000 85%,#0002 97%)':inlay?'border-radius:inherit':'width:auto;height:auto;opacity:'+(sample?1:'.19')+';mask:none;filter:none;background-color:transparent;transform:none;translate:none;scale:none;rotate:none';
     const fixed=inlay?FX_BOX+'{position:relative;isolation:isolate}':FX_VIEW+'{isolation:isolate;position:relative;overflow:clip'+(fog?'':';background-image:none!important')+'}';
     // Variable animation on a background longhand cannot override !important.
-    return prefix+fixed+prefix+target+'{'+fxImportant(shape.replace(';background-position:0 0','')+';'+box)+';background-position:0 0;animation:none}'+
+    return prefix+fixed+prefix+target+'{'+fxImportant(shape+';'+box)+';background-position:'+start+';animation:none}'+
+      (print&&trigger!=='focus'?prefix+FX_BOX+':focus-within::before{opacity:.32;animation-play-state:paused!important}':'')+
       (sample||inlay?'':(prefix.trim()||':root')+':has([data-draft-project-trigger]) '+target+'{opacity:1!important;mask-image:radial-gradient(ellipse at center,#0002 8%,#0004 46%,#000 85%)!important}')+
       animate(target,'to{background-position:'+finish+'}',fog?(index===3?10:21):inlay?52:78,'linear infinite');
   }
   if(slot==='companion'){
     const dark=['Desk bot','Raccoon','Stargazer'].includes(effectsById.get(id).label)?'#fff5ca':'#262030';
     const image=fxImage(fxPath(art[0],a)+fxPath(art[1],b)+fxDot(24,25,2.1,dark)+fxDot(40,25,2.1,dark)+fxStroke('M29 30Q32 33 35 30',dark,1.5),'0 0 64 40');
-    const w=sample?44:Math.round(57*level);
-    return FX_SHELL+'{position:relative}'+prefix+FX_SHELL+'::after{content:"";position:absolute;z-index:11;right:calc(var(--sx-cx,0px) + 7%);bottom:calc(100% - 2px);pointer-events:none;width:'+w+'px;height:'+Math.round(w*.625)+'px;background:'+image+' center/contain no-repeat;transform-origin:50% 100%}'+
+    const w=sample?44:Math.round(57*level),h=Math.round(w*.625);
+    // Keep the last line of a long reply above the companion's highest
+    // bounce. Reserve the space even as a focus or activity trigger changes.
+    const room=sample?'':':root:not(:has([data-draft-project-trigger])) '+FX_SHELL+'{margin-top:'+Math.max(30,h+5)+'px}';
+    return FX_SHELL+'{position:relative}'+room+prefix+FX_SHELL+'::after{content:"";position:absolute;z-index:11;right:calc(var(--sx-cx,0px) + 7%);bottom:calc(100% - 2px);pointer-events:none;width:'+w+'px;height:'+h+'px;background:'+image+' center/contain no-repeat;transform-origin:50% 100%}'+
      animate(FX_SHELL+'::after','0%,100%{transform:translateY(0)}35%{transform:scale(1.02,.92)}46%{transform:translateY(-3px) rotate(3deg)}59%{transform:rotate(-3deg)}',6);
   }
   if(slot==='rim'){
@@ -812,6 +831,12 @@ export function mixCSS(input, options={}) {
 }
 
 
+// Pausing CSS animations alone leaves SMIL running inside background images.
+// Select the same still artwork for Studio's motion switch and saved themes.
+export const reduceMotion = (css) => css
+  .replaceAll('@media (prefers-reduced-motion:no-preference){', '@media not all{')
+  .replaceAll('@media (prefers-reduced-motion:reduce){', '@media all{');
+
 /**
  * A copy of `theme` with `options` applied (see OPTIONS). Anything left out stays as the theme ships.
  * Throws when a setting is out of range or the result would be more CSS than T3 Code accepts.
@@ -859,7 +884,7 @@ export function customize(theme, options = {}) {
   if (o.pace !== 1) css = css.replace(/(--sx-(?:sp-[a-z]+-dur|fast|med|slow):)(\d+)ms/g, (m, a, v) => `${a}${Math.max(1, Math.round(v / o.pace))}ms`);
   if (o.corners !== 1) css = css.replace(/(--sx-r-(?:card|md|btn):)(\d+)px/g, (m, a, v) => `${a}${Math.round(v * o.corners)}px`);
   for (const [k, part] of [['cardCorners', 'card'], ['controlCorners', 'md'], ['buttonCorners', 'btn']]) if (o[k] !== null) css = css.replace(new RegExp(`(--sx-r-${part}:)\\d+px`, 'g'), `$1${Math.round(o[k])}px`);
-  if (!o.motion) css = css.replaceAll('@media (prefers-reduced-motion:no-preference){', '@media not all{').replaceAll('@media (prefers-reduced-motion:reduce){', '@media all{');
+  if (!o.motion) css = reduceMotion(css);
   if (!o.emblem) css += '\nh1:has([data-draft-project-trigger])::before{content:none!important}';
   if (rebuild) {
     const mix = mixCSS(o.effects || supplied, o);

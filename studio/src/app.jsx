@@ -35,6 +35,7 @@ import {
   EyeOff,
 } from 'lucide-react'
 import { paint, stageDocument } from '../stage.js'
+import { previewType } from './preview-type.mjs'
 import {
   EFFECTS,
   EFFECT_SLOTS,
@@ -45,6 +46,7 @@ import {
   TARGETS,
   TARGET_VIEWS,
   writeEffects,
+  reduceMotion,
   roles,
   CSS_LIMIT,
 } from '../customize.mjs'
@@ -53,7 +55,6 @@ import {
   all,
   palettes,
   art,
-  pro,
   code,
   name,
   seeds,
@@ -66,7 +67,9 @@ import {
   openHash,
   hash,
 } from './model'
+import { newReleases, searchTerms } from './families.mjs'
 import { roll, harmony, seedColours } from './fixtures'
+const releases = newReleases(all)
 const Context = createContext(null),
   useStudio = () => useContext(Context)
 
@@ -168,7 +171,9 @@ function PreviewFrame({ transitionKey = '', ...props }) {
     last.current = { key, props, frame }
     if (changed || (still && leaving)) retire(still ? null : previous)
   })
-  useEffect(() => {
+  // The outgoing preview can keep painting SVG animations behind the new
+  // one. Drop it on the last fade frame, with a fallback for cancelled fades.
+  useLayoutEffect(() => {
     if (!leaving) return
     const timeout = setTimeout(() => retire(null), 260)
     return () => clearTimeout(timeout)
@@ -177,11 +182,11 @@ function PreviewFrame({ transitionKey = '', ...props }) {
   return (
     <>
       {fade && <Stage key={bottom.frame} {...bottom.props} inactive />}
-      <Stage key={frame} {...props} still={still} fade={fade} />
+      <Stage key={frame} {...props} still={still} onArrive={fade ? () => retire(null) : undefined} />
     </>
   )
 }
-function Stage({ theme, mode, view, phone, still, inactive, fade }) {
+function Stage({ theme, mode, view, phone, still, inactive, onArrive }) {
   const ref = useRef(null)
   useLayoutEffect(() => {
     const el = ref.current,
@@ -194,6 +199,7 @@ function Stage({ theme, mode, view, phone, still, inactive, fade }) {
       ),
     )
     doc.close()
+    previewType(doc)
     const resize = () => {
       const w = el.parentElement.clientWidth,
         h = el.parentElement.clientHeight
@@ -215,8 +221,8 @@ function Stage({ theme, mode, view, phone, still, inactive, fade }) {
   }, [view, phone])
   useLayoutEffect(() => {
     const doc = ref.current.contentDocument
-    paint(doc, theme, mode)
-  }, [theme, mode, view, phone])
+    paint(doc, still ? { ...theme, css: reduceMotion(theme.css || '') } : theme, mode)
+  }, [theme, mode, view, phone, still])
   useLayoutEffect(() => {
     if (!still) return
     const doc = ref.current.contentDocument
@@ -230,7 +236,8 @@ function Stage({ theme, mode, view, phone, still, inactive, fade }) {
     <iframe
       ref={ref}
       aria-hidden={inactive}
-      className={fade ? 'crossfade' : undefined}
+      className={onArrive ? 'crossfade' : undefined}
+      onAnimationEnd={onArrive}
       sandbox="allow-same-origin"
       title="T3 Code preview"
       tabIndex={-1}
@@ -1096,17 +1103,14 @@ function App({ initial, restored }) {
     activeEffect = model.mix.find((m) => m.id === selected) || model.mix[0]
   const themes = useMemo(
     () =>
-      all.filter(
+      (filter === 'New' ? releases : all).filter(
         (t) =>
           (family === 'All families' || t.group === family) &&
           (filter === 'All' ||
+            filter === 'New' ||
             (filter === 'Code' && code.has(t.group)) ||
-            (filter === 'New' && pro.has(t.group)) ||
             (filter === 'Art' && !code.has(t.group) && art.get(t.id).id !== 't3-plain')) &&
-          contains(
-            [t.id, t.name, t.group, t.about, pro.has(t.group) ? 'professional developer' : ''].join(' '),
-            query,
-          ),
+          contains(searchTerms(t), query),
       ),
     [query, family, filter],
   )
@@ -1117,7 +1121,7 @@ function App({ initial, restored }) {
   const scenes = useMemo(
     () =>
       kit.backdrops.filter((t) =>
-        contains([t.id, t.name, t.group, t.about, t.id === 't3-plain' ? 'none blank' : ''].join(' '), find),
+        contains(searchTerms(t) + (t.id === 't3-plain' ? ' none blank' : ''), find),
       ),
     [find],
   )
@@ -1258,7 +1262,9 @@ function App({ initial, restored }) {
     if (dirty) return
     const list = shownThemes
     if (!list.length) return
-    const target = waiting.current?.state.id || s.id
+    // A request can finish between two clicks, before React has painted
+    // the new project. Continue from the selection shown by the picker.
+    const target = waiting.current?.state.id || pending?.id || s.id
     const n = list.findIndex((t) => t.id === target)
     const next = n === -1 ? (dir > 0 ? 0 : list.length - 1) : (n + dir + list.length) % list.length
     if (list[next].id === s.id) return cancel()
@@ -1267,7 +1273,7 @@ function App({ initial, restored }) {
   }
   function step(dir) {
     if (!scenes.length) return
-    const target = waiting.current?.state.parts.scene || scene.id
+    const target = waiting.current?.state.parts.scene || pending?.parts.scene || scene.id
     const n = scenes.findIndex((t) => t.id === target)
     setScene(scenes[n < 0 ? (dir > 0 ? 0 : scenes.length - 1) : (n + dir + scenes.length) % scenes.length].id)
   }

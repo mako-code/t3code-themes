@@ -498,3 +498,63 @@ t3-quiet-iris	Quiet	light	T3 Themes · Quiet Iris	An iris accent.
 t3-quiet-clay	Quiet	light	T3 Themes · Quiet Clay	A clay accent.
 t3-quiet-ink	Quiet	light	T3 Themes · Quiet Ink	Black on soft white.
 t3-quiet-high-contrast	Quiet	light	T3 Themes · Quiet High Contrast	Quiet with stronger lines and brighter secondary text.
+t3-dispatch	Office	dark	T3 Themes · Dispatch	Deep navy panels with electric blue focus and a copper terminal cursor.
+t3-swiss-grid	Office	light	T3 Themes · Swiss Grid	Red index marks, black type and a square grid for code.
+t3-borough	Office	dark	T3 Themes · Borough	A dark pine desk with sea-glass blue highlights and softly lifted menus.
+t3-carbonless	Office	light	T3 Themes · Carbonless	Pale copy paper, cobalt ink and crisp borders on details and diffs.
+t3-solder	Office	dark	T3 Themes · Solder	Amber on a near-black bench, with cold blue for the terminal and a quiet focus line.
+t3-iris-desk	Office	light	T3 Themes · Iris Desk	Clean violet accents and rounded controls on a silvery grey workspace.
+t3-letterpress	Bindery	light	T3 Themes · Letterpress	Ink-black headings on warm cotton stock with an oxblood proof mark.
+t3-oxford-blue	Bindery	dark	T3 Themes · Oxford Blue	A deep blue cloth cover, brass furniture and a narrow ruled edge.
+t3-library-card	Bindery	light	T3 Themes · Library Card	An oat-coloured catalog card with fir ink and little terracotta accents.
+t3-burgundy	Bindery	dark	T3 Themes · Burgundy	Wine and bone with a pale rose cursor and softly embossed rows.
+t3-palm-leaf	Bindery	light	T3 Themes · Palm Leaf	A green-grey page with moss-coloured headings, fine rules and quiet menus.
+t3-paperback	Bindery	light	T3 Themes · Paperback	Faded indigo and orange on pulp paper, set for long reading sessions.
+t3-hotel-regent	Deco	dark	T3 Themes · Hotel Regent	Brass fans and an engraved border on deep navy or warm ivory.
+t3-peacock-hall	Deco	dark	T3 Themes · Peacock Hall	Overlapping jewelled feathers in emerald, blue and gold.
+t3-rose-quartz	Deco	light	T3 Themes · Rose Quartz	Mirrored pink facets and glints of champagne around a cut stone.
+t3-marquetry	Deco	dark	T3 Themes · Marquetry	A walnut cabinet with inlaid corners, radial dials and a fine brass needle.
+t3-midnight-lift	Deco	dark	T3 Themes · Midnight Lift	A stepped skyline seen through a brass elevator grille.
+t3-black-lacquer	Deco	dark	T3 Themes · Black Lacquer	Gilt ginkgo leaves and rippling arches on vermilion lacquer.
+t3-pacific-line	Panorama	dark	T3 Themes · Pacific Line	A cream and vermilion train runs above the bay on a long arched viaduct.
+t3-caldera	Panorama	light	T3 Themes · Caldera	Whitewashed houses and blue domes above the water, framed by bougainvillea.
+t3-monsoon-walk	Panorama	dark	T3 Themes · Monsoon Walk	Strings of lanterns light the wet pavement of a narrow shopping street.
+t3-polar-station	Panorama	light	T3 Themes · Polar Station	An orange field station looks out over a family of penguins on the ice.
+t3-canopy-walk	Panorama	dark	T3 Themes · Canopy Walk	A macaw guards the far end of a rope bridge beside a tropical waterfall.
+t3-high-atlas	Panorama	dark	T3 Themes · High Atlas	A lantern-lit arch opens onto ochre rooftops and a distant mountain range.
+t3-save-point	Bitmaps	dark	T3 Themes · Save Point	A little knight rests near a floating crystal below the castle.
+t3-mushroom-vale	Bitmaps	light	T3 Themes · Mushroom Vale	A spotted cottage among the firs, drifting spores and tiny mushroom neighbours.
+t3-orbital-dock	Bitmaps	dark	T3 Themes · Orbital Dock	A shuttle hovers over a floodlit spaceport beneath a banded planet.
+t3-crab-cove	Bitmaps	light	T3 Themes · Crab Cove	Two red crabs cross a sunlit beach beneath pixel palms.
+t3-night-market	Bitmaps	dark	T3 Themes · Night Market	A white cat waits beside the supper stalls under a string of lanterns.
+t3-potion-shop	Bitmaps	dark	T3 Themes · Potion Shop	Bottles of emerald tonic, crescent windows and a bubbling cauldron.
+t3-pocket-park	Diorama	light	T3 Themes · Pocket Park	Tiny trees shade a tiled path, a wooden bench and a square lily pond.
+t3-listening-room	Diorama	dark	T3 Themes · Listening Room	An open-sided listening room with a lit floor lamp, a rust armchair and a turntable.
+t3-solar-works	Diorama	light	T3 Themes · Solar Works	A white turbine turns above rows of blue photovoltaic panels.
+t3-lagoon-house	Diorama	light	T3 Themes · Lagoon House	A sunlit modern villa, a striped umbrella and a drifting pool float.
+t3-data-vault	Diorama	dark	T3 Themes · Data Vault	An island of indigo server racks and a floating processor core.
+t3-ice-quarry	Diorama	dark	T3 Themes · Ice Quarry	Faceted crystals and turquoise meltwater on stepped permafrost.
+t3-kingfisher	Fieldwork	dark	T3 Themes · Kingfisher	An ink-blue kingfisher watches the water from a low branch above the reeds.
+t3-monarch	Fieldwork	light	T3 Themes · Monarch	A monarch traced in tangerine and charcoal over a bank of daisies.
+t3-tree-frog	Fieldwork	dark	T3 Themes · Tree Frog	A red-eyed tree frog grips a rain-dappled leaf with its bright orange toes.
+t3-sea-otter	Fieldwork	dark	T3 Themes · Sea Otter	A floating otter cradles a shell in a circle of sea foam.
+t3-bumblebee	Fieldwork	light	T3 Themes · Bumblebee	A pollen-laden bee visits pink coneflowers under a honey-coloured sun.
+t3-red-panda	Fieldwork	light	T3 Themes · Red Panda	A red panda curls its striped tail over a branch among falling leaves.
+t3-sea-marble	Glass	dark	T3 Themes · Sea Marble	Polished blue marbles with clear curling ribbons and a pool of turquoise light.
+t3-opal	Glass	light	T3 Themes · Opal	Iridescent cabochons suspended in a wash of lilac, apricot and mint.
+t3-prism-stack	Glass	dark	T3 Themes · Prism Stack	Suspended optical plates split a narrow beam into cyan, violet and rose.
+t3-helix	Glass	light	T3 Themes · Helix	Two sculpted ribbons of pink and blue glass twist across the corners.
+t3-newton-rings	Glass	dark	T3 Themes · Newton Rings	Thin films of colour shimmer on brass-rimmed lenses.
+t3-murano	Glass	light	T3 Themes · Murano	A still life of hand-blown glass in amber, garnet and lagoon green.
+t3-sleeping-giant	Papercraft	light	T3 Themes · Sleeping Giant	A snowcap slips over a sleeping mountain, with a folded forest below.
+t3-bramble-den	Papercraft	dark	T3 Themes · Bramble Den	A napping fox curls around a white-tipped tail in a little woodland theatre.
+t3-star-sailor	Papercraft	dark	T3 Themes · Star Sailor	Folded coral boats bob over lilac waves, guided by a paper moon.
+t3-snow-globe	Papercraft	light	T3 Themes · Snow Globe	Flakes float above a tiny red cottage in a wooden snow globe.
+t3-lunar-theatre	Papercraft	dark	T3 Themes · Lunar Theatre	A crescent moon and gilt stars take a bow between berry-coloured curtains.
+t3-dinosaur-club	Papercraft	light	T3 Themes · Dinosaur Club	A long-necked green dinosaur, spotted eggs and a jungle of cut leaves.
+t3-sun-press	Screenprint	light	T3 Themes · Sun Press	A striped tangerine sun and a single sail on a turquoise sea.
+t3-overprint	Screenprint	light	T3 Themes · Overprint	Offset inks, registration marks and halftone dots in process colours.
+t3-matchbook	Screenprint	dark	T3 Themes · Matchbook	A black cat in a bow tie guards a book of matches on a teal counter.
+t3-counterpoint	Screenprint	dark	T3 Themes · Counterpoint	An upright bass and a spinning label on a violet and persimmon jazz poster.
+t3-air-mail	Screenprint	light	T3 Themes · Air Mail	A swallow stamp, a wavy postmark and a red paper plane between striped edges.
+t3-grand-prix	Screenprint	dark	T3 Themes · Grand Prix	A scarlet open-wheel racer, a chequered flag and a sweep of teal.

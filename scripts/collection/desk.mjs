@@ -1,0 +1,43 @@
+import { design } from './design.mjs'
+
+export const office = [
+  design('Dispatch', 'Deep navy panels with electric blue focus and a copper terminal cursor.',
+    'pipe-wire', 'dark', '101929 78b9ff f6b880 091222', 'f4f8fc 1854a2 934222 e3edf8',
+    'code-pressed row-clarity pop-slip caret-metronome'),
+  design('Swiss Grid', 'Red index marks, black type and a square grid for code.',
+    'keyline', 'light', '171819 ff8174 d8c4ac 101113', 'faf9f5 b81d15 454a4f ecebe6',
+    'code-graph-paper row-underline pop-quiet-fade type-product'),
+  design('Borough', 'A dark pine desk with sea-glass blue highlights and softly lifted menus.',
+    'satin-silver', 'dark', '0c211f 74ddc6 a6c6ff 071a18', 'eff8f5 006454 264e94 e1f0eb',
+    'code-soft-corners row-frost pop-lift caret-glint'),
+  design('Carbonless', 'Pale copy paper, cobalt ink and crisp borders on details and diffs.',
+    'first-pass', 'light', '141f2a a0cbff 90d4d7 101720', 'edf5ff 203d87 036574 dbe8fa',
+    'code-squared row-fine-outline pop-unfold caret-bar-graph'),
+  design('Solder', 'Amber on a near-black bench, with cold blue for the terminal and a quiet focus line.',
+    'linter', 'dark', '101112 ffba65 89d9f9 080909', 'fff6e8 854113 145574 f2e7d8',
+    'code-ink row-wash pop-slip caret-pulse'),
+  design('Iris Desk', 'Clean violet accents and rounded controls on a silvery grey workspace.',
+    'positive-space', 'light', '1d1b29 b9a6ff f6a3bd 151420', 'f8f7fd 5733a4 962d60 ece9f7',
+    'code-porcelain row-pillow pop-quiet-fade caret-diamond'),
+]
+
+export const bindery = [
+  design('Letterpress', 'Ink-black headings on warm cotton stock with an oxblood proof mark.',
+    'galley-proof', 'light', '211a18 ffa393 e9c898 191413', 'fcf4e3 91202d 7d5119 eee0c9',
+    'code-vellum row-inkwell pop-lift print-vellum'),
+  design('Oxford Blue', 'A deep blue cloth cover, brass furniture and a narrow ruled edge.',
+    'fine-print', 'dark', '111d32 f4ce82 93c5ff 0a1526', 'f8f4e9 143e70 825419 e5e6e2',
+    'code-bookplate row-underline caret-glint pop-unfold'),
+  design('Library Card', 'An oat-coloured catalog card with fir ink and little terracotta accents.',
+    'book-linen', 'light', '242217 a8d898 ffaa84 191911', 'fcf4d8 295539 943e25 ebe3c4',
+    'code-linen row-inkwell print-linen pop-quiet-fade'),
+  design('Burgundy', 'Wine and bone with a pale rose cursor and softly embossed rows.',
+    'soft-return', 'dark', '2b1320 ffbd8c f696c4 1d0b16', 'fff3ee 842142 8d3c24 f5e1dc',
+    'code-vellum row-emboss pop-lift caret-diamond'),
+  design('Palm Leaf', 'A green-grey page with moss-coloured headings, fine rules and quiet menus.',
+    'copy-desk', 'light', '17241e bdd684 78d1b0 0d1d15', 'f3f5e7 435717 166359 e3ead6',
+    'code-pressed row-fine-outline pop-quiet-fade print-vellum'),
+  design('Paperback', 'Faded indigo and orange on pulp paper, set for long reading sessions.',
+    'indigo-ribbon', 'light', '201e2e ffa87a b4bbff 181722', 'fff4de 933d16 3e468b efe4cc',
+    'code-ink row-clarity pop-slip caret-glint'),
+]
